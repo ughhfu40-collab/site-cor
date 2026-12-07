@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Физика 9 2-тоқсан</title>
+<meta name="description" content="Физика 9-сынып, 2-тоқсан: Ньютон заңдары, Гук заңы, салмақ, үйкеліс, тепе-теңдік, күш моменті. Конспект, тренажерлар, тест және сынақ СОР.">
+<meta property="og:title" content="Физика 9 · 2-тоқсан: СОР-ға дайындық">
+<meta property="og:description" content="Динамика және статика: конспект, тренажерлар, тест, есептер және сынақ СОР.">
+<meta name="theme-color" content="#2457d6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232457d6'/%3E%3Cpath d='M4 13h24' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M16 13l-5 13h10z' fill='%23fff'/%3E%3Crect x='6' y='15' width='5' height='5' rx='1' fill='%23ffe27a'/%3E%3Crect x='21' y='15' width='5' height='5' rx='1' fill='%23ffe27a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study: clear, friendly, exam-focused
+   IDEA a school physics lab bench: a lever on a pivot with hanging weights
+   PICTURE live balance beam at the top; wrench, threads and three balls below
+   COLOUR white ground, ink, force red, moment blue, yellow highlighter for formulas
+   TYPE Rubik for headings, Inter for text (both cover Kazakh Cyrillic)
+   LAYOUT title + live lever first; sticky section links; one column of study blocks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10141b);--ink:light-dark(#14181f,#e8ecf2);--mute:light-dark(#5a6472,#9aa6b6);--line:light-dark(#dde2ea,#2a323e);--panel:light-dark(#f3f6fa,#171d26);--red:light-dark(#d63a22,#ff6b52);--blue:light-dark(#2457d6,#6f9bff);--hi:light-dark(#ffe27a,#5c4a00);--ok:light-dark(#1d7a46,#5fd394);--bad:light-dark(#c0271b,#ff7b6e);--beam:light-dark(#8a5a2b,#c99560)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Inter,sans-serif;line-height:1.1;letter-spacing:-.01em;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,48px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:700}
+h3{font-size:20px;font-weight:700;margin-top:1.4em}
+p{margin:.4em 0 .8em;max-width:72ch}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.alt{background:var(--panel)}
+.lead{color:var(--mute);font-size:17px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.fig{position:relative;min-height:320px;border-radius:14px;background:var(--panel);overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke:var(--panel);stroke-width:4px;font:600 14px Inter,sans-serif;fill:var(--ink)}
+.ctrls{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 22px;margin-top:14px}
+.ctrls label{display:grid;gap:2px;font-weight:600;font-size:15px}
+.ctrls output{font-variant-numeric:tabular-nums;color:var(--mute);font-weight:600}
+input[type=range]{width:100%;height:32px;accent-color:var(--blue)}
+.readout{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;margin-top:12px;font-size:17px}
+.readout b{font-family:Rubik,sans-serif;font-size:24px;white-space:nowrap}
+.verdict{font-family:Rubik,sans-serif;font-weight:700;font-size:20px}
+.btn{font:600 16px Inter,sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,.card:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.f{display:inline-block;background:var(--hi);padding:2px 8px;border-radius:6px;font-weight:700;white-space:nowrap;font-family:Rubik,sans-serif;vertical-align:middle}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.15;font-size:.9em;margin:0 3px}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px 1px}
+.fr>span:last-child{padding:1px 3px 0}
+.v{display:inline-block;position:relative}
+.v::before{content:"\2192";position:absolute;left:50%;top:-.62em;transform:translateX(-50%);font-size:.7em;line-height:1}
+.def{border-left:4px solid var(--blue);padding:8px 14px;background:var(--panel);border-radius:0 10px 10px 0;margin:10px 0;max-width:76ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px 36px}
+.formulas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.fm{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.fm .big{font-family:Rubik,sans-serif;font-size:24px;font-weight:700;margin:4px 0}
+.fm small{color:var(--mute);font-size:14px}
+.eq3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.eq3 figure{margin:0;text-align:center}
+.eq3 svg{width:100%;height:auto;background:var(--panel);border-radius:12px}
+.eq3 figcaption{font-weight:700;margin-top:6px}
+.eq3 figcaption span{display:block;font-weight:400;color:var(--mute);font-size:14px}
+.quiz{border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,28px);background:var(--bg);max-width:820px}
+.qtop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--mute);font-weight:600;font-size:15px}
+.bar{height:6px;border-radius:9px;background:var(--line);margin:8px 0 16px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);transition:width .3s}
+.qq{font-family:Rubik,sans-serif;font-size:21px;font-weight:600;margin:0 0 14px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;font:16px/1.4 Inter,sans-serif;padding:12px 14px;min-height:48px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.opt:hover{border-color:var(--blue)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--bg))}
+.opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 13%,var(--bg))}
+.expl{margin-top:12px;padding:10px 14px;border-radius:10px;background:var(--panel);font-size:15px}
+select,input[type=number]{font:16px Inter,sans-serif;min-height:44px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input[type=number]{width:9em}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.card{border:1.5px solid var(--line);border-radius:14px;padding:16px;min-height:130px;background:var(--bg);cursor:pointer;text-align:left;font:16px/1.45 Inter,sans-serif;color:var(--ink)}
+.card b{font-family:Rubik,sans-serif;font-size:19px;display:block}
+.card .back{display:none;margin-top:8px}
+.card.open{border-color:var(--blue)}.card.open .back{display:block}
+.card .hint{color:var(--mute);font-size:13px;display:block;margin-top:8px}
+.card.open .hint{display:none}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--bg);max-width:900px}
+summary{cursor:pointer;font-weight:600}
+details .sol{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.gen{border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,26px);max-width:820px;background:var(--bg)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--panel);color:var(--mute);margin-right:6px}
+footer{color:var(--mute);font-size:14px}
+[hidden]{display:none!important}
+:root{--tb:110px}
+html{scroll-padding-top:calc(var(--tb) + 8px)}
+.topbar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tbin{max-width:1180px;margin:0 auto;padding:10px max(5vw,16px) 10px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:28px;height:28px;border-radius:7px;background:var(--blue);flex:none;position:relative}
+.logo::before{content:"";position:absolute;left:5px;right:5px;top:11px;height:3px;border-radius:2px;background:#fff}
+.logo::after{content:"";position:absolute;left:10px;top:14px;border:4px solid transparent;border-bottom:9px solid #fff;border-top:0}
+.bt{font-family:Rubik,sans-serif;font-weight:700;font-size:18px;flex:1}
+.brand .tt{margin-left:auto}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.units{display:flex;gap:3px;padding:3px;border-radius:12px;background:var(--panel);border:1px solid var(--line)}
+.unit{padding:7px 14px;border-radius:9px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;font-family:Rubik,sans-serif}
+.unit.on{background:var(--ink);color:var(--bg)}
+.unit:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tab{padding:9px 16px;border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid transparent;text-align:center}
+.tab:hover{border-color:var(--line)}
+.sh{display:none}
+.tab.on{background:var(--blue);color:#fff}
+.tab:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.pn{padding-top:8px;padding-bottom:8px}
+.pn .btn{text-decoration:none;display:inline-flex;align-items:center}
+@media(max-width:600px){.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.tab{padding:9px 2px;font-size:13px}.lg{display:none}.sh{display:inline}.bt{display:none}.units{flex:1}.unit{flex:1;text-align:center;padding:7px 4px;font-size:14px}.tt{padding:6px 10px;font-size:13px}}
+.task{border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0;background:var(--bg);max-width:860px}
+.task.good{border-color:var(--ok)}.task.part{border-color:#d9a400}.task.bad{border-color:var(--bad)}
+.thead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:Rubik,sans-serif}
+.thead b{font-size:18px}.thead span{color:var(--mute);font-weight:600;white-space:nowrap}
+.ch{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;margin:6px 0;cursor:pointer}
+.ch input,.tf input{width:20px;height:20px;accent-color:var(--blue);flex:none}
+.tf{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 14px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.tf label{display:flex;gap:6px;align-items:center;font-weight:600;cursor:pointer;min-height:40px}
+.mt{display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px;align-items:center;margin:8px 0}
+.mt select{width:100%}
+.task textarea{width:100%;min-height:90px;font:16px/1.5 Inter,sans-serif;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.tres{margin-top:12px}
+.tres:empty{display:none}
+.sorbar{position:sticky;top:calc(var(--tb) + 6px);z-index:4;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:860px;padding:10px 16px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:600}
+.sorbar b{font-family:Rubik,sans-serif;font-variant-numeric:tabular-nums}
+.ballpic{width:180px;max-width:100%;height:auto;background:var(--panel);border-radius:10px;display:block;margin:6px 0}
+.desc label{display:flex;gap:10px;align-items:flex-start;margin:6px 0;cursor:pointer}
+.desc input{width:20px;height:20px;flex:none;margin-top:2px}
+@media(max-width:600px){.mt{grid-template-columns:minmax(0,1fr)}}
+.tt{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.tt:hover{background:var(--panel)}
+.tt:focus-visible{outline:3px solid var(--blue)}
+@media(max-width:430px){.pad .padrow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+#scFig{min-height:230px;position:sticky;top:var(--tb);z-index:3;box-shadow:0 6px 12px -8px rgba(0,0,0,.35)}
+.scread{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px}
+.side{padding:8px 10px}
+.lx{display:none}
+.calc span{font-size:13px}
+.calc b{font-size:20px}
+.sign{font-size:28px}
+.band{padding-left:14px;padding-right:14px}
+h2{font-size:24px}
+.qq{font-size:18px}
+}
+.scroll{overflow-x:auto}
+.gl{border-collapse:collapse;width:100%;max-width:760px;font-size:16px}
+.gl th,.gl td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}
+.gl th{font-family:Rubik,sans-serif}
+.fm p{margin:4px 0 0}
+#scFig{min-height:330px;margin-top:6px}
+.scread{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin-top:12px}
+.side{background:var(--panel);border-radius:12px;padding:10px 14px;border-left:5px solid var(--blue)}
+.side.sr{border-left-color:var(--red)}
+.side .lab{font-size:14px;color:var(--mute);font-weight:600}
+.calc span{display:block;font-size:15px}
+.calc b{font-family:Rubik,sans-serif;font-size:26px}
+.sign{font-family:Rubik,sans-serif;font-size:46px;font-weight:800;text-align:center;min-width:1em}
+.pad{display:grid;gap:8px;margin-top:6px}
+.padrow{display:grid;grid-template-columns:6em repeat(6,minmax(0,1fr));gap:6px;align-items:center}
+.plab{font-weight:700}
+.cell{display:grid;grid-template-columns:auto 1fr auto;align-items:center;border:1px solid var(--line);border-radius:10px;padding:4px;text-align:center}
+.cell small{grid-column:1/-1;color:var(--mute);font-size:13px;white-space:nowrap}
+.cell b{font-family:Rubik,sans-serif;font-size:18px}
+.cell button{width:40px;height:40px;border-radius:8px;border:0;background:var(--panel);color:var(--ink);font:700 22px Rubik,sans-serif;cursor:pointer}
+.cell button:hover{background:var(--line)}
+.cell button:focus-visible{outline:3px solid var(--blue)}
+@media(max-width:760px){.padrow{grid-template-columns:repeat(3,minmax(0,1fr))}.plab{grid-column:1/-1}.scread{grid-template-columns:minmax(0,1fr)}.sign{font-size:34px}}
+@media(max-width:600px){.eq3{grid-template-columns:minmax(0,1fr)}.eq3 svg{max-height:160px}.fig{min-height:260px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+a.tt{text-decoration:none}.tt+.tt{margin-left:6px}@media(max-width:600px){.logo{display:none}#ttl{display:none}.tt{min-height:38px}.tt+.tt{margin-left:4px}}</style>
+</head>
+<body>
+
+<div class="topbar" id="topbar"><div class="tbin">
+<div class="brand"><span class="logo" aria-hidden="true"></span><span class="bt">Физика 9 · 2-тоқсан</span>
+<div class="units" aria-label="Бөлім"><a class="unit" data-u="d" href="#d-notes">Динамика</a><a class="unit" data-u="s" href="#scale">Статика</a></div>
+<button class="tt" id="themeBtn" type="button" aria-label="Тақырыпты ауыстыру"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg><span id="ttl">Түнгі</span></button><a class="tt" id="langBtn" href="ru.html" hreflang="ru" aria-label="Русская версия">RU</a></div>
+<nav class="tabs" id="tabs" aria-label="Қойындылар"></nav>
+</div></div>
+
+<section class="band" data-tab="d-notes" id="dshort"><div class="wrap">
+<h1>Динамика: қысқаша</h1>
+<p class="lead">2-тоқсан, 1–10 сабақтар: Ньютон заңдары, деформация және Гук заңы, дененің салмағы, үйкеліс күші. Мұғалімнің презентациялары мен тапсырмаларына негізделген, g = 10 Н/кг.</p>
+<div class="formulas">
+<div class="fm"><small>1-заң (инерция)</small><p>Күш әсер етпесе не күштер теңгерілсе, дене тыныштықта тұрады не бірқалыпты түзусызықты қозғалады.</p></div>
+<div class="fm"><small>2-заң</small><div class="big">a = {F|m}</div><p>Күш көп — үдеу көп; масса көп — үдеу аз.</p></div>
+<div class="fm"><small>3-заң</small><div class="big">F⃗₁ = −F⃗₂</div><p>Әрекет = қарсы әрекет, бағыттары қарама-қарсы.</p></div>
+<div class="fm"><small>Гук заңы</small><div class="big">F = kΔx</div><p>Серіппе неғұрлым көп созылса, серпімділік күші соғұрлым үлкен.</p></div>
+<div class="fm"><small>Салмақ</small><div class="big">P = m(g ± a)</div><p>Жоғары үдесе — артады, төмен үдесе — азаяды, a = g болса — салмақсыздық.</p></div>
+<div class="fm"><small>Үйкеліс</small><div class="big">F = μN</div><p>Қозғалысқа қарсы бағытталған; горизонталь бетте N = mg.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" data-tab="d-notes" id="dn1"><div class="wrap">
+<h2>1–3 сабақ. Инерция. Ньютон заңдары</h2>
+<p>Дене жылдамдығының шамасы да, бағыты да оған <b>басқа дене әсер еткенде ғана</b> өзгереді.</p>
+<div class="def"><b>Инерция</b> — денеге басқа денелер әрекет етпеген кездегі жылдамдығын сақтау құбылысы (Галилео Галилей). Егер денеге басқа денелер әсер етпесе, ол тыныштықта қалады не бірқалыпты түзусызықты қозғалысын жалғастырады.</div>
+<div class="def"><b>Инерттілік</b> — әрекеттесу барысында дененің жылдамдығын әртүрлі өзгерте алу қасиеті. Инерттілікті сипаттайтын шама — <b>масса m</b>, ХБЖ-да килограмм (кг).</div>
+<div class="cols">
+<div>
+<h3>Масса</h3>
+<p>Масса — дененің инертті және гравитациялық қасиеттерінің сандық өлшемі (алғаш И. Ньютон енгізген).</p>
+<p>1 мг = 10⁻⁶ кг · 1 г = 10⁻³ кг · 1 т = 10³ кг</p>
+<p><b>Қасиеттері:</b> жылдамдыққа тәуелді емес (υ ≪ c); аддитивті (бөліктердің массалары қосылады); тұйық жүйеде массаның сақталу заңы орындалады.</p>
+<h3>Екі арбаша тәжірибесі</h3>
+<p>Әрекеттесуден кейін жылдамдығы <b>аз</b> өзгерген арбаның массасы <b>көп</b>, ол инерттірек. Жылдамдықтар бірдей өзгерсе, массалар тең. Массалардың қатынасы жылдамдық өзгерістерінің (үдеулерінің) кері қатынасына тең: <span class="f">{m₁|m₂} = {a₂|a₁}</span>.</p>
+</div>
+<div>
+<h3>Күш</h3>
+<p>Күш — дене жылдамдығының немесе деформациясының өзгеру себебі. Сипаттамалары: <b>модулі, бағыты, түсірілу нүктесі</b>. Өлшем бірлігі — <b>ньютон (Н)</b>: 1 Н — 1 с ішінде 1 кг дененің жылдамдығын 1 м/с өзгертетін күш. Күшті <b>динамометр</b> өлшейді.</p>
+<p><b>Теңәрекет күш</b> — денеге әсер ететін күштердің геометриялық қосындысына тең, олардың әсерін алмастыратын күш.</p>
+</div>
+</div>
+<div class="formulas" style="margin-top:14px">
+<div class="fm"><small>Ньютонның 1-заңы</small><p>Егер денеге басқа денелер әрекет етпесе немесе олардың әрекеті теңгерілген болса, дене тыныштықтағы күйін сақтайды не түзусызықты бірқалыпты қозғалысын жалғастырады.</p></div>
+<div class="fm"><small>Ньютонның 2-заңы</small><div class="big">a⃗ = {F⃗|m}</div><p>Денеде туындайтын үдеу оған әрекет етуші күшке тура пропорционал, массасына кері пропорционал. Мұндағы F — теңәрекет күш.</p></div>
+<div class="fm"><small>Ньютонның 3-заңы</small><div class="big">F⃗₁ = −F⃗₂</div><p>Денелердің бір-біріне әрекет етуші күштері модулі бойынша тең, бағыттары қарама-қарсы.</p></div>
+</div>
+<h3>Есте сақта (тест тапсырмаларынан)</h3>
+<p>• Жоғары лақтырылған тасқа қолдан шыққан соң тек ауырлық күші әсер етеді: ол <b>төмен бағытталған және тұрақты</b>.<br>• Ауа кедергісі жоқ кезде еркін түсу үдеуі <b>тұрақты</b>, массаға тәуелді емес.<br>• Дене тұрақты жылдамдықпен қозғалса (қауырсын, велосипедші, автомобиль), оған әсер ететін <b>теңәрекет күш нөлге тең</b>: мысалы, тарту күші = үйкеліс күші.<br>• Дене үдеумен қозғалса, теңәрекет күш нөлге тең <b>емес</b>: F = ma.</p>
+</div></section>
+
+<section class="band" data-tab="d-notes" id="dn2"><div class="wrap">
+<h2>4–5 сабақ. Деформация түрлері. Гук заңы</h2>
+<div class="cols">
+<div>
+<div class="def"><b>Серпімді деформация</b> — күштің әрекеті тоқтағаннан кейін дененің бастапқы пішіні мен өлшемі қалпына келеді.</div>
+<div class="def"><b>Пластикалық (серпімсіз) деформация</b> — күштің әрекеті тоқтағаннан кейін пішіні мен өлшемі қалпына келмейді.</div>
+<p><b>Деформация түрлері:</b> созылу, сығылу, бұралу, майысу, ығысу. Деформацияны өлшеу құралы — тензометр.</p>
+<p><b>Абсолют деформация (ұзару):</b> Δl = l − l₀. <b>Салыстырмалы деформация:</b> <span class="f">ε = {Δl|l₀}</span>.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Серпімділік күші</h3>
+<p>Денені созғанда не сыққанда молекулалар арасындағы қашықтық өзгереді: жақындаса — тебіледі, алыстаса — тартылады. Сондықтан <b>серпімділік күші</b> пайда болады. Ол деформациялаушы күшке қарама-қарсы бағытталған, өлшем бірлігі — <b>ньютон</b> (джоуль емес!).</p>
+<div class="fm"><small>Гук заңы (тек серпімді деформация үшін)</small><div class="big">F = −kΔx</div>Минус: серпімділік күші ұзаруға қарсы бағытталған. Модулі F = kΔx, сонда <span class="f">k = {F|Δx}</span>.</div>
+</div>
+</div>
+<p><b>Қатаңдық k</b> (Н/м) дененің пішініне, өлшеміне және материалына тәуелді. Сан мәні бойынша дене 1 м ұзарғандағы серпімділік күшіне тең.</p>
+<p><b>Пропорционалдық шегі</b> — одан кейін Гук заңы орындалмайды. <b>Серпімділік шегі</b> — одан кейін күш алынса да серіппе бастапқы пішініне қайтпайды.</p>
+<h3>Серіппелерді қосу</h3>
+<div class="cols">
+<div class="fm"><small>Параллель</small><div class="big">k = k₁ + k₂</div>Серіппелер <b>бірдей ұзарады</b>, күштер қосылады. Жүйе қатаңырақ.</div>
+<div class="fm"><small>Тізбектей</small><div class="big">{1|k} = {1|k₁} + {1|k₂}</div>Әр серіппеге <b>бірдей күш</b> түседі, ұзарулар қосылады. Жүйе жұмсағырақ.</div>
+</div>
+<p>Мысал (презентациядан): k₁ = 200 Н/м, k₂ = 300 Н/м. Параллель: k = 500 Н/м. Тізбектей: <span class="f">k = {k₁k₂|k₁ + k₂} = {200·300|500} = 120 Н/м</span>.</p>
+</div></section>
+
+<section class="band alt" data-tab="d-notes" id="dn3"><div class="wrap">
+<h2>7–8 сабақ. Дененің салмағы. Салмақсыздық</h2>
+<div class="def"><b>Салмақ P</b> (Н) — дененің Жерге тартылуы салдарынан оның тірекке немесе аспаға әрекет ететін күші. Салмақ — серпімділік күші. Тыныштықта P = mg.</div>
+<div class="scroll"><table class="gl"><thead><tr><th></th><th>Ауырлық күші</th><th>Салмақ</th></tr></thead><tbody>
+<tr><td>Неге түсірілген</td><td>Денеге</td><td>Тірекке не аспаға</td></tr>
+<tr><td>Қай әрекеттесу</td><td>Дене мен Жер</td><td>Дене мен тірек</td></tr>
+<tr><td>Бағыты</td><td>Төмен</td><td>Тірекке перпендикуляр</td></tr>
+<tr><td>Шамасы</td><td>Тұрақты</td><td>Өзгеріп отырады</td></tr>
+</tbody></table></div>
+<h3>Үдемелі қозғалыстағы салмақ (лифт)</h3>
+<div class="scroll"><table class="gl"><thead><tr><th>Шарты</th><th>Формуласы</th><th>Нәтижесі</th></tr></thead><tbody>
+<tr><td>a = 0 (тыныштық не бірқалыпты қозғалыс)</td><td><b>P = mg</b></td><td>Салмақ өзгермейді</td></tr>
+<tr><td>a үдеумен жоғары</td><td><b>P = m(g + a)</b></td><td>Салмақ артады — асқын салмақ</td></tr>
+<tr><td>a үдеумен төмен</td><td><b>P = m(g − a)</b></td><td>Салмақ азаяды; a = g болса P = 0 — салмақсыздық</td></tr>
+</tbody></table></div>
+<div class="cols" style="margin-top:12px">
+<div class="def"><b>Салмақсыздық</b> — дененің салмағы нөлге тең болатын күйі (дене тірекке не аспаға әрекет етпейді).</div>
+<div class="def"><b>Асқын салмақ</b> — тіректің не аспаның үдемелі қозғалысынан туындайтын дене салмағының артуы. Асқын салмақ еселігі: <span class="f">n = {P|mg}</span>.</div>
+</div>
+<h3>Дөңес және ойыс көпір</h3>
+<p>Дөңес көпірдің жоғарғы нүктесінде: <span class="f">P = m(g − {v²|R})</span> — салмақ азаяды. Ойыс көпірдің (алтыбақанның) төменгі нүктесінде: <span class="f">P = m(g + {v²|R})</span> — салмақ артады.</p>
+<p>Мысал: 2 т автомобиль R = 40 м дөңес көпірден 36 км/сағ (10 м/с) жылдамдықпен өтеді: P = 2000·(10 − {100|40}) = 15 000 Н = 15 кН.</p>
+<p><b>Есте сақта:</b> масса өзгермейді, ал салмақ өзгереді. Орбитада ғарышкердің массасы өзгермейді, салмағы азаяды. Лифт <b>бірқалыпты</b> қозғалса (жоғары да, төмен де), салмақ P = mg.</p>
+</div></section>
+
+<section class="band" data-tab="d-notes" id="dn4"><div class="wrap">
+<h2>9 сабақ. Үйкеліс күші. Ортаның кедергі күші</h2>
+<div class="def"><b>Үйкеліс күші</b> — денелер тікелей жанасқанда пайда болатын күш. Ол қозғалыс бағытына <b>қарама-қарсы</b> бағытталған және жанасушы денелердің түйіскен жеріне түсірілген.</div>
+<div class="cols">
+<div>
+<p><b>Пайда болу себептері:</b> беттердің кедір-бұдырлығы; жанасушы дене молекулаларының өзара әсерлесуі.</p>
+<p><b>Түрлері:</b> тыныштық, сырғанау, домалау үйкелісі. Бірдей салмақта <b>домалау үйкеліс күші сырғанау үйкеліс күшінен аз</b>.</p>
+<p><b>Өлшеу:</b> білеушені динамометрмен бірқалыпты тартамыз. Бірқалыпты қозғалыста серпімділік күші мен үйкеліс күші тең, сондықтан динамометр үйкеліс күшін көрсетеді. Қысу күші артқан сайын үйкеліс күші де артады.</p>
+</div>
+<div>
+<div class="fm"><small>Үйкеліс күші</small><div class="big">F = μN = μmg</div>μ — үйкеліс коэффициенті, N — қысым (тірек реакциясы) күші; горизонталь бетте N = P = mg. Графиктен: <span class="f">μ = {ΔF|ΔP}</span>.</div>
+<p><b>Азайту:</b> подшипниктерді майлау, домалауға ауыстыру. <b>Арттыру:</b> шина протекторын кедір-бұдыр ету, тайғақ жолға құм себу, дененің массасын арттыру.</p>
+</div>
+</div>
+<h3>Ортаның кедергі күші</h3>
+<p>Тәуелді: дененің <b>пішіні мен бетінің күйіне</b>, <b>салыстырмалы жылдамдығына</b>, ортаның <b>тұтқырлығына</b>. Аз жылдамдықта <span class="f">F = k₁v</span>, жоғары жылдамдықта <span class="f">F = k₂v²</span> (k — ортаның кедергі коэффициенті).</p>
+<p>Жылдамдық артқан сайын кедергі күші артады да, бір сәтте күштер теңгеріледі — дене тұрақты жылдамдықпен қозғалады: автомобильде F<sub>т</sub> = F<sub>кед</sub>, жаңбыр тамшысында және парашютшіде ауырлық күші = кедергі күші.</p>
+<h3>Есеп шығаруда жиі кездесетін теңдеулер</h3>
+<p>• Тарту күші (кедергі бар): <span class="f">F<sub>т</sub> = ma + μmg</span><br>• Бірқалыпты сүйреу: F<sub>т</sub> = μmg; серіппемен сүйреу: kΔx = μmg<br>• Тежелу (тек үйкеліс): a = μg</p>
+</div></section>
+
+<section class="band alt" data-tab="d-formulas" id="dformulas"><div class="wrap">
+<h2>Динамика формулалары</h2>
+<div class="formulas">
+<div class="fm"><small>Ньютонның 2-заңы</small><div class="big">a = {F|m}</div>F = ma</div>
+<div class="fm"><small>Ньютонның 3-заңы</small><div class="big">F⃗₁ = −F⃗₂</div>Модульдері тең, бағыттары қарсы</div>
+<div class="fm"><small>Массалар қатынасы</small><div class="big">{m₁|m₂} = {a₂|a₁}</div>Үдеулердің кері қатынасы</div>
+<div class="fm"><small>Гук заңы</small><div class="big">F = kΔx</div>k — Н/м, Δx — м</div>
+<div class="fm"><small>Қатаңдық</small><div class="big">k = {F|Δx}</div>1 м ұзарғандағы күш</div>
+<div class="fm"><small>Салыстырмалы деформация</small><div class="big">ε = {Δl|l₀}</div>Δl = l − l₀</div>
+<div class="fm"><small>Параллель серіппелер</small><div class="big">k = k₁ + k₂</div>Ұзарулары бірдей</div>
+<div class="fm"><small>Тізбектей серіппелер</small><div class="big">{1|k} = {1|k₁} + {1|k₂}</div>Күштері бірдей</div>
+<div class="fm"><small>Тыныштықтағы салмақ</small><div class="big">P = mg</div>g = 10 Н/кг</div>
+<div class="fm"><small>Жоғары үдеу</small><div class="big">P = m(g + a)</div>Асқын салмақ</div>
+<div class="fm"><small>Төмен үдеу</small><div class="big">P = m(g − a)</div>a = g → P = 0</div>
+<div class="fm"><small>Дөңес / ойыс көпір</small><div class="big">P = m(g ∓ {v²|R})</div>Дөңесте минус, ойыста плюс</div>
+<div class="fm"><small>Асқын салмақ еселігі</small><div class="big">n = {P|mg}</div></div>
+<div class="fm"><small>Үйкеліс күші</small><div class="big">F = μN</div>Горизонталь бетте N = mg</div>
+<div class="fm"><small>Ортаның кедергісі</small><div class="big">F = k₁v; F = k₂v²</div>Аз / жоғары жылдамдық</div>
+<div class="fm"><small>Тарту күші</small><div class="big">F = ma + μmg</div>Үдеу + үйкеліс</div>
+</div>
+</div></section>
+
+<section class="band" data-tab="d-labs" id="dlabs"><div class="wrap">
+<h1>Динамика тренажерлары</h1>
+<div class="cols">
+<div>
+<h3 style="margin-top:0">Лифттегі салмақ</h3>
+<div class="fig"><svg id="lift" role="img" aria-label="Лифт және таразы"></svg></div>
+<div class="ctrls">
+<label for="lm">Масса m <output id="lmo"></output><input type="range" id="lm" min="20" max="100" step="5" value="60"></label>
+<label for="la">Үдеу a <output id="lao"></output><input type="range" id="la" min="0" max="10" step="0.5" value="2"></label>
+<label for="ld">Қозғалыс<select id="ld"><option value="up">Жоғары қарай үдейді</option><option value="down">Төмен қарай үдейді</option><option value="none">Бірқалыпты / тыныштықта</option></select></label>
+</div>
+<div class="readout"><span>P = <b id="lp"></b></span><span>mg = <b id="lmg"></b></span></div>
+<p class="verdict" id="lv2"></p>
+<p class="lead" id="lf"></p>
+</div>
+<div>
+<h3 style="margin-top:0">Серіппе: Гук заңы</h3>
+<div class="fig"><svg id="spr" role="img" aria-label="Серіппеге ілінген жүк"></svg></div>
+<div class="ctrls">
+<label for="sk">Әр серіппенің қатаңдығы k <output id="sko"></output><input type="range" id="sk" min="50" max="500" step="50" value="200"></label>
+<label for="sm">Жүк массасы m <output id="smo"></output><input type="range" id="sm" min="0.1" max="2" step="0.1" value="1"></label>
+<label for="sc2">Қосылуы<select id="sc2"><option value="1">Бір серіппе</option><option value="p">Екі серіппе параллель</option><option value="s">Екі серіппе тізбектей</option></select></label>
+</div>
+<div class="readout"><span>k = <b id="sko2"></b></span><span>F = mg = <b id="sf"></b></span><span>Δx = <b id="sx"></b></span></div>
+<p class="lead" id="sfm"></p>
+</div>
+</div>
+</div></section>
+
+<section class="band" data-tab="d-test" id="dtest"><div class="wrap">
+<h1>Динамика: тест</h1>
+<div class="row" style="margin-bottom:14px">
+<label for="dqset" style="font-weight:600">Тақырып:</label>
+<select id="dqset"><option value="all">Барлығы</option><option value="n">Ньютон заңдары</option><option value="h">Деформация, Гук заңы</option><option value="w">Салмақ, салмақсыздық</option><option value="f">Үйкеліс, кедергі</option></select>
+<label for="dqn" style="font-weight:600">Сұрақ саны:</label>
+<select id="dqn"><option>10</option><option selected>15</option><option value="99">Барлығы</option></select>
+<button class="btn" id="dqstart">Бастау</button>
+<span id="dbest" class="lead" style="margin:0"></span>
+</div>
+<div class="quiz" id="dqbox"></div>
+</div></section>
+
+<section class="band alt" data-tab="d-sor" id="dsor"><div class="wrap">
+<h1>Динамика: сынақ СОР</h1>
+<p class="lead">Мұғалімнің презентациялары мен тапсырмалары бойынша жаттығу нұсқасы (ресми СОР емес). 12 тапсырма, 24 балл, 25 минут. g = 10 Н/кг. Әр жолы сандар жаңарады.</p>
+<div class="sorbar" id="dsorBar" hidden><span>Уақыт: <b id="dsorTime">25:00</b></span><span id="dsorScore"></span></div>
+<div id="dsorIntro" class="task"><p style="margin-top:0"><b>Қалай өтеді:</b> «Бастау» бас, таймер іске қосылады. Соңында «Тапсыру» бас. Тест пен есептер автоматты тексеріледі, ашық сұрақты дескрипторлар бойынша өзің бағалайсың.</p><button class="btn" id="dsorStart">Бастау</button></div>
+<form id="dsorForm" hidden></form>
+</div></section>
+
+<section class="band" data-tab="d-tasks" id="dtasks"><div class="wrap">
+<h1>Динамика: есеп шығару</h1>
+<p class="lead">Әр басқан сайын жаңа сандар. Жауапты енгіз, қате болса толық шешімі көрсетіледі.</p>
+<div class="gen">
+<div class="row" style="justify-content:space-between"><span id="dgtag" class="tag"></span><span id="dgscore" class="lead" style="margin:0"></span></div>
+<p id="dgq" style="font-size:18px;font-weight:600;max-width:none"></p>
+<div class="row"><input type="number" id="dga" step="any" inputmode="decimal" aria-label="Жауап"><span id="dgunit" style="font-weight:600"></span><button class="btn" id="dgcheck">Тексеру</button><button class="btn ghost" id="dgnext">Келесі есеп</button></div>
+<div id="dgres" class="expl" style="display:none"></div>
+</div>
+<h3>Презентациялардағы есептер (жауаптарымен)</h3>
+<details><summary>Лифт: 80 кг ғарышкер, зымыран 15 м/с² үдеумен жоғары</summary><div class="sol"><p>P = m(g + a) = 80·(10 + 15) = <b>2000 Н = 2 кН</b>.</p></div></details>
+<details><summary>5000 Н-ға шыдайтын арқан, 400 кг жүк: ең үлкен үдеу?</summary><div class="sol"><p>T = m(g + a) → a = {T|m} − g = {5000|400} − 10 = <b>2,5 м/с²</b>.</p></div></details>
+<details><summary>Дөңес көпір: 2 т автомобиль, R = 40 м, v = 36 км/сағ</summary><div class="sol"><p>v = 10 м/с. P = m(g − {v²|R}) = 2000·(10 − 2,5) = <b>15 000 Н = 15 кН</b>.</p></div></details>
+<details><summary>Алтыбақан: 50 кг бала, l = 4 м, төменгі нүктеде v = 6 м/с</summary><div class="sol"><p>P = m(g + {v²|R}) = 50·(10 + {36|4}) = 50·19 = <b>950 Н</b>.</p></div></details>
+<details><summary>А және В нүктелері: m = 40 кг; R₁ = 20 м, v₁ = 10 м/с (ойыс); R₂ = 10 м, v₂ = 5 м/с (дөңес)</summary><div class="sol"><p>A: P = 40·(10 + {100|20}) = <b>600 Н</b>. B: P = 40·(10 − {25|10}) = <b>300 Н</b>.</p></div></details>
+<details><summary>Салмақ 2 есе артуы / 2 есе кемуі үшін үдеу?</summary><div class="sol"><p>m(g + a₁) = 2mg → <b>a₁ = g</b> (жоғары). m(g − a₂) = {mg|2} → <b>a₂ = {g|2}</b> (төмен).</p></div></details>
+<details><summary>Серіппелер: 200 Н/м және 300 Н/м</summary><div class="sol"><p>Параллель: k = 200 + 300 = <b>500 Н/м</b>. Тізбектей: k = {200·300|200 + 300} = <b>120 Н/м</b>.</p></div></details>
+<details><summary>Парашютші тұрақты жылдамдықпен түседі. Ауа кедергісі неге тең?</summary><div class="sol"><p>Жылдамдық тұрақты → a = 0 → теңәрекет күш нөлге тең (1-заң). Сондықтан <b>F<sub>кед</sub> = mg</b> — жалпы ауырлық күшіне тең.</p></div></details>
+<details><summary>Тік жоғары лақтырылған дене: 40 г, v₀ = 30 м/с, ең биікке 2,5 с-та жетті. Ауаның орташа кедергісі?</summary><div class="sol"><p>Баяулау a = {v₀|t} = {30|2,5} = 12 м/с². Жоғары қозғалғанда ауырлық та, кедергі де төмен бағытталған: m·a = mg + F → F = m(a − g) = 0,04·(12 − 10) = <b>0,08 Н</b>.</p></div></details>
+<details><summary>Автомобиль 14 м/с жылдамдықпен R = 100 м бұрылыстан сырғанамай өтуі үшін μ кем дегенде?</summary><div class="sol"><p>Үйкеліс центрге тартқыш күшті береді: μmg = {mv²|R} → μ = {v²|gR} = {196|1000} ≈ <b>0,2</b>.</p></div></details>
+</div></section>
+
+<section class="band alt" data-tab="d-cards" id="dcards"><div class="wrap">
+<h1>Динамика: карточкалар</h1>
+<div class="row" style="margin-bottom:12px"><button class="btn ghost" id="dcOpen">Бәрін ашу</button><button class="btn ghost" id="dcClose">Бәрін жабу</button></div>
+<div class="cards" id="dcardGrid"></div>
+<h2 style="margin-top:32px">Терминдер сөздігі (қазақша — орысша)</h2>
+<div class="scroll"><table class="gl"><thead><tr><th>Қазақша</th><th>Орысша</th></tr></thead><tbody>
+<tr><td>Инерция</td><td>Инерция</td></tr><tr><td>Инерттілік</td><td>Инертность</td></tr><tr><td>Үдеу</td><td>Ускорение</td></tr><tr><td>Теңәрекет (тең әсерлі, қорытқы) күш</td><td>Равнодействующая сила</td></tr><tr><td>Әрекет / қарсы әрекет</td><td>Действие / противодействие</td></tr><tr><td>Деформация</td><td>Деформация</td></tr><tr><td>Серпімді / пластикалық</td><td>Упругая / пластическая</td></tr><tr><td>Созылу, сығылу</td><td>Растяжение, сжатие</td></tr><tr><td>Бұралу, майысу, ығысу</td><td>Кручение, изгиб, сдвиг</td></tr><tr><td>Серпімділік күші</td><td>Сила упругости</td></tr><tr><td>Қатаңдық</td><td>Жёсткость</td></tr><tr><td>Ұзару</td><td>Удлинение</td></tr><tr><td>Тізбектей / параллель</td><td>Последовательно / параллельно</td></tr><tr><td>Салмақ</td><td>Вес</td></tr><tr><td>Салмақсыздық</td><td>Невесомость</td></tr><tr><td>Асқын салмақ</td><td>Перегрузка</td></tr><tr><td>Тірек / аспа</td><td>Опора / подвес</td></tr><tr><td>Үйкеліс күші</td><td>Сила трения</td></tr><tr><td>Сырғанау / домалау / тыныштық үйкелісі</td><td>Трение скольжения / качения / покоя</td></tr><tr><td>Үйкеліс коэффициенті</td><td>Коэффициент трения</td></tr><tr><td>Ортаның кедергі күші</td><td>Сила сопротивления среды</td></tr><tr><td>Тұтқырлық</td><td>Вязкость</td></tr><tr><td>Тарту күші</td><td>Сила тяги</td></tr><tr><td>Бірқалыпты түзусызықты қозғалыс</td><td>Равномерное прямолинейное движение</td></tr>
+</tbody></table></div>
+</div></section>
+
+<header class="band" data-tab="scale">
+<div class="wrap">
+<h1>Тепе-теңдік таразысы</h1>
+<p class="lead">9-сынып физикасы, 5-тарау (5.1 және 5.2). Барлық материал оқулық мәтініне негізделген, g = 10 Н/кг. Жоғарыдағы қойындылар арқылы бөлімдерге өт.</p>
+<p style="max-width:none">Ілмекті бас немесе <b>+</b> / <b>−</b> батырмаларымен жүк қос не алып таста. Әр ілмектің осьтен қашықтығы (иіні) жазылған. Таразы теңеседі, егер <b>сол жақ моменттердің қосындысы = оң жақ моменттердің қосындысы</b> (моменттер ережесі, ΣM⁺ = ΣM⁻).</p>
+<div class="fig" id="scFig"><svg id="sc" role="img" aria-label="Тепе-теңдік таразысы"></svg></div>
+<div class="scread">
+<div class="side sl"><span class="lab">Сол жақ<span class="lx"> — сағат тіліне қарсы бұрады</span></span><div id="sumL" class="calc"></div></div>
+<div class="sign" id="sign">=</div>
+<div class="side sr"><span class="lab">Оң жақ<span class="lx"> — сағат тілімен бұрады</span></span><div id="sumR" class="calc"></div></div>
+</div>
+<p class="verdict" id="scv"></p>
+<div class="pad" id="pad"><div class="padrow" id="padL"></div><div class="padrow" id="padR"></div></div>
+<div class="row" style="margin-top:14px">
+<label for="wL" style="font-weight:600">Сол жақтағы бір жүк <select id="wL"><option value="1">1 Н</option><option value="2">2 Н</option><option value="5">5 Н</option></select></label>
+<label for="wR" style="font-weight:600">Оң жақтағы бір жүк <select id="wR"><option value="1">1 Н</option><option value="2">2 Н</option><option value="5">5 Н</option></select></label>
+</div>
+<div class="row" style="margin-top:10px"><button class="btn" id="scTask">Тапсырма алу</button><button class="btn ghost" id="scEx">Мысал</button><button class="btn ghost" id="scClr">Тазалау</button></div>
+<p id="scMsg" style="font-weight:600;max-width:none;margin-top:12px"></p>
+</div>
+</header>
+
+
+
+<section data-tab="notes" class="band alt" id="short"><div class="wrap">
+<h2>Қысқаша: ең басты 6 ереже</h2>
+<div class="formulas">
+<div class="fm"><small>Тепе-теңдік деген не?</small><p>Дене тыныштықта тұр, қозғалмайды да, айналмайды да.</p></div>
+<div class="fm"><small>Қозғалмауы үшін</small><div class="big">ΣF⃗ = 0</div><p>Барлық күштер бір-бірін жояды (1-шарт).</p></div>
+<div class="fm"><small>Айналмауы үшін</small><div class="big">ΣM⃗ = 0</div><p>Барлық моменттер бір-бірін жояды (2-шарт).</p></div>
+<div class="fm"><small>Момент — бұрау күші</small><div class="big">M = F·d</div><p>Күш үлкен немесе иін ұзын болса, бұрау оңай.</p></div>
+<div class="fm"><small>Таразы ережесі</small><div class="big">F₁·d₁ = F₂·d₂</div><p>Сол жақтың моменті = оң жақтың моменті.</p></div>
+<div class="fm"><small>Қос күш</small><p>Тең, қарама-қарсы, параллель екі күш: денені жылжытпайды, бірақ айналдырады (руль, банка қақпағы).</p></div>
+</div>
+</div></section>
+
+<section data-tab="notes" class="band" id="t51"><div class="wrap">
+<h2>5.1 Денелердің тепе-теңдігі. Қос күш</h2>
+<p><b>Тірек сөздер:</b> тепе-теңдік, эквивалент күштер.</p>
+<div class="def"><b>Статика</b> — механикалық тепе-теңдік түрлері мен денелердің тепе-теңдік күйде болу шарттарын қарастыратын механика бөлімі.</div>
+<p>Егер тепе-теңдік шарттары орындалмаса, дене тыныштық күйінен шығып, қозғала бастайды. Әсер салдарынан дене өз осінің маңында айналмалы қозғалысқа түсе алады.</p>
+<div class="cols">
+<div>
+<h3>Теңәрекет күші</h3>
+<div class="def">Денеге әсер ететін бірнеше күштің орнына олардың әсерін алмастыратын бір ғана күшті <b>теңәрекет күші</b> деп атайды.</div>
+<p>Ол дененің тепе-теңдігін сақтау немесе қозғалыс күйін өзгеріссіз ұстау үшін басқа күштердің әсерін толықтай алмастыратын күш ретінде қарастырылады. Теңәрекет күші мен теңәсерлі күш бір мағынада қолданылады.</p>
+<p>Теңәрекет күшін <b>геометриялық (векторлық) тәсілмен</b> табады. Егер күштер денеге бұрыш жасап әсер етсе, оларды әсер ету сызықтары бойымен қиылысу нүктесіне параллель көшіріп, векторларды қосу ережесі арқылы теңәрекет күші анықталады (5.2-сурет).</p>
+<p>Керісінше, бір күшті екі немесе одан көп құраушыларға <b>жіктеуге</b> болады. Бұл жағдайда теңәрекет күштің шамасы мен бағыты өзгермейді.</p>
+</div>
+<div>
+<h3>Қос күш</h3>
+<div class="def"><b>Қос күштер</b> деп модульдері тең, бірақ қарама-қарсы бағытталған екі параллель күштер жүйесін айтамыз.</div>
+<p>Банка қақпағын бұрағанда саусақтар қарама-қарсы бағытта әсер етеді — бұл қос күштің мысалы. Күштердің теңәрекеті нөлге тең, бірақ <b>айналдырушы күш моменті</b> пайда болады, сондықтан қақпақ өз осі маңында айнала бастайды.</p>
+<p>Рульді бұрғанда (5.4-сурет) екі қол бір-біріне қарама-қарсы бағытта, бірақ тең күшпен әсер етеді: теңәрекеті нөлге тең, ал айналдырушы момент пайда болады да, руль ось маңында бұрылады. Демек, денеге түсірілген қос күш оны ось маңында айналдырады.</p>
+<p>Бұл жағдай денелердің тепе-теңдігі күштерге ғана емес, күш моменттеріне де байланысты екенін көрсетеді.</p>
+</div>
+</div>
+<h3>Тепе-теңдіктің екі шарты</h3>
+<div class="cols">
+<div class="fm"><small>Бірінші шарт (5.1)</small><div class="big">ΣF⃗ = F⃗₁ + F⃗₂ + … + F⃗ₙ = 0</div>Ілгерілемелі қозғалған денеге әсер еткен барлық күштердің векторлық қосындысы нөлге тең болғанда дене тепе-теңдік күйде болады.</div>
+<div class="fm"><small>Екінші шарт (5.2)</small><div class="big">ΣM⃗ = M⃗₁ + M⃗₂ + … + M⃗ₙ = 0</div>Бекітілген осьтен айналған денеге әсер ететін барлық күш моменттерінің векторлық қосындысы нөлге тең болса, дене тепе-теңдік күйде болады. M⃗ — күш моменті векторы.</div>
+</div>
+<h3>Моменттер ережесі</h3>
+<p>Егер сағат тіліне қарсы бағытталған айналдырушы күш моменті сағат тілімен бағытталған күш моментіне тең болса, онда дене бекітілген оське қатысты тепе-теңдік күйде болады. Бұл жағдайда барлық айналдырушы күш моменттерінің қосындысы нөлге тең.</p>
+<h3>Тепе-теңдік түрлері (5.5-сурет)</h3>
+<div class="eq3" id="eq3">
+<figure><svg viewBox="0 0 120 80" aria-label="Ойыс бет ішіндегі шар"><path d="M10 10 A50 50 0 0 0 110 10" fill="none" stroke="currentColor" stroke-width="4"/><circle id="b1" r="8" fill="var(--blue)"/></svg><figcaption>Орнықты<span>F күші денені тепе-теңдік күйге қайтаруға бағытталған</span></figcaption></figure>
+<figure><svg viewBox="0 0 120 80" aria-label="Дөңес беттің төбесіндегі шар"><path d="M10 78 A50 50 0 0 1 110 78" fill="none" stroke="currentColor" stroke-width="4"/><circle id="b2" r="8" fill="var(--red)"/></svg><figcaption>Орнықсыз<span>F күші денені тепе-теңдік күйден алыстатуға бағытталған</span></figcaption></figure>
+<figure><svg viewBox="0 0 120 80" aria-label="Горизонталь беттегі шар"><line x1="5" y1="60" x2="115" y2="60" stroke="currentColor" stroke-width="4"/><circle id="b3" r="8" fill="var(--ink)"/></svg><figcaption>Бейтарап<span>Теңәрекет күш F нөлге тең</span></figcaption></figure>
+</div>
+<div class="row" style="margin-top:12px"><button class="btn ghost" id="push">Шарларды итеріп көр</button><span class="lead" style="margin:0">Ауытқығаннан кейін әр шар өзін қалай ұстайтынына қара.</span></div>
+<h3>Бұл қызық! Биомеханика</h3>
+<p>Адамның қол-аяқ сүйектері мен буындары тірек және қозғалыс қызметтерін атқарады. Физика тілінде әрбір қозғалмалы сүйек — <b>иіндік (рычаг)</b>, ал буын — оның <b>тірек нүктесі</b>. Адамның табан сүйегі тұтас денені көтеріп тұрады. Жүкті көтергенде буындарда айналдырушы момент пайда болады, сондықтан жүкті созылған қолмен ұстау қиын, ал денеге жақындатқанда ұстау жеңілдейді.</p>
+</div></section>
+
+<section data-tab="notes" class="band alt" id="t52"><div class="wrap">
+<h2>5.2 Күш моменті. Моменттер ережесі</h2>
+<p><b>Тірек сөздер:</b> күш иіні, күш моменті.</p>
+<p>Есікті тұтқасынан ашу оңай, ал топсаға жақын жерден ашу үшін әлдеқайда көп күш керек. Себебі денені ось маңында айналдыру үшін күштің шамасын ғана емес, оның әсер ету нүктесінің осьтен қашықтығын да білу маңызды.</p>
+<div class="def"><b>Күш иіні (d)</b> деп айналу осінен күштің әсер ету сызығына дейінгі ең қысқа қашықтықты айтады.</div>
+<div class="def"><b>Күш моменті</b> — күш пен күш иінінің көбейтіндісі: <span class="f">M = F·d</span> (5.3). Мұндағы M — күш моменті (Н·м), F — күш (Н), d — күш иіні (м). ХБЖ-дағы өлшем бірлігі — <b>Ньютон-метр (Н·м)</b>, арнайы атауы жоқ.</div>
+<div class="cols">
+<div>
+<h3>Есік мысалы (5.12-сурет)</h3>
+<p>• Күш есіктің тұтқасына, айналу осінен <b>d</b> қашықтықта перпендикуляр түсірілсе: <span class="f">M = F·d</span>.</p>
+<p>• Күш есіктің ортасына, <b>{d|2}</b> қашықтықта перпендикуляр түсірілсе: <span class="f">M = F·{d|2}</span>. Моменттің шамасы бірдей болуы үшін күшті <b>2 есе арттыру</b> керек.</p>
+<p>• Күш тұтқаға θ бұрыш жасап түсірілсе: <span class="f">M = F·d·sin θ</span>. Есікті тек күштің перпендикуляр құраушысы F·sin θ айналдырады, сондықтан бұрыш азайған сайын момент те кемиді.</p>
+</div>
+<div>
+<h3>Жалпы жағдай</h3>
+<p>Күш иінтіректе α бұрышпен түсірілсе: <span class="f">M = F·d·sin α</span> (5.4), мұндағы d — айналу осінен күш түсірілген нүктеге дейінгі қашықтық, α — күш пен радиус-вектор арасындағы бұрыш.</p>
+<p>Күш иінін табу үшін O нүктесінен күштің әсер ету сызығына перпендикуляр түсіреміз (5.14-сурет). Кілтпен бұранданы әртүрлі бұрышпен бұрағанда күш иіні мен күш моменті өзгереді (5.15-сурет).</p>
+<p>Күш моменті — шамасымен қатар <b>бағытымен</b> де сипатталатын шама: ол денені сағат тілімен немесе сағат тіліне қарсы айналдыруға тырысады. Бағытын <b>оң қол ережесі (оң бұрғы ережесі)</b> арқылы анықтайды (5.16-сурет).</p>
+</div>
+</div>
+<h3>Моменттер ережесі</h3>
+<p>Бекітілген осьтің маңайында айнала алатын дене тепе-теңдікте болу үшін сағат тілі бағытымен айналдыратын күш моменттерінің қосындысы сағат тіліне қарсы бағытта айналдыратын күш моменттерінің қосындысына тең болуы керек: <span class="f">ΣM⁺ = ΣM⁻</span>.</p>
+<h3>Екі жіпке ілінген дене (5.18-сурет)</h3>
+<p>Тепе-теңдік шарты: R⃗ + P⃗ = 0, яғни R = P = mg. Мұндағы R = 2T·cos{α|2}. Сонда <span class="f">T = {mg|2·cos{α|2}}</span>. Бұрыш 0° болса T = {mg|2}; бұрыш 180°-қа жақындаса T → ∞. Демек, жіптер арасындағы бұрыш артқан сайын керілу күші де артады.</p>
+<h3>Сен білесің бе?</h3>
+<p>Ахилес сіңірі — адам денесіндегі ең мықты сіңір. Оның тудыратын F күші тобық буынына қатысты сағат тілінің бағытымен (теріс) айналдырушы момент тудырады (5.11-сурет).</p>
+<h3>Тарау қорытындысы</h3>
+<p>Көп жағдайда статиканы динамиканың жеке жағдайлары деп қарастырады. Дене тепе-теңдікте болады, егер: дене тыныштықта болса, оның үдеуі нөлге тең; барлық күштердің геометриялық қосындысы нөлге тең болса. Абсолют қатты дене үшін бұл — <b>бірінші шарт</b>. Іс жүзінде денені еркін қозғалуға бермейтін, оны шектейтін дене <b>байланыс</b> деп аталады (серіппеге не жіпке ілінген жүк, бекітілген осьтегі дене, машина рөлі т.с.с.). Оське бекітілген дене үшін күш моменттерінің алгебралық қосындысы нөлге тең болуы керек — бұл <b>екінші шарт</b>.</p>
+</div></section>
+
+<section class="band alt" data-tab="notes" id="t53"><div class="wrap">
+<h2>13–14 сабақ презентациясынан қосымша</h2>
+<div class="cols">
+<div>
+<p><b>Тепе-теңдік</b> — дененің тыныштықта, бірқалыпты түзусызықты қозғалыста немесе қозғалмайтын оське қатысты бірқалыпты айналып тұрған күйі.</p>
+<p><b>Абсолют қатты дене</b> — деформациясын ескермеуге болатын дене.</p>
+<div class="def"><b>Ауырлық центрі</b> — дененің әр бөлігіне әсер ететін барлық параллель ауырлық күштерінің қорытқы күші өтетін нүкте. Оны алғаш Архимед анықтаған.</div>
+<h3>Жұп күштер (қос күш)</h3>
+<p>Бір денеге түсірілген, әсер ету сызықтары параллель, бір түзуде жатпайтын, шамасы тең, бағыттары қарама-қарсы екі күш. <b>Жұп иіні h</b> — күштердің әсер ету сызықтары арасындағы ең аз қашықтық. <b>Жұп моменті</b> <span class="f">M = F·h</span>.</p>
+<p>Моменттері тең жұптар <b>эквивалентті</b>. Жұптардың тепе-теңдігі: моменттердің алгебралық қосындысы нөлге тең.</p>
+<p><b>Таңба туралы:</b> презентацияда сағат тілімен айналдыратын момент — оң (M &gt; 0), ал оқулықта (Ахилес сіңірі мысалы) — теріс. Мұғалімнің белгілеуін қолдан; моменттер ережесі ΣM⁺ = ΣM⁻ екі жағдайда да бірдей.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Тепе-теңдік түрлері және энергия</h3>
+<div class="scroll"><table class="gl"><thead><tr><th>Түрі</th><th>Белгісі</th><th>Eп</th></tr></thead><tbody>
+<tr><td>Орнықты</td><td>Ауырлық центрі тіреу нүктесінен төмен; ауытқыса, қайта оралады</td><td>min</td></tr>
+<tr><td>Орнықсыз</td><td>Тіреу нүктесі ауырлық центрінен төмен; ауытқыса, құлайды</td><td>max</td></tr>
+<tr><td>Талғаусыз (бейтарап)</td><td>Кез келген қалпында тепе-теңдік сақталады</td><td>const</td></tr>
+</tbody></table></div>
+<h3>Дене құлай ма? (алгоритм)</h3>
+<p>1) Ауырлық центрін табамыз. 2) Одан вертикаль төмен ауырлық күшінің векторын сызамыз. 3) Әсер ету сызығы <b>тірек ауданы арқылы өтсе — дене құламайды</b>, өтпесе — құлайды.</p>
+<p>Дене орнықтырақ болады, егер: <b>табанының ауданы үлкен</b>, <b>ауырлық центрі төмен</b>, массасы үлкен болса. Мысал: тік отырып, аяқты 90° қойып, алға еңкеймей тұра алмаймыз — ауырлық центрі табан арқылы өтпейді.</p>
+</div>
+</div>
+</div></section>
+
+<section data-tab="formulas" class="band" id="formulas"><div class="wrap">
+<h2>Барлық формулалар бір жерде</h2>
+<div class="formulas">
+<div class="fm"><small>Тепе-теңдіктің 1-шарты</small><div class="big">ΣF⃗ = 0</div>Барлық күштердің векторлық қосындысы нөлге тең</div>
+<div class="fm"><small>Тепе-теңдіктің 2-шарты</small><div class="big">ΣM⃗ = 0</div>Барлық күш моменттерінің қосындысы нөлге тең</div>
+<div class="fm"><small>Күш моменті (5.3)</small><div class="big">M = F·d</div>M — Н·м, F — Н, d — м</div>
+<div class="fm"><small>Бұрышпен түскен күш (5.4)</small><div class="big">M = F·d·sin α</div>F·sin α — перпендикуляр құраушы</div>
+<div class="fm"><small>Моменттер ережесі</small><div class="big">ΣM⁺ = ΣM⁻</div>Сағат тілімен = сағат тіліне қарсы</div>
+<div class="fm"><small>Рычаг тепе-теңдігі</small><div class="big">F₁·d₁ = F₂·d₂</div>Моменттер ережесінің екі күшке арналған түрі</div>
+<div class="fm"><small>Ауырлық күші</small><div class="big">P = mg</div>g = 10 Н/кг</div>
+<div class="fm"><small>Екі жіп, α бұрыш</small><div class="big">T = {mg|2·cos{α|2}}</div>α = 0° → T = {mg|2}</div>
+</div>
+</div></section>
+
+<section data-tab="labs" class="band alt" id="labs"><div class="wrap">
+<h2>Тренажерлар</h2>
+<div class="cols">
+<div>
+<h3 style="margin-top:0">Кілт: күш иіні және бұрыш</h3>
+<div class="fig"><svg id="wr" role="img" aria-label="Кілт, күш және күш иіні"></svg></div>
+<div class="ctrls">
+<label for="wf">Күш F <output id="wfo"></output><input type="range" id="wf" min="10" max="100" step="5" value="40"></label>
+<label for="wa">Бұрыш α <output id="wao"></output><input type="range" id="wa" min="10" max="170" value="60"></label>
+<label for="wr0">Кілт ұзындығы r <output id="wro"></output><input type="range" id="wr0" min="10" max="50" step="5" value="30"></label>
+</div>
+<div class="readout"><span>d = r·sin α = <b id="wd"></b></span><span>M = F·d = <b id="wm"></b></span></div>
+<p class="lead">α = 90° болғанда күш иіні ең үлкен, демек момент те ең үлкен.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Екі жіпке ілінген жүк</h3>
+<div class="fig"><svg id="th" role="img" aria-label="Екі жіпке ілінген жүк"></svg></div>
+<div class="ctrls">
+<label for="tm">Масса m <output id="tmo"></output><input type="range" id="tm" min="1" max="10" value="2"></label>
+<label for="ta">Жіптер арасындағы бұрыш α <output id="tao"></output><input type="range" id="ta" min="0" max="170" step="5" value="120"></label>
+</div>
+<div class="readout"><span>P = mg = <b id="tp"></b></span><span>T = <b id="tt"></b></span></div>
+<p class="lead">Оқулықтағы мысал: m = 2 кг, α = 120° → T = 20 Н.</p>
+</div>
+</div>
+</div></section>
+
+<section data-tab="test" class="band" id="quiz"><div class="wrap">
+<h2>Тест</h2>
+<div class="row" style="margin-bottom:14px">
+<label for="qset" style="font-weight:600">Тақырып:</label>
+<select id="qset"><option value="all">Барлығы</option><option value="5.1">5.1 Тепе-теңдік, қос күш</option><option value="5.2">5.2 Күш моменті</option></select>
+<label for="qn" style="font-weight:600">Сұрақ саны:</label>
+<select id="qn"><option>10</option><option selected>15</option><option value="99">Барлығы</option></select>
+<button class="btn" id="qstart">Бастау</button>
+<span id="best" class="lead" style="margin:0"></span>
+</div>
+<div class="quiz" id="qbox"></div>
+</div></section>
+
+<section data-tab="sor" class="band alt" id="sor"><div class="wrap">
+<h2>Сынақ СОР</h2>
+<p class="lead">Оқулық бойынша құрастырылған жаттығу нұсқасы (ресми СОР емес). 12 тапсырма, 24 балл, 25 минут. g = 10 Н/кг. Әр жолы сандар жаңарады.</p>
+<div class="sorbar" id="sorBar" hidden><span>Уақыт: <b id="sorTime">25:00</b></span><span id="sorScore"></span></div>
+<div id="sorIntro" class="task"><p style="margin-top:0"><b>Қалай өтеді:</b> «Бастау» батырмасын бас, таймер іске қосылады. Барлық тапсырманы орында, соңында «Тапсыру» бас. Тест пен есептер автоматты тексеріледі, ал ашық сұрақтарды үлгі жауаппен салыстырып, дескрипторлар бойынша өзің бағалайсың.</p><button class="btn" id="sorStart">Бастау</button></div>
+<form id="sorForm" hidden></form>
+</div></section>
+
+<section data-tab="tasks" class="band" id="gen"><div class="wrap">
+<h2>Есеп шығару тренажері</h2>
+<p class="lead">Әр басқан сайын жаңа сандар. Жауапты енгіз, қате болса толық шешімі көрсетіледі.</p>
+<div class="gen">
+<div class="row" style="justify-content:space-between"><span id="gtag" class="tag"></span><span id="gscore" class="lead" style="margin:0"></span></div>
+<p id="gq" style="font-size:18px;font-weight:600;max-width:none"></p>
+<div class="row"><input type="number" id="ga" step="any" inputmode="decimal" aria-label="Жауап"><span id="gunit" style="font-weight:600"></span><button class="btn" id="gcheck">Тексеру</button><button class="btn ghost" id="gnext">Келесі есеп</button></div>
+<div id="gres" class="expl" style="display:none"></div>
+</div>
+<h3>Оқулықтағы шешілген мысалдар</h3>
+<details open><summary>Балка мен шамдар (5.6-сурет)</summary><div class="sol">
+<p>Массасы 5 кг ағаш балка үйдің шатырына A және B тіректерінде бекітілген. Ұштарына массасы 2 кг екі шам ілінген (ұштары тіректерден 0,5 м, тіректер арасы 2 м). A және B тіректеріне түсірілген күштерді тап.</p>
+<p>1) Күштер: A, B тіректерінде — жоғары; шамдардың ауырлық күштері (2 кг) және балканың ауырлық күші (5 кг) — төмен.<br>2) Моменттер ережесі: M_A + M_B = M + M₁ + M₂.<br>3) Тепе-теңдік шарты: F_A + F_B = Mg + 2mg = 50 Н + 40 Н = 90 Н.<br>Жүйе симметриялы, F_A = F_B, сондықтан <b>F_A = F_B = 45 Н</b>.</p>
+</div></details>
+<details><summary>Екі жіпке ілінген дене (5.18-сурет)</summary><div class="sol">
+<p>Массасы 2 кг дене екі жағынан бірдей жіпке ілінген, жіптер арасындағы бұрыш 120°. Керілу күші неге тең?</p>
+<p>R⃗ + P⃗ = 0 → R = P = mg. R = 2T·cos{α|2}. Сонда 2T·cos{α|2} = mg → T = {mg|2·cos{α|2}} = {20 Н|2·cos 60°} = {20 Н|2·0,5} = <b>20 Н</b>. α = 0° болса T = 10 Н; α → 180° болса T → ∞.</p>
+</div></details>
+</div></section>
+
+<section data-tab="tasks" class="band alt" id="book"><div class="wrap">
+<h2>Оқулық сұрақтарына түсіндірме</h2>
+<p class="lead">Мәтіннен жауабын шығаруға болатын сұрақтар. Алдымен өзің ойлан, кейін аш.</p>
+<div id="bookList"></div>
+</div></section>
+
+<section data-tab="cards" class="band" id="cards"><div class="wrap">
+<h2>Карточкалар: анықтамаларды жатта</h2>
+<div class="row" style="margin-bottom:12px"><button class="btn ghost" id="cOpen">Бәрін ашу</button><button class="btn ghost" id="cClose">Бәрін жабу</button></div>
+<div class="cards" id="cardGrid"></div>
+</div></section>
+
+<section data-tab="cards" class="band alt" id="dict"><div class="wrap">
+<h2>Терминдер сөздігі (қазақша — орысша)</h2>
+<div class="scroll"><table class="gl"><thead><tr><th>Қазақша</th><th>Орысша</th></tr></thead><tbody>
+<tr><td>Тепе-теңдік</td><td>Равновесие</td></tr><tr><td>Статика</td><td>Статика</td></tr><tr><td>Теңәрекет (теңәсерлі) күші</td><td>Равнодействующая сила</td></tr><tr><td>Қос күш</td><td>Пара сил</td></tr><tr><td>Күш моменті</td><td>Момент силы</td></tr><tr><td>Күш иіні</td><td>Плечо силы</td></tr><tr><td>Айналу осі</td><td>Ось вращения</td></tr><tr><td>Моменттер ережесі</td><td>Правило моментов</td></tr><tr><td>Орнықты тепе-теңдік</td><td>Устойчивое равновесие</td></tr><tr><td>Орнықсыз тепе-теңдік</td><td>Неустойчивое равновесие</td></tr><tr><td>Бейтарап тепе-теңдік</td><td>Безразличное равновесие</td></tr><tr><td>Иіндік (рычаг)</td><td>Рычаг</td></tr><tr><td>Тірек нүктесі</td><td>Точка опоры</td></tr><tr><td>Тіреу, тіреуіш</td><td>Опора</td></tr><tr><td>Керілу күші</td><td>Сила натяжения</td></tr><tr><td>Ауырлық күші</td><td>Сила тяжести</td></tr><tr><td>Сағат тілімен / сағат тіліне қарсы</td><td>По часовой / против часовой стрелки</td></tr><tr><td>Оң қол (оң бұрғы) ережесі</td><td>Правило правой руки (правого винта)</td></tr><tr><td>Байланыс</td><td>Связь</td></tr><tr><td>Ілгерілемелі қозғалыс</td><td>Поступательное движение</td></tr><tr><td>Топса</td><td>Дверная петля</td></tr><tr><td>Сіңір</td><td>Сухожилие</td></tr>
+</tbody></table></div>
+</div></section>
+
+<div class="band pn" id="pn"><div class="wrap row" style="justify-content:space-between"><a class="btn ghost" id="pPrev" href="#scale">← Алдыңғы</a><a class="btn" id="pNext" href="#notes">Келесі →</a></div></div>
+<footer class="band"><div class="wrap">
+<p>Дереккөз: Динамика — мұғалімнің 1–10 сабақ презентациялары мен тапсырмалары (Teams, 9А Физика, 2-тоқсан). Статика — Физика 9, НЗМ оқулығы, 5.1 «Денелердің тепе-теңдігі. Қос күш» және 5.2 «Күш моменті. Моменттер ережесі», 85–94 беттер. Есептерде g = 10 Н/кг. Сынақ СОР — жаттығуға арналған, ресми СОР емес.</p>
+</div></footer>
+
+<script>
+{
+const FR=t=>{t=String(t).replace(/(.)\u20D7/g,'<span class="v">$1</span>');let p;do{p=t;t=t.replace(/\{([^{}|]+)\|([^{}|]+)\}/g,'<span class="fr"><span>$1</span><span>$2</span></span>')}while(t!==p);return t};
+document.querySelectorAll('section.band').forEach(e=>{if(/[|\u20D7]/.test(e.innerHTML))e.innerHTML=FR(e.innerHTML)});
+const $=id=>document.getElementById(id);
+{const root=document.documentElement;let saved=null;try{saved=localStorage.getItem('statika-theme')}catch(e){}
+ const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+ const lab=()=>{$('ttl').textContent=isDark()?'Күндізгі':'Түнгі'};
+ if(saved)root.dataset.theme=saved;lab();
+ $('themeBtn').addEventListener('click',()=>{const t=isDark()?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('statika-theme',t)}catch(e){};lab();if(typeof drawAll==='function')drawAll()});}
+const r1=x=>Math.round(x*100)/100;
+const fmt=x=>String(r1(x)).replace('.',',');
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const arrow=(x1,y1,x2,y2,c,w=3)=>{const a=Math.atan2(y2-y1,x2-x1),h=10;return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}"/><path d="M${x2} ${y2}L${x2-h*Math.cos(a-.45)} ${y2-h*Math.sin(a-.45)}L${x2-h*Math.cos(a+.45)} ${y2-h*Math.sin(a+.45)}Z" fill="${c}"/>`};
+
+/* ---------- tabs ---------- */
+const UT={d:[['d-notes','Конспект'],['d-formulas','Формулалар','Формула'],['d-labs','Тренажер'],['d-test','Тест'],['d-sor','Сынақ СОР','СОР'],['d-tasks','Есептер'],['d-cards','Карточкалар','Карточка']],
+ s:[['scale','Таразы'],['notes','Конспект'],['formulas','Формулалар','Формула'],['labs','Тренажер'],['test','Тест'],['sor','Сынақ СОР','СОР'],['tasks','Есептер'],['cards','Карточкалар','Карточка']]};
+const ALL={};Object.entries(UT).forEach(([u,l])=>l.forEach(x=>ALL[x[0]]=[u,x[1]]));
+let curU='';
+const showTab=(h,keep)=>{const t=ALL[h]?h:(document.getElementById(h)?.closest('[data-tab]')?.dataset.tab||'d-notes');const u=ALL[t][0],L=UT[u];
+ if(u!==curU){curU=u;$('tabs').innerHTML=L.map(x=>`<a class="tab" href="#${x[0]}" data-go="${x[0]}">${x[2]?`<span class="lg">${x[1]}</span><span class="sh">${x[2]}</span>`:x[1]}</a>`).join('');
+  document.querySelectorAll('.unit').forEach(a=>{a.classList.toggle('on',a.dataset.u===u);if(a.dataset.u===u)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+ document.querySelectorAll('[data-tab]').forEach(el=>el.hidden=el.dataset.tab!==t);
+ document.querySelectorAll('.tab').forEach(a=>{const on=a.dataset.go===t;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ const k=L.findIndex(x=>x[0]===t),pv=$('pPrev'),nx=$('pNext');
+ pv.style.visibility=k?'visible':'hidden';if(k)pv.href='#'+L[k-1][0],pv.textContent='← '+L[k-1][1];
+ nx.style.visibility=k<L.length-1?'visible':'hidden';if(k<L.length-1)nx.href='#'+L[k+1][0],nx.textContent=L[k+1][1]+' →';
+ if(ALL[h]||!keep)window.scrollTo(0,0);else document.getElementById(h)?.scrollIntoView();
+};
+addEventListener('hashchange',()=>showTab(location.hash.slice(1),true));
+showTab(location.hash.slice(1),true);
+const tbo=new ResizeObserver(()=>document.documentElement.style.setProperty('--tb',$('topbar').offsetHeight+'px'));tbo.observe($('topbar'));
+
+/* ---------- balance scale ---------- */
+const sc=$('sc');const S={L:[0,0,0,0,0,0,0],R:[0,0,0,0,0,0,0]};let ang=0,goal=0,raf=0,task=false;
+const COL={L:'var(--blue)',R:'var(--red)'};
+const mom=k=>S[k].reduce((a,n,i)=>a+n*i,0)*(+$('w'+k).value);
+['L','R'].forEach(k=>{const idx=k==='L'?[6,5,4,3,2,1]:[1,2,3,4,5,6];
+ $('pad'+k).innerHTML=`<span class="plab" style="color:${COL[k]}">${k==='L'?'Сол жақ':'Оң жақ'}</span>`+idx.map(i=>`<div class="cell"><small>d = ${fmt(i/10)} м</small><button data-k="${k}" data-i="${i}" data-d="-1" aria-label="${k==='L'?'Сол':'Оң'} жақ, ${fmt(i/10)} м: жүкті алу">−</button><b id="c${k}${i}">0</b><button data-k="${k}" data-i="${i}" data-d="1" aria-label="${k==='L'?'Сол':'Оң'} жақ, ${fmt(i/10)} м: жүк қосу">+</button></div>`).join('')});
+const add=(k,i,d)=>{S[k][i]=Math.max(0,Math.min(8,S[k][i]+d));if(!task)$('scMsg').textContent='';update()};
+$('pad').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)add(b.dataset.k,+b.dataset.i,+b.dataset.d)});
+sc.addEventListener('click',e=>{const h=e.target.closest('[data-k]');if(h)add(h.dataset.k,+h.dataset.i,1)});
+const drawSc=()=>{
+ const W=sc.clientWidth,H=sc.clientHeight,cx=W/2,cy=Math.min(86,H*.27),half=Math.min(W*.46,470),u=half/6.6,big=u>=40;if(!W||!H)return;
+ const P=x=>[cx+x*u*Math.cos(ang),cy+x*u*Math.sin(ang)];
+ let s=`<path d="M${cx} ${cy} L${cx-16} ${H-20} L${cx+16} ${H-20}Z" fill="var(--mute)"/><rect x="${cx-70}" y="${H-20}" width="140" height="10" rx="4" fill="var(--mute)"/>`;
+ const [lx,ly]=P(-6.6),[rx,ry]=P(6.6);
+ s+=`<line x1="${lx}" y1="${ly}" x2="${rx}" y2="${ry}" stroke="var(--beam)" stroke-width="12" stroke-linecap="round"/>`;
+ ['L','R'].forEach(k=>{const sg=k==='L'?-1:1;for(let i=1;i<=6;i++){const [x,y]=P(sg*i),n=S[k][i];
+  if(u>=34||i%2===0)s+=`<text x="${x}" y="${y-14}" text-anchor="middle" style="font-size:13px" fill="var(--mute)">${fmt(i/10)}</text>`;s+=`<circle cx="${x}" cy="${y}" r="3.5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>`;
+  if(n){const top=y+14,avail=H-top-30,hw=Math.min(16,avail/n-2);
+   s+=`<line x1="${x}" y1="${y}" x2="${x}" y2="${top}" stroke="var(--ink)" stroke-width="1.5"/>`;
+   for(let j=0;j<n;j++)s+=`<rect x="${x-11}" y="${top+j*(hw+2)}" width="22" height="${hw}" rx="3" fill="${COL[k]}"/>`;
+   if(big)s+=`<text x="${x}" y="${top+n*(hw+2)+14}" text-anchor="middle" style="font-size:13px" fill="${COL[k]}">${n*(+$('w'+k).value)} Н</text>`;}
+  s+=`<rect data-k="${k}" data-i="${i}" x="${x-u/2}" y="${y-28}" width="${u}" height="${H-y+8}" fill="transparent" style="cursor:pointer"/>`;}});
+ s+=`<circle cx="${cx}" cy="${cy}" r="7" fill="var(--ink)"/>`;
+ const mL=mom('L'),mR=mom('R');s+=`<text x="12" y="24" fill="var(--blue)">M = ${fmt(mL/10)} Н·м</text><text x="${W-12}" y="24" text-anchor="end" fill="var(--red)">M = ${fmt(mR/10)} Н·м</text><text x="${cx}" y="24" text-anchor="middle" style="font-size:18px" fill="${mL===mR?'var(--ok)':'var(--ink)'}">${mL===mR?'=':mL>mR?'>':'<'}</text>`;
+ sc.innerHTML=s;
+};
+const tick=()=>{ang+=(goal-ang)*.12;if(Math.abs(goal-ang)<.0005)ang=goal;drawSc();if(ang!==goal)raf=requestAnimationFrame(tick)};
+const update=()=>{
+ const ML=mom('L'),MR=mom('R');
+ ['L','R'].forEach(k=>{const w=+$('w'+k).value,t=S[k].map((n,i)=>n?`${n*w} Н · ${fmt(i/10)} м`:'').filter(Boolean);
+  for(let i=1;i<=6;i++)$('c'+k+i).textContent=S[k][i];
+  $('sum'+k).innerHTML=`<span>${t.length?'M = '+t.join(' + '):'жүк жоқ'}</span><b>${fmt((k==='L'?ML:MR)/10)} Н·м</b>`});
+ $('sign').textContent=ML===MR?'=':ML>MR?'>':'<';
+ const v=$('scv');v.textContent=ML===MR?(ML?'Тепе-теңдік! Моменттер тең: ΣM⁺ = ΣM⁻':'Таразы бос: жүк қос'):ML>MR?'Сол жақтың моменті үлкен: таразы сағат тіліне қарсы бұрылады':'Оң жақтың моменті үлкен: таразы сағат тілімен бұрылады';
+ v.style.color=ML===MR?'var(--ok)':'var(--ink)';
+ if(task&&ML===MR&&MR>0)$('scMsg').innerHTML=`<span style="color:var(--ok)">Жарайсың! Тапсырма орындалды: ${fmt(ML/10)} Н·м = ${fmt(MR/10)} Н·м.</span>`;
+ goal=ML===MR?0:Math.tanh((MR-ML)/3)*12*Math.PI/180;
+ cancelAnimationFrame(raf);if(matchMedia('(prefers-reduced-motion: reduce)').matches){ang=goal;drawSc()}else raf=requestAnimationFrame(tick);
+};
+const clr=()=>{S.L.fill(0);S.R.fill(0)};
+$('wL').addEventListener('change',update);$('wR').addEventListener('change',update);
+$('scClr').addEventListener('click',()=>{clr();task=false;$('scMsg').textContent='';update()});
+$('scEx').addEventListener('click',()=>{clr();task=false;$('wL').value=1;$('wR').value=1;S.L[3]=2;S.R[2]=1;S.R[4]=1;
+ $('scMsg').textContent='Мысал: сол жақ 2 Н · 0,3 м = 0,6 Н·м; оң жақ 1 Н · 0,2 м + 1 Н · 0,4 м = 0,6 Н·м. Моменттер тең, сондықтан таразы түзу тұр.';update()});
+$('scTask').addEventListener('click',()=>{let ok=false,wL,wR,ML;
+ while(!ok){clr();wL=pick([1,2,5]);wR=pick([1,2,5]);const h=ri(1,2);for(let j=0;j<h;j++)S.L[ri(1,6)]+=ri(1,3);ML=S.L.reduce((a,n,i)=>a+n*i,0)*wL;
+  for(let n=1;n<=8&&!ok;n++)for(let i=1;i<=6;i++)if(n*i*wR===ML){ok=true;break}}
+ $('wL').value=wL;$('wR').value=wR;task=true;
+ $('scMsg').textContent=`Тапсырма: сол жақтың моменті ${fmt(ML/10)} Н·м. Оң жаққа ${wR} Н-дық жүктерді іліп, таразыны теңестір. Алдымен дәптерде есепте: F·d = ${fmt(ML/10)} Н·м.`;update()});
+const sro=new ResizeObserver(drawSc);sro.observe(sc);
+S.L[3]=2;S.R[5]=1;
+$('scMsg').textContent='Қазір сол жақ ауыр: 2 Н · 0,3 м = 0,6 Н·м, ал оң жақ 1 Н · 0,5 м = 0,5 Н·м. Оң жаққа жүк қосып немесе жылжытып, теңестіріп көр.';
+update();
+
+/* ---------- wrench ---------- */
+const wr=$('wr');
+const drawWr=()=>{
+ const F=+$('wf').value,a=+$('wa').value,r=+$('wr0').value/100,rad=a*Math.PI/180;
+ $('wfo').textContent=F+' Н';$('wao').textContent=a+'°';$('wro').textContent=fmt(r)+' м';
+ const d=r*Math.sin(rad);$('wd').textContent=fmt(d)+' м';$('wm').textContent=fmt(F*d)+' Н·м';
+ const W=wr.clientWidth,H=wr.clientHeight,R=Math.min(W*0.62,H*0.8)*(r/0.5),x0=W*0.2,y0=H*0.55;if(!W||!H)return;
+ const px=x0+R,py=y0,dx=Math.cos(rad),dy=-Math.sin(rad),L=30+F*0.9;
+ const t=-R*Math.cos(rad),qx=px+t*dx,qy=py+t*dy;
+ let s=`<line x1="${x0}" y1="${y0}" x2="${px}" y2="${py}" stroke="var(--mute)" stroke-width="14" stroke-linecap="round"/><circle cx="${x0}" cy="${y0}" r="16" fill="var(--mute)"/><polygon points="${[0,1,2,3,4,5].map(i=>(x0+9*Math.cos(i*Math.PI/3))+','+(y0+9*Math.sin(i*Math.PI/3))).join(' ')}" fill="var(--panel)"/><text x="${x0-22}" y="${y0-20}" text-anchor="end">O</text>`;
+ s+=`<line x1="${qx-dx*30}" y1="${qy-dy*30}" x2="${px+dx*L}" y2="${py+dy*L}" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="6 5"/>`;
+ s+=`<line x1="${x0}" y1="${y0}" x2="${qx}" y2="${qy}" stroke="var(--blue)" stroke-width="3"/><circle cx="${qx}" cy="${qy}" r="3.5" fill="var(--blue)"/>`;
+ s+=`<text x="${(x0+qx)/2+(a<90?-10:10)}" y="${(y0+qy)/2+(a<90?16:-8)}" text-anchor="${a<90?'end':'start'}" fill="var(--blue)">d</text>`;
+ s+=arrow(px,py,px+dx*L,py+dy*L,'var(--red)',4)+`<text x="${px+dx*L+8}" y="${py+dy*L-6}" fill="var(--red)">F</text><text x="${(x0+px)/2}" y="${y0-16}" text-anchor="middle">r</text>`;
+ s+=`<path d="M${px+22} ${py} A22 22 0 0 0 ${px+22*dx} ${py+22*dy}" fill="none" stroke="var(--ink)" stroke-width="1.5"/><text x="${px+30}" y="${py-8}">α</text>`;
+ wr.innerHTML=s;
+};
+['wf','wa','wr0'].forEach(i=>$(i).addEventListener('input',drawWr));
+const wro=new ResizeObserver(drawWr);wro.observe(wr);
+
+/* ---------- threads ---------- */
+const th=$('th');
+const drawTh=()=>{
+ const m=+$('tm').value,a=+$('ta').value,h=a/2*Math.PI/180,P=m*10,T=P/(2*Math.cos(h));
+ $('tmo').textContent=m+' кг';$('tao').textContent=a+'°';$('tp').textContent=P+' Н';$('tt').textContent=fmt(T)+' Н';
+ const W=th.clientWidth,H=th.clientHeight,top=24,l=Math.min(H*0.45,W*0.44),cx=W/2,ky=top+l*Math.cos(h),ax=l*Math.sin(h);if(!W||!H)return;
+ let s=`<line x1="${cx-W*0.46}" y1="${top}" x2="${cx+W*0.46}" y2="${top}" stroke="var(--ink)" stroke-width="5"/>`;
+ s+=`<line x1="${cx-ax}" y1="${top}" x2="${cx}" y2="${ky}" stroke="var(--ink)" stroke-width="2"/><line x1="${cx+ax}" y1="${top}" x2="${cx}" y2="${ky}" stroke="var(--ink)" stroke-width="2"/>`;
+ const k=Math.min(1.6,70/P),tl=Math.min(T*k*1.0,l*0.9);
+ s+=arrow(cx,ky,cx-Math.sin(h)*tl,ky-Math.cos(h)*tl,'var(--blue)')+arrow(cx,ky,cx+Math.sin(h)*tl,ky-Math.cos(h)*tl,'var(--blue)');
+ s+=`<rect x="${cx-16}" y="${ky+10}" width="32" height="28" rx="4" fill="var(--mute)"/><line x1="${cx}" y1="${ky}" x2="${cx}" y2="${ky+10}" stroke="var(--ink)" stroke-width="2"/>`;
+ s+=arrow(cx,ky+38,cx,Math.min(H-8,ky+38+P*k*0.6+16),'var(--red)')+`<text x="${cx+12}" y="${Math.min(H-12,ky+60)}" fill="var(--red)">P</text>`;
+ s+=`<text x="${cx-Math.sin(h)*tl-8}" y="${ky-Math.cos(h)*tl+18}" text-anchor="end" fill="var(--blue)">T</text><text x="${cx+Math.sin(h)*tl+8}" y="${ky-Math.cos(h)*tl+18}" fill="var(--blue)">T</text>`;
+ if(a>0)s+=`<text x="${cx}" y="${ky-14}" text-anchor="middle">α</text>`;
+ th.innerHTML=s;
+};
+['tm','ta'].forEach(i=>$(i).addEventListener('input',drawTh));
+const tho=new ResizeObserver(drawTh);tho.observe(th);
+
+/* ---------- equilibrium types ---------- */
+const b1=$('b1'),b2=$('b2'),b3=$('b3');
+const place=(ph1,ph2,x3)=>{
+ b1.setAttribute('cx',60+40*Math.sin(ph1));b1.setAttribute('cy',10+40*Math.cos(ph1));
+ b2.setAttribute('cx',60+58*Math.sin(ph2));b2.setAttribute('cy',78-58*Math.cos(ph2));
+ b3.setAttribute('cx',x3);b3.setAttribute('cy',52);
+};
+place(0,0,40);let anim=0;
+$('push').addEventListener('click',()=>{
+ cancelAnimationFrame(anim);const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduce){place(0,1.2,70);return}
+ const t0=performance.now();
+ const step=now=>{const t=(now-t0)/1000;
+  const p1=.6*Math.exp(-t/1.3)*Math.cos(5*t);
+  const p2=Math.min(1.25,.08*Math.exp(2.4*t));
+  const x3=40+30*(1-Math.exp(-3*t));
+  place(p1,p2,x3);if(t<4)anim=requestAnimationFrame(step);
+ };anim=requestAnimationFrame(step);
+});
+
+/* ---------- quiz ---------- */
+const Q=[
+['5.1','Статика — механиканың қандай бөлімі?',['Тепе-теңдік түрлері мен денелердің тепе-теңдік күйде болу шарттарын қарастыратын бөлім','Денелердің үдемелі қозғалысын қарастыратын бөлім','Жылу құбылыстарын зерттейтін бөлім','Тек айналмалы қозғалысты зерттейтін бөлім'],'Оқулық: статика — механикалық тепе-теңдік түрлері мен денелердің тепе-теңдік күйде болу шарттарын қарастыратын механика бөлімі.'],
+['5.1','Теңәрекет күші дегеніміз не?',['Бірнеше күштің әсерін толық алмастыратын бір күш','Ең үлкен күш','Екі күштің айырмасы','Тек ауырлық күші'],'Денеге әсер ететін бірнеше күштің орнына олардың әсерін алмастыратын бір ғана күш — теңәрекет күші.'],
+['5.1','Теңәрекет күшін қандай тәсілмен табады?',['Геометриялық (векторлық) тәсілмен','Күштердің модульдерін қосу арқылы ғана','Күштерді көбейту арқылы','Күштерді бөлу арқылы'],'Теңәрекет күшін геометриялық (векторлық) тәсілмен, векторларды қосу ережесі арқылы табады.'],
+['5.1','Бір күшті бірнеше құраушыға жіктегенде теңәрекет күштің шамасы мен бағыты қалай өзгереді?',['Өзгермейді','Шамасы артады','Бағыты керісінше болады','Шамасы екі есе кемиді'],'Оқулық: жіктеу кезінде теңәрекет күштің шамасы мен бағыты өзгермейді.'],
+['5.1','Қос күш дегеніміз не?',['Модульдері тең, қарама-қарсы бағытталған екі параллель күш жүйесі','Бағыттары бірдей екі күш','Модульдері әртүрлі екі күш','Бір түзу бойымен бағытталған екі тең күш'],'Қос күштер — модульдері тең, бірақ қарама-қарсы бағытталған екі параллель күштер жүйесі.'],
+['5.1','Қос күштің теңәрекеті неге тең?',['Нөлге тең, бірақ айналдырушы момент пайда болады','Екі күштің қосындысына тең','Бір күштің екі еселенген мәніне','Нөлге тең және ешқандай әсер жоқ'],'Банка қақпағы мен руль мысалы: теңәрекеті нөлге тең, бірақ айналдырушы күш моменті пайда болып, дене айналады.'],
+['5.1','Тепе-теңдіктің бірінші шарты:',['ΣF⃗ = 0','ΣM⃗ = 0','M = F·d','F = ma'],'Бірінші шарт (5.1): ΣF⃗ = F⃗₁ + F⃗₂ + … + F⃗ₙ = 0.'],
+['5.1','Тепе-теңдіктің екінші шарты:',['ΣM⃗ = 0','ΣF⃗ = 0','P = mg','T = {mg|2}'],'Екінші шарт (5.2): ΣM⃗ = M⃗₁ + M⃗₂ + … + M⃗ₙ = 0.'],
+['5.1','Тепе-теңдіктің бірінші шарты қандай қозғалысқа қатысты?',['Ілгерілемелі қозғалған денеге','Бекітілген осьтен айналған денеге','Тек құлаған денеге','Тек сұйыққа'],'Ілгерілемелі қозғалған денеге әсер еткен күштердің векторлық қосындысы нөлге тең болғанда дене тепе-теңдікте болады.'],
+['5.1','Екінші шарт қандай денеге қолданылады?',['Бекітілген осьтен айналған денеге','Тек ілгерілемелі қозғалған денеге','Тек газға','Тек серпімді денеге'],'Бекітілген осьтен айналған денеге әсер ететін күш моменттерінің векторлық қосындысы нөлге тең болуы керек.'],
+['5.1','Рульді екі қолмен бұрау — қандай мысал?',['Қос күштің мысалы','Бейтарап тепе-теңдіктің мысалы','Орнықсыз тепе-теңдіктің мысалы','Үйкеліс күшінің мысалы'],'5.4-сурет: екі қол қарама-қарсы бағытта тең күшпен әсер етеді — қос күш.'],
+['5.1','Орнықты тепе-теңдікте теңәрекет күш F қалай бағытталған?',['Денені тепе-теңдік күйге қайтаруға','Денені тепе-теңдік күйден алыстатуға','F нөлге тең','Әрқашан жоғары'],'Орнықты тепе-теңдікте F денені тепе-теңдік күйіне қайтаруға бағытталады.'],
+['5.1','Орнықсыз тепе-теңдікте F күші:',['Денені тепе-теңдік күйден алыстатуға бағытталған','Денені қайтаруға бағытталған','Нөлге тең','Жоқ болады'],'Орнықсыз тепе-теңдікте F денені тепе-теңдік күйінен алыстатуға бағытталған.'],
+['5.1','Бейтарап тепе-теңдікте теңәрекет күш F:',['Нөлге тең','Денені қайтарады','Денені алыстатады','Ауырлық күшіне тең'],'Бейтарап тепе-теңдікте теңәрекет күш F нөлге тең.'],
+['5.1','Ойыс беттің (шұңқырдың) түбіндегі шар қандай тепе-теңдікте?',['Орнықты','Орнықсыз','Бейтарап','Тепе-теңдікте емес'],'Ауытқытсақ, шар қайтадан түбіне оралады — орнықты (5.5-сурет).'],
+['5.1','Дөңес беттің төбесіндегі шар қандай тепе-теңдікте?',['Орнықсыз','Орнықты','Бейтарап','Тепе-теңдікте емес'],'Сәл ауытқыса, шар домалап кетеді — орнықсыз (5.5-сурет).'],
+['5.1','Горизонталь жазық беттегі шар қандай тепе-теңдікте?',['Бейтарап','Орнықты','Орнықсыз','Айналмалы'],'Шарды кез келген жерге жылжытсақ, ол сол жерде тепе-теңдікте қалады — бейтарап.'],
+['5.1','Биомеханикада сүйек пен буын нені білдіреді?',['Сүйек — иіндік (рычаг), буын — тірек нүктесі','Сүйек — тірек нүктесі, буын — рычаг','Екеуі де қос күш','Сүйек — серіппе, буын — блок'],'Оқулық: әрбір қозғалмалы сүйек — иіндік (рычаг), ал буын — оның тірек нүктесі.'],
+['5.1','Неліктен жүкті созылған қолмен ұстау қиын?',['Буында пайда болатын айналдырушы момент үлкен','Жүктің массасы артады','Ауырлық күші азаяды','Қос күш пайда болады'],'Жүк денеден алыс болған сайын иін, демек айналдырушы момент үлкен. Денеге жақындатқанда ұстау жеңілдейді.'],
+['5.1','Массасы 5 кг балка екі тірекке бекітілген, ұштарында 2 кг-нан екі шам ілінген (симметриялы). Әр тірекке түсетін күш?',['45 Н','90 Н','35 Н','50 Н'],'F_A + F_B = Mg + 2mg = 50 + 40 = 90 Н; F_A = F_B = 45 Н.'],
+['5.1','Моменттер ережесі бойынша дене тепе-теңдікте болады, егер:',['Сағат тіліне қарсы айналдыратын момент сағат тілімен айналдыратын моментке тең болса','Барлық күштер бірдей болса','Күштер бір жаққа бағытталса','Дене жеңіл болса'],'Сағат тіліне қарсы және сағат тілімен айналдыратын моменттер тең → барлық моменттердің қосындысы нөлге тең.'],
+['5.2','Күш иіні дегеніміз не?',['Айналу осінен күштің әсер ету сызығына дейінгі ең қысқа қашықтық','Күштің ұзындығы','Дененің ұзындығы','Осьтен дененің ұшына дейінгі қашықтық'],'Күш иіні (d) — айналу осінен күштің әсер ету сызығына дейінгі ең қысқа қашықтық.'],
+['5.2','Күш моментінің формуласы:',['M = F·d','M = {F|d}','M = F + d','M = m·g'],'Күш моменті — күш пен күш иінінің көбейтіндісі (5.3).'],
+['5.2','Күш моментінің ХБЖ-дағы өлшем бірлігі:',['Н·м (ньютон-метр)','Дж (джоуль)','Н/м','Вт'],'Н·м, бұл бірліктің арнайы атауы жоқ.'],
+['5.2','Неліктен есікті топсаға жақын жерден ашу қиын?',['Күш иіні кіші, сондықтан сол моментке көп күш керек','Есік ауыр болады','Үйкеліс артады','Қос күш пайда болады'],'M = F·d: d кішірейсе, бірдей момент алу үшін F үлкен болуы керек.'],
+['5.2','Күшті есіктің ортасына ({d|2}) перпендикуляр түсірсек, сол моментті алу үшін күшті қанша есе арттыру керек?',['2 есе','4 есе','Өзгертпеу керек','0,5 есе'],'M = F·{d|2}, моменттің шамасы бірдей болуы үшін күшті 2 есе арттыру керек.'],
+['5.2','Күш θ бұрышпен түсірілгенде момент қалай есептеледі?',['M = F·d·sin θ','M = F·d·cos θ','M = {F·d|sin θ}','M = F + d·sin θ'],'Есікті тек күштің перпендикуляр құраушысы F·sin θ айналдырады.'],
+['5.2','Күш пен иінтірек арасындағы бұрыш азайса, күш моменті:',['Кемиді','Артады','Өзгермейді','Нөлге тең болады әрқашан'],'Оқулық: бұрыштың мәні азайған сайын күш моментінің шамасы да кемиді.'],
+['5.2','Кілтпен бұрағанда момент қай бұрышта ең үлкен?',['90°','0°','30°','180°'],'sin 90° = 1, күш иіні ең үлкен (5.15-сурет).'],
+['5.2','Күш моментінің бағыты қай ережемен анықталады?',['Оң қол (оң бұрғы) ережесі','Сол қол ережесі','Ньютонның үшінші заңы','Архимед заңы'],'5.16-сурет: оң қол ережесі (оң бұрғы ережесі).'],
+['5.2','Күш моменті қандай шама?',['Шамасымен және бағытымен сипатталатын шама','Тек шамасы бар шама','Өлшем бірлігі жоқ шама','Тек бағыты бар шама'],'Күш моменті тек шамасымен ғана емес, бағытымен де сипатталады (сағат тілімен не оған қарсы).'],
+['5.2','Моменттер ережесінің формуласы:',['ΣM⁺ = ΣM⁻','ΣF = ma','M = {F|d}','ΣM = F'],'Сағат тілімен айналдыратын моменттер қосындысы сағат тіліне қарсы айналдыратын моменттер қосындысына тең.'],
+['5.2','F = 20 Н күш иіні 0,5 м болатындай түсірілген. Күш моменті?',['10 Н·м','40 Н·м','20,5 Н·м','0,025 Н·м'],'M = F·d = 20 · 0,5 = 10 Н·м.'],
+['5.2','F = 10 Н, d = 0,4 м, α = 30°. M = ?',['2 Н·м','4 Н·м','3,46 Н·м','0,2 Н·м'],'M = F·d·sin α = 10 · 0,4 · 0,5 = 2 Н·м.'],
+['5.2','Массасы 2 кг дене екі жіпке ілінген, жіптер арасындағы бұрыш 120°. Жіптің керілу күші?',['20 Н','10 Н','40 Н','5 Н'],'T = {mg|2·cos 60°} = {20|1} = 20 Н.'],
+['5.2','Жіптер арасындағы бұрыш 0° болса, массасы m дененің жіптерінің керілуі:',['T = {mg|2}','T = mg','T = 2mg','T → ∞'],'cos 0° = 1 → T = {mg|2}.'],
+['5.2','Жіптер арасындағы бұрыш артқан сайын керілу күші:',['Артады','Кемиді','Өзгермейді','Нөлге тең болады'],'Бұрыш 180°-қа жақындаса T → ∞: бұрыш артқан сайын керілу күші де артады.'],
+['5.2','Ахилес сіңірінің F күші тобық буынына қатысты қандай момент тудырады?',['Сағат тілінің бағытымен (теріс)','Сағат тіліне қарсы (оң)','Нөлдік момент','Қос күш'],'«Сен білесің бе?»: сағат тілінің бағытымен (теріс) айналдырушы момент.'],
+['5.2','Ұзындығы L білеудің ұштарына 180 Н және 20 Н күш әсер етеді. Тіреуді 180 Н жағынан қандай қашықтыққа қою керек?',['{L|10}','{L|2}','{L|9}','{9L|10}'],'180·x = 20·(L − x) → 200x = 20L → x = {L|10}.'],
+['5.2','Рычаг тепе-теңдікте: F₁ = 6 Н, d₁ = 0,5 м, F₂ = 10 Н. d₂ = ?',['0,3 м','0,83 м','0,5 м','3 м'],'F₁·d₁ = F₂·d₂ → d₂ = {6·0,5|10} = 0,3 м.'],
+['5.2','Архимед «Тірек нүктесін тапсам, Жерді орнынан қозғалтамын» деп нені меңзеді?',['Иін жеткілікті ұзын болса, кіші күшпен үлкен момент алуға болады','Жер жеңіл екенін','Қос күштің теңәрекеті нөл екенін','Ауырлық күші жоқ екенін'],'M = F·d: d өте үлкен болса, кіші F үлкен момент береді.'],
+['5.1','Ауырлық центрі дегеніміз —',['Дененің әр бөлігіне әсер ететін барлық параллель ауырлық күштерінің қорытқы күші өтетін нүкте','Дененің ең төменгі нүктесі','Айналу осі','Әрқашан дененің ортасындағы тірек'],'Ауырлық центрін алғаш Архимед анықтаған (13–14 сабақ).'],
+['5.1','Дене құламауы үшін:',['Ауырлық күшінің әсер ету сызығы тірек ауданы арқылы өтуі керек','Дене жеңіл болуы керек','Ауырлық центрі жоғары болуы керек','Табанының ауданы кіші болуы керек'],'Вертикаль сызық ауырлық центрінен өтіп, тірек ауданын қиса — дене құламайды.'],
+['5.1','Орнықты тепе-теңдікте дененің потенциалдық энергиясы:',['Ең аз (min)','Ең көп (max)','Тұрақты (const)','Әрқашан нөлге тең'],'Орнықты — min, орнықсыз — max, талғаусыз — const.'],
+['5.1','Бейтарап тепе-теңдіктің басқа атауы:',['Талғаусыз','Орнықты','Орнықсыз','Динамикалық'],'Презентацияда «талғаусыз тепе-теңдік» деп аталады.'],
+['5.1','Қай дене орнықтырақ?',['Табанының ауданы үлкен, ауырлық центрі төмен дене','Табаны кіші, ауырлық центрі жоғары дене','Жеңіл, биік дене','Ауырлық центрі тірек ауданынан тыс дене'],'Табан ауданы үлкен және ауырлық центрі төмен болса, дене орнықты.'],
+['5.2','Жұп күштің иіні h —',['Жұпты құрайтын күштердің әсер ету сызықтары арасындағы ең аз қашықтық','Екі күштің қосындысы','Дененің ұзындығы','Ауырлық центріне дейінгі қашықтық'],'Жұп моменті M = F·h.'],
+['5.2','Екі жұп күш эквивалентті болады, егер:',['Олардың моменттері тең болса','Тек күштері тең болса','Тек иіндері тең болса','Бағыттары бірдей болса'],'Моменттері тең жұптар денеге бірдей әсер етеді.']
+];
+const qbox=$('qbox');let qs=[],qi=0,qok=0,wrong=[];
+const showBest=()=>{const b=store.get('statika-best');$('best').textContent=b?'Ең жақсы нәтиже: '+b:''};
+const startQuiz=()=>{
+ const set=$('qset').value,n=+$('qn').value;
+ qs=shuffle(Q.filter(q=>set==='all'||q[0]===set)).slice(0,n).map(q=>({s:q[0],q:q[1],ok:q[2][0],a:shuffle(q[2]),e:q[3]}));
+ qi=0;qok=0;wrong=[];renderQ();
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const renderQ=()=>{
+ if(qi>=qs.length){
+  const pct=Math.round(qok/qs.length*100);const prev=store.get('statika-best');
+  if(!prev||pct>parseInt(prev))store.set('statika-best',pct+'%');showBest();
+  qbox.innerHTML=`<p class="qq">Нәтиже: ${qok} / ${qs.length} (${pct}%)</p><p>${pct>=85?'Керемет! СОР-ға дайынсың.':pct>=60?'Жақсы, бірақ қателерді қайта қарап шық.':'Конспектіні қайта оқып, тестті тағы тапсыр.'}</p>`+
+  (wrong.length?'<h3>Қателер</h3>'+wrong.map(w=>`<div class="expl" style="margin-bottom:8px"><b>${FR(w.q)}</b><br>Дұрыс жауап: ${FR(w.ok)}<br><span style="color:var(--mute)">${FR(w.e)}</span></div>`).join(''):'')+
+  `<div class="row" style="margin-top:14px">${wrong.length?'<button class="btn" id="qwrong">Қателерді қайта өту</button>':''}<button class="btn ${wrong.length?'ghost':''}" id="qagain">Қайта бастау</button></div>`;
+  $('qagain').addEventListener('click',startQuiz);
+  if(wrong.length)$('qwrong').addEventListener('click',()=>{qs=shuffle(wrong).map(q=>({...q,a:shuffle(q.a)}));qi=0;qok=0;wrong=[];qbox.dataset.lock='0';renderQ()});return;
+ }
+ const q=qs[qi];
+ qbox.innerHTML=`<div class="qtop"><span>Сұрақ ${qi+1} / ${qs.length} · тақырып ${q.s}</span><span>Дұрыс: ${qok}</span></div><div class="bar"><i style="width:${qi/qs.length*100}%"></i></div><p class="qq">${FR(q.q)}</p><div class="opts">${q.a.map((a,i)=>`<button class="opt" data-i="${i}">${FR(a)}</button>`).join('')}</div><div id="qex"></div>`;
+ qbox.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
+  if(qbox.dataset.lock==='1')return;qbox.dataset.lock='1';
+  const chosen=q.a[+b.dataset.i],right=chosen===q.ok;
+  if(right)qok++;else wrong.push(q);
+  qbox.querySelectorAll('.opt').forEach(o=>{const t=q.a[+o.dataset.i];if(t===q.ok)o.classList.add('ok');else if(o===b)o.classList.add('no')});
+  $('qex').innerHTML=`<div class="expl"><b style="color:${right?'var(--ok)':'var(--bad)'}">${right?'Дұрыс!':'Қате.'}</b> ${FR(q.e)}</div><div class="row" style="margin-top:12px"><button class="btn" id="qnext">${qi+1<qs.length?'Келесі сұрақ':'Нәтижені көру'}</button></div>`;
+  $('qnext').addEventListener('click',()=>{qi++;qbox.dataset.lock='0';renderQ()});$('qnext').focus();
+ }));
+};
+$('qstart').addEventListener('click',()=>{qbox.dataset.lock='0';startQuiz()});
+showBest();qbox.dataset.lock='0';startQuiz();
+
+/* ---------- mock SOR ---------- */
+let sorTasks=[],sorTimer=0,sorLeft=0,sorDone=false;
+const ballSvg=t=>t==='bowl'?'<path d="M20 10 A60 60 0 0 0 140 10" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="80" cy="60" r="9" fill="var(--blue)"/>':t==='dome'?'<path d="M20 88 A60 60 0 0 1 140 88" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="80" cy="17" r="9" fill="var(--blue)"/>':'<line x1="10" y1="70" x2="150" y2="70" stroke="currentColor" stroke-width="4"/><circle cx="80" cy="59" r="9" fill="var(--blue)"/>';
+const mkSor=()=>{
+ const F=pick([20,25,40,50]),d=pick([.2,.4,.5,.6]);
+ const F6=pick([10,20,40,60]),d6=pick([.2,.3,.5]);
+ let F1,d1,F2,d2;do{F1=ri(2,30);d1=ri(1,10)/10;F2=ri(2,30);d2=F1*d1/F2}while(Math.abs(d2*100-Math.round(d2*100))>1e-6||d2>1.5||F1===F2);
+ const Mb=ri(2,12),mb=ri(1,5),mT=ri(1,8),L=pick([1,2,4,5]),[Fa,Fb]=pick([[180,20],[90,10],[40,10],[30,20],[60,40],[150,50]]),x=Fb*L/(Fa+Fb);
+ const bt=pick(['bowl','dome','flat']),bAns={bowl:'Орнықты',dome:'Орнықсыз',flat:'Бейтарап'}[bt];
+ const tf=shuffle([['Қос күштің теңәрекеті нөлге тең.',true],['Күш моментінің ХБЖ-дағы бірлігі — джоуль.',false],['Күш пен иінтірек арасындағы бұрыш азайса, күш моменті кемиді.',true],['Бейтарап тепе-теңдікте F күші денені тепе-теңдік күйге қайтарады.',false],['Күш иіні — айналу осінен күштің әсер ету сызығына дейінгі ең қысқа қашықтық.',true],['Тепе-теңдіктің бірінші шарты: ΣM = 0.',false]]).slice(0,4);
+ return [
+ {pts:1,type:'mc',q:'Қос күш дегеніміз —',ok:'модульдері тең, қарама-қарсы бағытталған екі параллель күштер жүйесі',opts:['модульдері тең, қарама-қарсы бағытталған екі параллель күштер жүйесі','бағыттары бірдей екі параллель күш','бір түзу бойымен бағытталған екі күш','модульдері әртүрлі екі күш'],s:'Қос күштер — модульдері тең, бірақ қарама-қарсы бағытталған екі параллель күштер жүйесі.'},
+ {pts:1,type:'mc',q:'Суреттегі шар қандай тепе-теңдікте тұр?',pic:ballSvg(bt),ok:bAns,opts:['Орнықты','Орнықсыз','Бейтарап'],s:'Шұңқырдағы шар — орнықты, төбедегі — орнықсыз, жазық беттегі — бейтарап (5.5-сурет).'},
+ {pts:2,type:'match',q:'Тепе-теңдік түрін теңәрекет күш F-тің сипаттамасымен сәйкестендір.',rows:['Орнықты','Орнықсыз','Бейтарап'],ch:['F денені тепе-теңдік күйге қайтаруға бағытталған','F денені тепе-теңдік күйден алыстатуға бағытталған','F нөлге тең'],s:'Орнықты — қайтарады; орнықсыз — алыстатады; бейтарап — F = 0. (3 дұрыс — 2 балл, 2 дұрыс — 1 балл)'},
+ {pts:2,type:'tf',q:'Тұжырымдар дұрыс (Д) ма, жалған (Ж) ма? (әрқайсысы 0,5 балл)',items:tf,s:'Жалған тұжырымдар: бірлігі — Н·м (джоуль емес); бейтарапта F = 0; бірінші шарт — ΣF = 0.'},
+ {pts:1,type:'mc',q:'Тепе-теңдіктің екінші шартын көрсет.',ok:'ΣM⃗ = 0',opts:['ΣM⃗ = 0','ΣF⃗ = 0','M = F·d','P = mg'],s:'Екінші шарт: бекітілген осьтен айналған денеге әсер ететін күш моменттерінің қосындысы нөлге тең, ΣM⃗ = 0.'},
+ {pts:2,type:'num',q:`Кілтке осьтен d = ${fmt(d)} м қашықтықта F = ${F} Н күш перпендикуляр түсірілді. Күш моментін есепте.`,a:F*d,u:'Н·м',s:`M = F·d = ${F} · ${fmt(d)} = ${fmt(F*d)} Н·м`},
+ {pts:2,type:'num',q:`Есік тұтқасына, осьтен d = ${fmt(d6)} м қашықтықта, F = ${F6} Н күш 30° бұрышпен түсірілді. Күш моментін тап. (sin 30° = 0,5)`,a:F6*d6*.5,u:'Н·м',s:`M = F·d·sin α = ${F6} · ${fmt(d6)} · 0,5 = ${fmt(F6*d6*.5)} Н·м`},
+ {pts:3,type:'num',q:`Рычаг тепе-теңдікте. Сол жақ иінге F₁ = ${F1} Н күш d₁ = ${fmt(d1)} м қашықтықта түсірілген. Оң жақта F₂ = ${F2} Н күш әсер етеді. Оң жақ иін d₂ неге тең?`,a:d2,u:'м',s:`Моменттер ережесі: F₁·d₁ = F₂·d₂ → d₂ = {F₁·d₁|F₂} = {${F1}·${fmt(d1)}|${F2}} = ${fmt(d2)} м`},
+ {pts:3,type:'num',q:`Массасы ${Mb} кг балка екі тірекке симметриялы бекітілген. Оның екі ұшына массасы ${mb} кг-нан екі шам ілінген. Әр тірекке түсетін күшті тап.`,a:(Mb+2*mb)*5,u:'Н',s:`Тепе-теңдік шарты: F_A + F_B = Mg + 2mg = ${Mb*10} + ${2*mb*10} = ${(Mb+2*mb)*10} Н. Симметрия бойынша F_A = F_B = {${(Mb+2*mb)*10}|2} = ${(Mb+2*mb)*5} Н`},
+ {pts:2,type:'num',q:`Массасы ${mT} кг дене екі бірдей жіпке ілінген, жіптер арасындағы бұрыш 120°. Әр жіптің керілу күшін тап. (cos 60° = 0,5)`,a:mT*10,u:'Н',s:`T = {mg|2·cos{α|2}} = {${mT*10}|2·cos 60°} = {${mT*10}|2·0,5} = ${mT*10} Н`},
+ {pts:3,type:'num',q:`Ұзындығы ${L} м жеңіл білеудің ұштарына ${Fa} Н және ${Fb} Н күш (төмен) әсер етеді. Білеу тепе-теңдікте болуы үшін тіреуді ${Fa} Н күш түскен ұштан қандай қашықтыққа қою керек?`,a:x,u:'м',s:`Моменттер ережесі: ${Fa}·x = ${Fb}·(${L} − x) → x = {${Fb}·${L}|${Fa} + ${Fb}} = ${fmt(x)} м`},
+ {pts:2,type:'open',q:'Неліктен есікті топсаға жақын жерден ашу тұтқасынан ашқаннан қиын? Күш моменті арқылы түсіндір.',desc:['Топсаға жақын жерде күш иіні (d) кіші екенін көрсетеді','M = F·d бойынша: сол моментті алу үшін d кіші болса, F үлкен болу керек екенін түсіндіреді'],s:'Үлгі жауап: есікті айналдыру үшін белгілі бір күш моменті M = F·d керек. Топсаға жақын жерде күш иіні d кіші, сондықтан сол моментті алу үшін күшті арттыру керек. Тұтқада d үлкен, сондықтан аз күш жеткілікті.'}
+ ].map((t,i)=>({...t,i,opts:t.opts?shuffle(t.opts):t.opts}));
+};
+const tick1=()=>{sorLeft--;const m=Math.max(0,sorLeft);$('sorTime').textContent=String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');if(sorLeft<=0){clearInterval(sorTimer);$('sorTime').textContent='Уақыт бітті';gradeSor()}};
+const startSor=()=>{
+ sorTasks=mkSor();sorDone=false;clearInterval(sorTimer);sorLeft=25*60;
+ const total=sorTasks.reduce((a,t)=>a+t.pts,0);
+ $('sorForm').innerHTML=sorTasks.map(t=>{let b='';const n='s'+t.i;
+  if(t.type==='mc')b=(t.pic?`<svg class="ballpic" viewBox="0 0 160 90" aria-label="Шар">${t.pic}</svg>`:'')+t.opts.map(o=>`<label class="ch"><input type="radio" name="${n}" value="${esc(o)}">${FR(o)}</label>`).join('');
+  if(t.type==='match')b=t.rows.map((r,j)=>`<div class="mt"><b>${r}</b><select id="${n}-${j}" aria-label="${r}"><option value="">— таңда —</option>${shuffle(t.ch.map((c,k)=>[c,k])).map(([c,k])=>`<option value="${k}">${c}</option>`).join('')}</select></div>`).join('');
+  if(t.type==='tf')b=t.items.map((it,j)=>`<div class="tf"><span>${FR(it[0])}</span><label><input type="radio" name="${n}-${j}" value="1">Д</label><label><input type="radio" name="${n}-${j}" value="0">Ж</label></div>`).join('');
+  if(t.type==='num')b=`<div class="row"><input type="number" step="any" inputmode="decimal" id="${n}" aria-label="Жауап"><b>${t.u}</b></div>`;
+  if(t.type==='open')b=`<textarea id="${n}" placeholder="Жауабыңды осында жаз"></textarea>`;
+  return `<div class="task" id="tk${t.i}"><div class="thead"><b>${t.i+1}-тапсырма</b><span>${t.pts} балл</span></div><p>${FR(t.q)}</p>${b}<div class="tres" id="tr${t.i}"></div></div>`}).join('')+
+  `<div class="row" style="margin-top:14px"><button class="btn" type="submit" id="sorSubmit">Тапсыру</button><button class="btn ghost" type="button" id="sorNew">Жаңа нұсқа</button></div><div id="sorSum" class="task" hidden></div>`;
+ $('sorForm').hidden=false;$('sorIntro').hidden=true;$('sorBar').hidden=false;$('sorScore').textContent='Барлығы: '+total+' балл';$('sorTime').textContent='25:00';
+ $('sorNew').addEventListener('click',()=>{startSor();window.scrollTo(0,0)});
+ sorTimer=setInterval(tick1,1000);
+};
+const sorTotal=()=>{let got=0,max=0;sorTasks.forEach(t=>{max+=t.pts;got+=t.got||0});
+ const pct=Math.round(got/max*100),lvl=pct>=85?'Жоғары деңгей':pct>=50?'Орта деңгей':'Төмен деңгей';
+ $('sorScore').textContent=`Нәтиже: ${fmt(got)} / ${max} балл (${pct}%)`;
+ const prevB=parseFloat(store.get('statika-sor-best')||'-1');if(got>prevB)store.set('statika-sor-best',String(got));const bestNow=Math.max(got,prevB);
+ const sm=$('sorSum');sm.hidden=false;sm.innerHTML=`<div class="thead"><b>Нәтиже: ${fmt(got)} / ${max} балл (${pct}%)</b><span>${lvl} · ең жақсы: ${fmt(bestNow)} / ${max}</span></div><p>${pct>=85?'Керемет! СОР-ға дайынсың.':pct>=50?'Жаман емес. Қате тапсырмалардың шешімін қарап, конспектіні қайталап шық.':'Конспектіні қайта оқып, тренажерлармен жаттығып, жаңа нұсқаны тапсыр.'} Ашық сұрақтың балын төмендегі дескрипторларды белгілеп өзің қос.</p>`;};
+const gradeSor=()=>{
+ if(sorDone)return;sorDone=true;clearInterval(sorTimer);
+ const used=25*60-Math.max(0,sorLeft);
+ sorTasks.forEach(t=>{const n='s'+t.i;let got=0,extra='';
+  if(t.type==='mc'){const c=document.querySelector(`input[name="${n}"]:checked`);got=c&&c.value===t.ok?t.pts:0;extra='Дұрыс жауап: '+FR(t.ok)+'. '}
+  if(t.type==='match'){const k=t.rows.filter((r,j)=>$(n+'-'+j).value===String(j)).length;got=k===3?2:k===2?1:0}
+  if(t.type==='tf'){const k=t.items.filter((it,j)=>{const c=document.querySelector(`input[name="${n}-${j}"]:checked`);return c&&(c.value==='1')===it[1]}).length;got=k*.5;extra='Дұрыс: '+t.items.map(it=>it[1]?'Д':'Ж').join(', ')+'. '}
+  if(t.type==='num'){const v=parseFloat(String($(n).value).replace(',','.'));got=!isNaN(v)&&Math.abs(v-t.a)<=Math.max(.011,Math.abs(t.a)*.01)?t.pts:0;extra='Жауабы: '+fmt(t.a)+' '+t.u+'. '}
+  t.got=got;
+  const el=$('tk'+t.i);el.classList.add(t.type==='open'?'part':got===t.pts?'good':got>0?'part':'bad');
+  el.querySelectorAll('input,select,textarea').forEach(x=>x.disabled=true);
+  $('tr'+t.i).innerHTML=t.type==='open'?`<div class="expl">${FR(t.s)}</div><div class="desc"><p style="margin:10px 0 4px"><b>Дескрипторлар (өзің бағала):</b></p>${t.desc.map((d,j)=>`<label><input type="checkbox" data-t="${t.i}">${d} — 1 балл</label>`).join('')}</div>`:
+   `<div class="expl"><b style="color:${got===t.pts?'var(--ok)':got>0?'#b88a00':'var(--bad)'}">${fmt(got)} / ${t.pts} балл.</b> ${extra}<br>Шешуі: ${FR(t.s)}</div>`;
+ });
+ document.querySelectorAll('.desc input').forEach(c=>c.addEventListener('change',()=>{const t=sorTasks[+c.dataset.t];t.got=document.querySelectorAll(`.desc input[data-t="${t.i}"]:checked`).length;sorTotal()}));
+ $('sorSubmit').disabled=true;sorTotal();
+ if(sorLeft>0)$('sorTime').textContent=Math.floor(used/60)+' мин '+used%60+' с жұмсалды';
+ $('sorSum').scrollIntoView({block:'center'});
+};
+$('sorStart').addEventListener('click',startSor);
+{const b=store.get('statika-sor-best');if(b){const p=document.createElement('p');p.className='lead';p.textContent='Сенің ең жақсы нәтижең: '+b.replace('.',',')+' / 24 балл';$('sorIntro').appendChild(p)}}
+$('sorForm').addEventListener('submit',e=>{e.preventDefault();gradeSor()});
+
+/* ---------- generator ---------- */
+const sinT={30:.5,90:1,150:.5};
+const G=[
+()=>{const F=pick([5,8,10,12,15,20,25,40,50]),d=pick([.1,.2,.3,.4,.5,.6,.8,1.2,1.5]);return{t:'Күш моменті',q:`Иіні d = ${fmt(d)} м күшке F = ${F} Н перпендикуляр түсірілген. Күш моментін тап.`,a:F*d,u:'Н·м',s:`M = F·d = ${F} · ${fmt(d)} = ${fmt(F*d)} Н·м`}},
+()=>{const F=pick([10,20,40,50,60]),d=pick([.2,.3,.4,.5]),a=pick([30,90,150]);return{t:'Бұрышпен түскен күш',q:`Кілтке, осьтен d = ${fmt(d)} м қашықтықта, F = ${F} Н күш α = ${a}° бұрышпен түсірілді. Күш моменті неге тең? (sin 30° = sin 150° = 0,5)`,a:F*d*sinT[a],u:'Н·м',s:`M = F·d·sin α = ${F} · ${fmt(d)} · ${fmt(sinT[a])} = ${fmt(F*d*sinT[a])} Н·м`}},
+()=>{let F1,d1,F2,d2;do{F1=ri(2,30);d1=ri(1,10)/10;F2=ri(2,30);d2=F1*d1/F2}while(Math.abs(d2*100-Math.round(d2*100))>1e-6||d2>1.5||F1===F2);return{t:'Моменттер ережесі',q:`Рычаг тепе-теңдікте. Сол жақта F₁ = ${F1} Н, иіні d₁ = ${fmt(d1)} м. Оң жақта F₂ = ${F2} Н. Оң жақ иін d₂ қандай?`,a:d2,u:'м',s:`F₁·d₁ = F₂·d₂ → d₂ = {F₁·d₁|F₂} = {${F1}·${fmt(d1)}|${F2}} = ${fmt(d2)} м`}},
+()=>{let F1,d1,d2,F2;do{F1=ri(2,40);d1=ri(1,10)/10;d2=ri(1,10)/10;F2=F1*d1/d2}while(Math.abs(F2*100-Math.round(F2*100))>1e-6||d1===d2);return{t:'Моменттер ережесі',q:`Рычагтың сол жағында F₁ = ${F1} Н күш d₁ = ${fmt(d1)} м иінге түсірілген. Оң жағында иіні d₂ = ${fmt(d2)} м. Тепе-теңдік үшін F₂ қандай болуы керек?`,a:F2,u:'Н',s:`F₁·d₁ = F₂·d₂ → F₂ = {F₁·d₁|d₂} = {${F1}·${fmt(d1)}|${fmt(d2)}} = ${fmt(F2)} Н`}},
+()=>{const m=ri(1,10),a=pick([0,120]),T=a?m*10:m*5;return{t:'Екі жіпке ілінген дене',q:`Массасы ${m} кг дене екі бірдей жіпке ілінген, жіптер арасындағы бұрыш ${a}°. Әр жіптің керілу күшін тап.`,a:T,u:'Н',s:`T = {mg|2·cos{α|2}} = {${m*10}|2·cos ${a/2}°} = {${m*10}|${fmt(2*(a?.5:1))}} = ${fmt(T)} Н`}},
+()=>{const M=ri(2,20),m=ri(1,6),F=(M+2*m)*5;return{t:'Балка тіректері',q:`Массасы ${M} кг балка екі тірекке симметриялы бекітілген, оның екі ұшында массасы ${m} кг-нан шам ілулі. Әр тірекке түсетін күш?`,a:F,u:'Н',s:`F_A + F_B = Mg + 2mg = ${M*10} + ${2*m*10} = ${(M+2*m)*10} Н. Симметрия: F_A = F_B = {${(M+2*m)*10}|2} = ${fmt(F)} Н`}},
+()=>{const L=pick([1,2,3,4,5]);let F1,F2;do{F1=pick([20,30,40,60,80,90,100,120,150,180]);F2=pick([10,20,30,40,50,60])}while(F1===F2||Math.abs((F2*L/(F1+F2))*100-Math.round(F2*L/(F1+F2)*100))>1e-6);const x=F2*L/(F1+F2);return{t:'Тіреу нүктесі',q:`Ұзындығы ${L} м жеңіл білеудің ұштарына ${F1} Н және ${F2} Н күш (төмен) әсер етеді. Тепе-теңдік үшін тіреуді ${F1} Н жағынан қандай қашықтыққа қою керек?`,a:x,u:'м',s:`${F1}·x = ${F2}·(${L} − x) → x = {${F2}·${L}|${F1} + ${F2}} = ${fmt(x)} м`}}
+];
+let cur=null,gok=0,gall=0;
+const nextG=()=>{cur=pick(G)();$('gtag').textContent=cur.t;$('gq').textContent=cur.q;$('gunit').textContent=cur.u;$('ga').value='';$('gres').style.display='none'};
+const checkG=()=>{
+ const v=parseFloat(String($('ga').value).replace(',','.'));if(isNaN(v))return;
+ const ok=Math.abs(v-cur.a)<=Math.max(.011,Math.abs(cur.a)*.01);gall++;if(ok)gok++;
+ $('gscore').textContent=`Дұрыс: ${gok} / ${gall}`;
+ const r=$('gres');r.style.display='block';r.innerHTML=`<b style="color:${ok?'var(--ok)':'var(--bad)'}">${ok?'Дұрыс!':'Қате. Жауабы: '+esc(fmt(cur.a)+' '+cur.u)}</b><br>Шешуі: ${FR(cur.s)}`;
+};
+$('gcheck').addEventListener('click',checkG);$('gnext').addEventListener('click',nextG);
+$('ga').addEventListener('keydown',e=>{if(e.key==='Enter')checkG()});
+nextG();
+
+/* ---------- textbook questions ---------- */
+const B=[
+['5.1, №1 (88 б.)','Центрден тепкіш машинада (5.7-сурет) иіннің екі жағына массалары бірдей жүктер бекітілген. Жүктердің осьтен қашықтықтары мен иіндердің қатынасы бірдей бола ма?','Массалар бірдей болғандықтан, моменттер ережесі (m·g·d₁ = m·g·d₂) орындалуы үшін иіндер тең болуы керек: d₁ = d₂. Демек, жүктер осьтен бірдей қашықтықта орналасады, иіндердің қатынасы 1 : 1.'],
+['5.1, №6 (89 б.)','Бөтелке қақпағын бұрап ашу үшін жұмсалатын күш бағыттары қандай?','Саусақтар қақпаққа модульдері тең, қарама-қарсы бағытталған параллель күштермен әсер етеді — бұл қос күш. Теңәрекеті нөлге тең, бірақ айналдырушы момент қақпақты ось маңында бұрайды.'],
+['5.1, №7 (89 б.) және тарауды бекіту №8','Ұзындығы L білеудің екі ұшына 180 Н және 20 Н күш әсер етеді. Тепе-теңдік үшін тіреуді қай жерге қою керек?','Тіреу ұшымен ғана тепе-теңдік болмайды. Моменттер ережесі: 180·x = 20·(L − x) → 200x = 20L → x = {L|10}. Тіреуді 180 Н күш түскен ұштан {L|10} қашықтыққа қою керек.'],
+['5.1, №5 (89 б.)','Неге екі қолмен жерге аяқпен тұрғандай ұзақ тұра алмаймыз?','«Бұл қызық!» бөлімі бойынша: сүйек — рычаг, буын — тірек нүктесі. Табан ауданы тірек ауданы ретінде денені орнықты ұстайды; қолдармен тұрғанда буындарға үлкен айналдырушы моменттер түседі, сондықтан бұлшықеттер тез шаршайды.'],
+['5.2, №1 (93 б.)','Ауыр қорапты көтеру: ұзын таяқ-рычагпен әлде арқан мен блокпен? Иін ұзындығы мен күш моментінің байланысы.','M = F·d. Иін неғұрлым ұзын болса, сол моментті алу үшін соғұрлым аз күш керек. Сондықтан ұзын иіні бар рычаг күштен ұтыс береді.'],
+['5.2, №2 (93 б.)','Ұзындығы L, массасы m тақтай ұштарынан екі тіреуішке қойылған. Тіреуге түсетін қысым күші қандай?','Тақтайдың ауырлық күші mg оның ортасына түседі, тіреулер симметриялы. Бірінші шарт: F₁ + F₂ = mg, симметрия бойынша F₁ = F₂ = {mg|2}.'],
+['5.2, №6 (93 б.)','Массасы 2 кг, ұзындығы 1 м өзектің ұштарына 30 Н және 50 Н күш түсірілген. Айналу осін қай жерге орнату керек?','Екі күш те төмен деп аламыз. Өзектің ауырлық күші 20 Н ортасына (0,5 м) түседі. Осьті 30 Н ұшынан x қашықтыққа қойсақ: 30·x + 20·(x − 0,5) = 50·(1 − x) → 100x = 60 → x = 0,6 м. Яғни 30 Н ұшынан 0,6 м (50 Н ұшынан 0,4 м).'],
+['5.2, №7 (93 б.)','Массасы m, ұзындығы L сырықтың ұштары қатаңдықтары 1:2 серіппелерге ілінген. Массасы M жүкті қай жерге қойса, сырық горизонталь болады?','Серіппелер бірдей созылуы керек → күштер 1:2. Бірінші шарт: F₁ + F₂ = (m+M)g, сонда F₂ = {2(m+M)g|3}. Әлсіз серіппе ұшына қатысты моменттер: F₂·L = mg·{L|2} + Mg·x → x = {L(m + 4M)|6M}, әлсіз серіппе ұшынан. (Жүк қатаң серіппеге жақын тұрады.)'],
+['Тарауды бекіту №2','Архимед «Жердің тірек нүктесін тапсам, Жерді өз орнынан қозғалтамын» деп нені меңзеді?','Рычаг ережесін: M = F·d. Иін жеткілікті ұзын болса, кішкентай күшпен өте үлкен момент алуға болады.'],
+['Тарауды бекіту №4','Кемені өзара перпендикуляр екі арқанмен 120 Н-нан күшпен тартады. Судың кедергі күшін анықта.','Теңәрекет күшін векторлық тәсілмен табамыз: перпендикуляр күштер үшін R = √(120² + 120²) = 120√2 ≈ 170 Н. Кеме тепе-теңдікте (бірқалыпты) қозғалса, ΣF = 0, демек кедергі күші ≈ 170 Н, теңәрекетке қарама-қарсы бағытталған.'],
+['Тарауды бекіту №1','Дененің массалар центрін анықтаудың қажеттілігі неде?','Ауырлық күші дененің массалар центріне түсірілген деп есептеледі. Оны білмей ауырлық күшінің иінін, демек моментін және тепе-теңдік түрін анықтау мүмкін емес.']
+];
+$('bookList').innerHTML=B.map(b=>`<details><summary><span class="tag">${esc(b[0])}</span>${FR(b[1])}</summary><div class="sol"><p>${FR(b[2])}</p></div></details>`).join('');
+
+/* ---------- flashcards ---------- */
+const C=[
+['Статика','Тепе-теңдік түрлері мен денелердің тепе-теңдік күйде болу шарттарын қарастыратын механика бөлімі.'],
+['Теңәрекет күші','Бірнеше күштің әсерін толық алмастыратын бір күш.'],
+['Қос күш','Модульдері тең, қарама-қарсы бағытталған екі параллель күш жүйесі. Теңәрекеті нөл, бірақ денені айналдырады.'],
+['1-шарт','ΣF⃗ = 0 — барлық күштердің векторлық қосындысы нөлге тең.'],
+['2-шарт','ΣM⃗ = 0 — барлық күш моменттерінің қосындысы нөлге тең.'],
+['Орнықты тепе-теңдік','F денені тепе-теңдік күйге қайтаруға бағытталған (шұңқырдағы шар).'],
+['Орнықсыз тепе-теңдік','F денені тепе-теңдік күйден алыстатуға бағытталған (төбедегі шар).'],
+['Бейтарап тепе-теңдік','Теңәрекет күш F нөлге тең (жазық беттегі шар).'],
+['Күш иіні d','Айналу осінен күштің әсер ету сызығына дейінгі ең қысқа қашықтық.'],
+['Күш моменті','M = F·d, бірлігі Н·м (арнайы атауы жоқ).'],
+['Бұрышпен түскен күш','M = F·d·sin α; айналдыратын тек перпендикуляр құраушы F·sin α.'],
+['Моменттер ережесі','ΣM⁺ = ΣM⁻: сағат тілімен және оған қарсы айналдыратын моменттер тең.'],
+['Оң қол ережесі','Күш моментінің бағытын анықтайды (оң бұрғы ережесі).'],
+['Байланыс','Денені еркін қозғалуға бермейтін, оны шектейтін дене: жіп, серіппе, ось, т.б.'],
+['Биомеханика','Сүйек — иіндік (рычаг), буын — тірек нүктесі.'],
+['Екі жіптің керілуі','T = {mg|2·cos{α|2}}; бұрыш артса, T артады.']
+];
+$('cardGrid').innerHTML=C.map(c=>`<button class="card" aria-expanded="false"><b>${esc(c[0])}</b><span class="back">${FR(c[1])}</span><span class="hint">Басып, анықтамасын көр</span></button>`).join('');
+const cards=[...document.querySelectorAll('.card')];
+cards.forEach(c=>c.addEventListener('click',()=>{c.classList.toggle('open');c.setAttribute('aria-expanded',c.classList.contains('open'))}));
+$('cOpen').addEventListener('click',()=>cards.forEach(c=>{c.classList.add('open');c.setAttribute('aria-expanded','true')}));
+$('cClose').addEventListener('click',()=>cards.forEach(c=>{c.classList.remove('open');c.setAttribute('aria-expanded','false')}));
+
+{
+/* ---------- DYNAMICS: lift ---------- */
+const lift=$('lift');
+const drawLift=()=>{
+ const m=+$('lm').value,a=+$('la').value,d=$('ld').value,ae=d==='none'?0:a;
+ $('lmo').textContent=m+' кг';$('lao').textContent=fmt(a)+' м/с²';$('la').disabled=d==='none';
+ const P=d==='up'?m*(10+ae):d==='down'?m*(10-ae):m*10,mg=m*10;
+ $('lp').textContent=fmt(P)+' Н';$('lmg').textContent=mg+' Н';
+ const v=$('lv2');
+ if(d==='none'||ae===0){v.textContent='Салмақ өзгермейді: P = mg';v.style.color='var(--ink)';$('lf').textContent='a = 0 → P = mg = '+m+'·10 = '+mg+' Н'}
+ else if(d==='up'){v.textContent='Асқын салмақ: салмақ '+fmt(P/mg)+' есе артты';v.style.color='var(--red)';$('lf').textContent='P = m(g + a) = '+m+'·(10 + '+fmt(a)+') = '+fmt(P)+' Н'}
+ else{v.textContent=P===0?'Салмақсыздық: P = 0 (a = g)':'Салмақ азайды';v.style.color=P===0?'var(--blue)':'var(--ink)';$('lf').textContent='P = m(g − a) = '+m+'·(10 − '+fmt(a)+') = '+fmt(P)+' Н'}
+ const W=lift.clientWidth,H=lift.clientHeight,cw=Math.min(170,W*0.42),ch=Math.min(230,H-70),cx=W*0.42,top=(H-ch)/2+10;if(!W||!H)return;
+ let s=`<line x1="${cx-cw/2-14}" y1="0" x2="${cx-cw/2-14}" y2="${H}" stroke="var(--line)" stroke-width="4"/><line x1="${cx+cw/2+14}" y1="0" x2="${cx+cw/2+14}" y2="${H}" stroke="var(--line)" stroke-width="4"/><line x1="${cx}" y1="0" x2="${cx}" y2="${top}" stroke="var(--ink)" stroke-width="2"/>`;
+ s+=`<rect x="${cx-cw/2}" y="${top}" width="${cw}" height="${ch}" rx="8" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>`;
+ const fy=top+ch-14,sw=cw*0.62;
+ s+=`<rect x="${cx-sw/2}" y="${fy-12}" width="${sw}" height="12" rx="3" fill="var(--mute)"/><rect x="${cx-26}" y="${fy-9}" width="52" height="7" rx="2" fill="var(--bg)"/>`;
+ const sq=Math.max(0.25,Math.min(1.6,P/mg||0)),bh=Math.min(ch*0.55,110),hx=cx,by=fy-12;
+ const fl=P===0?18:0;
+ s+=`<g transform="translate(0,${-fl})"><circle cx="${hx}" cy="${by-bh-16}" r="14" fill="var(--blue)"/><rect x="${hx-16}" y="${by-bh}" width="32" height="${bh*0.6}" rx="8" fill="var(--blue)"/><rect x="${hx-14}" y="${by-bh*0.42}" width="11" height="${bh*0.42}" rx="4" fill="var(--blue)"/><rect x="${hx+3}" y="${by-bh*0.42}" width="11" height="${bh*0.42}" rx="4" fill="var(--blue)"/></g>`;
+ s+=`<text x="${cx}" y="${fy+2}" text-anchor="middle" style="font-size:12px">${fmt(P)} Н</text>`;
+ const ax=cx+cw/2+40;
+ if(d!=='none'&&ae>0){const L=20+ae*7;s+=arrow(ax,top+ch/2+(d==='up'?L/2:-L/2),ax,top+ch/2+(d==='up'?-L/2:L/2),'var(--red)',4)+`<text x="${ax+10}" y="${top+ch/2+5}" fill="var(--red)">a</text>`}
+ else s+=`<text x="${ax-6}" y="${top+ch/2+5}">a = 0</text>`;
+ const pl=Math.min(70,14+P/18);s+=arrow(cx-cw/2-36,by,cx-cw/2-36,by+pl,'var(--ink)',3)+`<text x="${cx-cw/2-44}" y="${by+pl/2+4}" text-anchor="end">P</text>`;
+ lift.innerHTML=s;
+};
+['lm','la'].forEach(i=>$(i).addEventListener('input',drawLift));$('ld').addEventListener('change',drawLift);
+const lio=new ResizeObserver(drawLift);lio.observe(lift);
+
+/* ---------- DYNAMICS: spring ---------- */
+const spr=$('spr');
+const zig=(x,y1,y2,w)=>{const n=12,h=(y2-y1-16)/n;let p=`M${x} ${y1} L${x} ${y1+8}`;for(let i=0;i<n;i++)p+=` L${x+(i%2?-w:w)} ${y1+8+h*(i+.5)}`;p+=` L${x} ${y2-8} L${x} ${y2}`;return `<path d="${p}" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round"/>`};
+const drawSpr=()=>{
+ const k=+$('sk').value,m=+$('sm').value,c=$('sc2').value,ke=c==='p'?2*k:c==='s'?k/2:k,F=m*10,dx=F/ke;
+ $('sko').textContent=k+' Н/м';$('smo').textContent=fmt(m)+' кг';$('sko2').textContent=fmt(ke)+' Н/м';$('sf').textContent=fmt(F)+' Н';$('sx').textContent=fmt(dx*100)+' см';
+ $('sfm').textContent=(c==='p'?'Параллель: k = k₁ + k₂ = '+fmt(ke)+' Н/м. ':c==='s'?'Тізбектей: 1/k = 1/k₁ + 1/k₂ → k = '+fmt(ke)+' Н/м. ':'')+'Δx = F/k = '+fmt(F)+' / '+fmt(ke)+' = '+fmt(dx)+' м';
+ const W=spr.clientWidth,H=spr.clientHeight,cx=W*0.45,top=16,L0=c==='s'?110:80,sc=(H-top-L0-80)/0.8,ext=Math.min(dx,0.8)*sc,end=top+L0+ext;if(!W||!H)return;
+ let s=`<rect x="${cx-90}" y="0" width="180" height="${top}" fill="var(--mute)"/>`;
+ if(c==='p'){s+=zig(cx-28,top,end,12)+zig(cx+28,top,end,12)+`<line x1="${cx-40}" y1="${end}" x2="${cx+40}" y2="${end}" stroke="var(--ink)" stroke-width="3"/>`}
+ else if(c==='s'){const mid=top+(end-top)/2;s+=zig(cx,top,mid,12)+`<circle cx="${cx}" cy="${mid}" r="4" fill="var(--ink)"/>`+zig(cx,mid,end,12)}
+ else s+=zig(cx,top,end,12);
+ const bw=30+m*16;s+=`<rect x="${cx-bw/2}" y="${end}" width="${bw}" height="${bw*0.8}" rx="4" fill="var(--ink)" opacity=".85"/>`;
+ s+=arrow(cx+bw/2+16,end+bw*0.4,cx+bw/2+16,end+bw*0.4+Math.min(60,16+F*2),'var(--red)',3)+`<text x="${cx+bw/2+24}" y="${end+bw*0.4+24}" fill="var(--red)">mg</text>`;
+ const rx=W*0.82,l0y=top+L0;
+ s+=`<line x1="${rx}" y1="${l0y}" x2="${rx}" y2="${end}" stroke="var(--red)" stroke-width="3"/><line x1="${rx-10}" y1="${l0y}" x2="${cx+50}" y2="${l0y}" stroke="var(--mute)" stroke-dasharray="4 4"/><line x1="${rx-10}" y1="${end}" x2="${rx+10}" y2="${end}" stroke="var(--red)" stroke-width="2"/><text x="${rx+8}" y="${(l0y+end)/2+5}" fill="var(--red)">Δx</text>`;
+ spr.innerHTML=s;
+};
+['sk','sm'].forEach(i=>$(i).addEventListener('input',drawSpr));$('sc2').addEventListener('change',drawSpr);
+const spo=new ResizeObserver(drawSpr);spo.observe(spr);
+
+/* ---------- generic quiz ---------- */
+const makeQuiz=(p,DATA,key,TL)=>{
+ const box=$(p+'qbox');let qs=[],qi=0,qok=0,wrong=[],lock=false;
+ const best=()=>{const b=store.get(key);$(p+'best').textContent=b?'Ең жақсы нәтиже: '+b:''};
+ const render=()=>{
+  if(qi>=qs.length){const pct=Math.round(qok/qs.length*100),prev=store.get(key);if(!prev||pct>parseInt(prev))store.set(key,pct+'%');best();
+   box.innerHTML=`<p class="qq">Нәтиже: ${qok} / ${qs.length} (${pct}%)</p><p>${pct>=85?'Керемет! СОР-ға дайынсың.':pct>=60?'Жақсы, бірақ қателерді қайта қарап шық.':'Конспектіні қайта оқып, тестті тағы тапсыр.'}</p>`+(wrong.length?'<h3>Қателер</h3>'+wrong.map(w=>`<div class="expl" style="margin-bottom:8px"><b>${FR(w.q)}</b><br>Дұрыс жауап: ${FR(w.ok)}<br><span style="color:var(--mute)">${FR(w.e)}</span></div>`).join(''):'')+
+    `<div class="row" style="margin-top:14px">${wrong.length?`<button class="btn" id="${p}qwrong">Қателерді қайта өту</button>`:''}<button class="btn ${wrong.length?'ghost':''}" id="${p}qagain">Қайта бастау</button></div>`;
+   $(p+'qagain').addEventListener('click',start);
+   if(wrong.length)$(p+'qwrong').addEventListener('click',()=>{qs=shuffle(wrong).map(q=>({...q,a:shuffle(q.a)}));qi=0;qok=0;wrong=[];lock=false;render()});return}
+  const q=qs[qi];
+  box.innerHTML=`<div class="qtop"><span>Сұрақ ${qi+1} / ${qs.length} · ${TL[q.s]}</span><span>Дұрыс: ${qok}</span></div><div class="bar"><i style="width:${qi/qs.length*100}%"></i></div><p class="qq">${FR(q.q)}</p><div class="opts">${q.a.map((a,i)=>`<button class="opt" data-i="${i}">${FR(a)}</button>`).join('')}</div><div id="${p}qex"></div>`;
+  box.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{if(lock)return;lock=true;
+   const ch=q.a[+b.dataset.i],right=ch===q.ok;if(right)qok++;else wrong.push(q);
+   box.querySelectorAll('.opt').forEach(o=>{const t=q.a[+o.dataset.i];if(t===q.ok)o.classList.add('ok');else if(o===b)o.classList.add('no')});
+   $(p+'qex').innerHTML=`<div class="expl"><b style="color:${right?'var(--ok)':'var(--bad)'}">${right?'Дұрыс!':'Қате.'}</b> ${FR(q.e)}</div><div class="row" style="margin-top:12px"><button class="btn" id="${p}qnext">${qi+1<qs.length?'Келесі сұрақ':'Нәтижені көру'}</button></div>`;
+   $(p+'qnext').addEventListener('click',()=>{qi++;lock=false;render()});$(p+'qnext').focus()}));
+ };
+ const start=()=>{const set=$(p+'qset').value,n=+$(p+'qn').value;qs=shuffle(DATA.filter(q=>set==='all'||q[0]===set)).slice(0,n).map(q=>({s:q[0],q:q[1],ok:q[2][0],a:shuffle(q[2]),e:q[3]}));qi=0;qok=0;wrong=[];lock=false;render()};
+ $(p+'qstart').addEventListener('click',start);best();start();
+};
+const DQ=[
+['n','Инерция дегеніміз —',['Денеге басқа денелер әрекет етпеген кезде оның жылдамдығын сақтау құбылысы','Дененің Жерге құлау құбылысы','Дененің деформациялану қасиеті','Дене салмағының өзгеруі'],'Инерция — денеге басқа денелер әрекет етпеген кездегі жылдамдығын сақтау құбылысы (Галилей).'],
+['n','Инерттілік дегеніміз —',['Әрекеттесу барысында дененің жылдамдығын әртүрлі өзгерте алу қасиеті','Дененің тыныштықта тұру қасиеті','Дененің созылу қасиеті','Күштің өлшем бірлігі'],'Инерттілік — әрекеттесу барысында дененің жылдамдығын әртүрлі өзгерте алу қасиеті.'],
+['n','Дененің инерттілігін сипаттайтын шама:',['Масса','Жылдамдық','Үдеу','Салмақ'],'Дене массасы — инерттілікті сипаттайтын физикалық шама, бірлігі кг.'],
+['n','Екі арба әрекеттесті. Біріншісінің жылдамдығы аз өзгерді. Демек оның массасы:',['Көп, ол инерттірек','Аз, ол инерттірек','Екіншісімен бірдей','Нөлге тең'],'Жылдамдығы аз өзгерген арбаның массасы көп, ол инерттірек.'],
+['n','Ньютонның 1-заңы:',['Денеге басқа денелер әрекет етпесе не олардың әрекеті теңгерілсе, дене тыныштықта қалады не бірқалыпты түзусызықты қозғалады','Үдеу күшке тура, массаға кері пропорционал','Денелер бір-біріне тең және қарама-қарсы күштермен әсер етеді','Үйкеліс күші қысым күшіне тура пропорционал'],'Бұл — инерция заңы (1-заң).'],
+['n','Ньютонның 2-заңының формуласы:',['a = {F|m}','a = F·m','F = {m|a}','F = −kΔx'],'Үдеу күшке тура, массаға кері пропорционал: a = F/m.'],
+['n','1 ньютон дегеніміз —',['1 с ішінде 1 кг дененің жылдамдығын 1 м/с өзгертетін күш','1 кг дененің салмағы','1 м/с жылдамдықпен қозғалатын дененің күші','1 м-ге созылған серіппенің күші'],'1 Н = 1 кг·1 м/с².'],
+['n','Күшті өлшейтін құрал:',['Динамометр','Тензометр','Барометр','Спидометр'],'Күшті динамометр өлшейді; тензометр — деформацияны.'],
+['n','Ньютонның 3-заңы:',['Денелердің бір-біріне әрекет ететін күштері модулі бойынша тең, бағыттары қарама-қарсы','Әрекет етуші күш қарсы әрекеттен әрқашан үлкен','Күш массаға тура пропорционал','Теңәрекет күш әрқашан нөлге тең'],'F⃗₁ = −F⃗₂.'],
+['n','Тас тік жоғары лақтырылды (ауа кедергісі жоқ). Қолдан шыққан соң оған әсер ететін күш:',['Төмен бағытталған және тұрақты','Төмен бағытталған және артатын','Жоғары бағытталған және тұрақты','Жоғары бағытталған және кемитін'],'Тек ауырлық күші mg әсер етеді: ол әрқашан төмен және тұрақты.'],
+['n','Ауа кедергісі жоқ кезде дененің еркін түсу үдеуі:',['Тұрақты','Массаға тәуелді','Көлемге тәуелді','Нөлден бастап артады'],'Еркін түсу үдеуі g тұрақты, массаға тәуелді емес.'],
+['n','Қауырсын тұрақты жылдамдықпен құлап келеді. Қай тұжырым дұрыс?',['Оған әсер ететін теңәсерлі күш нөлге тең','Ауа кедергісі ауырлық күшінен үлкен','Оған төмен бағытталған теңәсерлі күш әсер етеді','Оған ауырлық күші әсер етпейді'],'Жылдамдық тұрақты → үдеу нөл → теңәсерлі күш нөл.'],
+['n','Массасы 2 кг денеге 10 Н теңәрекет күш әсер етеді. Үдеуі:',['5 м/с²','20 м/с²','0,2 м/с²','12 м/с²'],'a = {F|m} = {10|2} = 5 м/с².'],
+['n','Велосипедші тұрақты жылдамдықпен келеді, үйкеліс күші 50 Н. Тарту күші:',['50 Н','0 Н','100 Н','25 Н'],'Жылдамдық тұрақты → теңәрекет нөл → тарту күші = үйкеліс күші.'],
+['n','Дене үдеумен қозғалады. Оған әсер ететін теңәрекет күш:',['Нөлге тең емес, F = ma','Нөлге тең','Әрқашан ауырлық күшіне тең','Әрқашан үйкеліс күшіне тең'],'Үдеу бар болса, теңәрекет күш F = ma ≠ 0.'],
+['h','Серпімді деформация дегеніміз —',['Күш әрекеті тоқтаған соң пішіні мен өлшемі қалпына келетін деформация','Күш тоқтаған соң қалпына келмейтін деформация','Дене температурасының өзгеруі','Дене массасының өзгеруі'],'Серпімді — қалпына келеді; пластикалық — келмейді.'],
+['h','Пластикалық деформация кезінде:',['Күш тоқтаған соң дененің пішіні қалпына келмейді','Пішін толық қалпына келеді','Гук заңы орындалады','Серпімділік күші пайда болмайды әрқашан'],'Пластикалық (серпімсіз) деформация күш алынғаннан кейін жойылмайды.'],
+['h','Деформация түріне жатпайтыны:',['Үйкеліс','Созылу','Бұралу','Майысу'],'Түрлері: созылу, сығылу, бұралу, майысу, ығысу.'],
+['h','Гук заңы:',['F = −kΔx','F = ma','F = μN','P = mg'],'Серпімділік күші ұзаруға пропорционал және оған қарсы бағытталған.'],
+['h','Қатаңдықтың өлшем бірлігі:',['Н/м','Н','Дж','кг/м'],'k = {F|Δx} → Н/м.'],
+['h','Серпімділік күшінің өлшем бірлігі:',['Ньютон (Н)','Джоуль (Дж)','Н/м','Паскаль (Па)'],'Кез келген күш сияқты — ньютон. «Джоуль» деген тұжырым жалған.'],
+['h','Гук заңына қандай деформация бағынады?',['Серпімді','Пластикалық','Кез келген','Ешқандай'],'Гук заңы тек серпімді деформация (пропорционалдық шегіне дейін) үшін орындалады.'],
+['h','Серпімділік күшінің пайда болу себебі:',['Дене молекулаларының өзара әсерлесуі','Жердің тартылысы','Беттердің кедір-бұдырлығы','Магнит өрісі'],'Молекулалар жақындаса тебіледі, алыстаса тартылады.'],
+['h','200 Н/м және 300 Н/м серіппелер параллель қосылды. Жүйенің қатаңдығы:',['500 Н/м','120 Н/м','100 Н/м','250 Н/м'],'Параллель: k = k₁ + k₂ = 500 Н/м.'],
+['h','200 Н/м және 300 Н/м серіппелер тізбектей қосылды. Жүйенің қатаңдығы:',['120 Н/м','500 Н/м','100 Н/м','250 Н/м'],'k = {k₁k₂|k₁ + k₂} = {60000|500} = 120 Н/м.'],
+['h','Параллель қосылған серіппелер туралы дұрыс тұжырым:',['Олар бірдей шамаға ұзарады','Оларға түсетін күштер әрқашан бірдей','Жүйенің қатаңдығы азаяды','Олар мүлдем ұзармайды'],'Параллель серіппелердің ұзарулары бірдей, ал күштер қосылады.'],
+['h','Тізбектей қосылған екі серіппе туралы дұрыс тұжырым:',['Әрқайсысына бірдей күш түседі','Оларға түсетін күштер әртүрлі','Жүйенің қатаңдығы k₁ + k₂','Ұзарулары әрқашан бірдей'],'Тізбектей қосқанда күш бірдей, ұзарулар қосылады.'],
+['h','Қатаңдығы 100 Н/м серіппе 5 см созылды. Серпімділік күші:',['5 Н','500 Н','20 Н','0,05 Н'],'F = kΔx = 100·0,05 = 5 Н (см-ді м-ге ауыстыр!).'],
+['h','Салыстырмалы деформация:',['ε = {Δl|l₀}','ε = Δl·l₀','ε = l − l₀','ε = k·Δl'],'Абсолют ұзарудың бастапқы ұзындыққа қатынасы.'],
+['w','Дене салмағы дегеніміз —',['Дененің Жерге тартылуы салдарынан тірекке не аспаға әрекет ететін күші','Денеге Жер тарапынан әсер ететін күш','Дененің массасы','Дененің көлемі'],'Салмақ тірекке не аспаға түсірілген, ол — серпімділік күші.'],
+['w','Салмақ қайда түсірілген?',['Тірекке немесе аспаға','Денеге','Жердің центріне','Ауаға'],'Ауырлық күші — денеге, салмақ — тірекке не аспаға.'],
+['w','Лифт a үдеумен жоғары қозғалғанда салмақ:',['P = m(g + a) — артады','P = m(g − a) — азаяды','P = mg — өзгермейді','P = 0'],'Жоғары үдегенде — асқын салмақ.'],
+['w','Лифт a үдеумен төмен қозғалғанда салмақ:',['P = m(g − a)','P = m(g + a)','P = mg','P = ma'],'Төмен үдегенде салмақ азаяды.'],
+['w','Салмақсыздық —',['Дене салмағы нөлге тең күй','Дене массасы нөлге тең күй','Ауырлық күші жоқ күй','Дененің тыныштық күйі'],'P = 0, мысалы a = g болғанда.'],
+['w','Лифт тұрақты жылдамдықпен жоғары қозғалады. Салмақ:',['P = mg, өзгермейді','Артады','Азаяды','Нөлге тең'],'Үдеу жоқ (a = 0) → P = mg.'],
+['w','Массасы 50 кг дененің Жердегі (g = 10 Н/кг) және g = 4 Н/кг планетадағы салмағы:',['500 Н және 200 Н','50 кг және 20 кг','5 Н және 12,5 Н','500 Н және 500 Н'],'P = mg: 50·10 = 500 Н; 50·4 = 200 Н. Салмақ ньютонмен өлшенеді.'],
+['w','Орбитадағы ғарышкердің массасы мен салмағы Жермен салыстырғанда:',['Массасы өзгермейді, салмағы азаяды','Екеуі де азаяды','Массасы азаяды, салмағы өзгермейді','Екеуі де өзгермейді'],'Масса — тұрақты, салмақ — өзгеретін шама.'],
+['w','Динамометрде 0,1 кг жүк. Лифт 1 м/с бірқалыпты жоғары, кейін төмен қозғалады. Көрсетуі:',['Екі жағдайда да 1 Н','Жоғары 2 Н, төмен 0 Н','Екеуінде де 0 Н','Екеуінде де 2 Н'],'Бірқалыпты → a = 0 → P = mg = 1 Н.'],
+['w','5000 Н-ға шыдайтын арқанмен 400 кг жүкті ең үлкен қандай үдеумен көтеруге болады?',['2,5 м/с²','12,5 м/с²','22,5 м/с²','5 м/с²'],'5000 = 400(10 + a) → a = 2,5 м/с².'],
+['w','70 кг адам лифтідегі таразыда. Лифт төмен 0,5 м/с² үдеумен қозғала бастады. Таразы көрсетеді:',['70 кг-нан кем','70 кг','70 кг-нан артық','0'],'Төмен үдегенде салмақ азаяды.'],
+['w','Дөңес көпірдің ең жоғарғы нүктесінде автомобильдің салмағы:',['P = m(g − {v²|R}) — азаяды','P = m(g + {v²|R}) — артады','P = mg','P = 0 әрқашан'],'Дөңесте салмақ азаяды, ойыста артады.'],
+['w','Асқын салмақ дегеніміз —',['Тіректің үдемелі қозғалысынан туындайтын салмақтың артуы','Массаның артуы','Салмақтың нөлге тең болуы','Ауырлық күшінің азаюы'],'Мысалы, ракета ұшқанда немесе лифт жоғары үдегенде.'],
+['f','Үйкеліс күші қалай бағытталған?',['Қозғалыс бағытына қарама-қарсы','Қозғалыс бағытымен','Тік жоғары','Әрқашан төмен'],'Үйкеліс қозғалысқа қарсы, түйіскен жерге түсірілген.'],
+['f','Үйкелістің пайда болу себептері:',['Беттердің кедір-бұдырлығы және молекулалардың өзара әсерлесуі','Тек ауа кедергісі','Жердің тартылысы','Магниттік әсер'],'Презентациядағы екі себеп.'],
+['f','Үйкеліс түріне жатпайтыны:',['Серпімділік үйкелісі','Сырғанау үйкелісі','Домалау үйкелісі','Тыныштық үйкелісі'],'Түрлері: тыныштық, сырғанау, домалау.'],
+['f','Бірдей салмақта қай үйкеліс күші аз?',['Домалау','Сырғанау','Екеуі бірдей','Анықтау мүмкін емес'],'Домалау үйкеліс күші сырғанау үйкеліс күшінен аз.'],
+['f','Сырғанау үйкеліс күшінің формуласы:',['F = μN','F = kΔx','F = ma','F = {mg|μ}'],'F = μN, горизонталь бетте N = mg.'],
+['f','Білеушені динамометрмен бірқалыпты тартқанда динамометр нені көрсетеді?',['Үйкеліс күшін','Дененің массасын','Еркін түсу үдеуін','Дененің үдеуін'],'Бірқалыпты қозғалыста серпімділік күші мен үйкеліс күші тең.'],
+['f','Үйкелісті азайту тәсілі:',['Подшипниктерді майлау','Жолға құм себу','Шина протекторын кедір-бұдыр жасау','Дененің массасын арттыру'],'Майлау үйкелісті азайтады, қалғандары арттырады.'],
+['f','Үйкелісті арттыру тәсілі:',['Тайғақ жолға құм себу','Подшипниктерді майлау','Подшипник қолдану','Сырғанауды домалаумен ауыстыру'],'Құм кедір-бұдырлықты арттырады.'],
+['f','Ортаның кедергі күші неге тәуелді ЕМЕС?',['Дененің түсіне','Дененің пішініне','Салыстырмалы жылдамдыққа','Ортаның тұтқырлығына'],'Тәуелді: пішін мен бет күйі, жылдамдық, тұтқырлық.'],
+['f','Жоғары жылдамдықта ортаның кедергі күші:',['F = k₂v²','F = k₁v','F = μN','Тұрақты'],'Аз жылдамдықта F = k₁v, жоғарыда F = k₂v².'],
+['f','Парашютші тұрақты жылдамдықпен түседі. Ауаның кедергі күші:',['Ауырлық күшіне тең','Ауырлық күшінен үлкен','Нөлге тең','Ауырлық күшінен кіші'],'a = 0 → күштер теңгерілген.'],
+['f','μ = 0,2, m = 5 кг білеуше горизонталь бетте сырғанайды. Үйкеліс күші:',['10 Н','1 Н','25 Н','50 Н'],'F = μmg = 0,2·5·10 = 10 Н.'],
+['f','Автомобиль тұрақты жылдамдықпен қозғалғанда:',['Тарту күші = кедергі күші','Тарту күші > кедергі күші','Тарту күші = 0','Кедергі күші = 0'],'Fт = Fкед — 1-заң бойынша.']
+];
+makeQuiz('d',DQ,'dyn-best',{n:'Ньютон заңдары',h:'Деформация',w:'Салмақ',f:'Үйкеліс'});
+
+/* ---------- generic generator ---------- */
+const makeGen=(p,list)=>{let cur,ok=0,all=0;
+ const next=()=>{cur=pick(list)();$(p+'gtag').textContent=cur.t;$(p+'gq').innerHTML=FR(cur.q);$(p+'gunit').textContent=cur.u;$(p+'ga').value='';$(p+'gres').style.display='none'};
+ const check=()=>{const v=parseFloat(String($(p+'ga').value).replace(',','.'));if(isNaN(v))return;const good=Math.abs(v-cur.a)<=Math.max(.011,Math.abs(cur.a)*.01);all++;if(good)ok++;
+  $(p+'gscore').textContent=`Дұрыс: ${ok} / ${all}`;const r=$(p+'gres');r.style.display='block';r.innerHTML=`<b style="color:${good?'var(--ok)':'var(--bad)'}">${good?'Дұрыс!':'Қате. Жауабы: '+fmt(cur.a)+' '+cur.u}</b><br>Шешуі: ${FR(cur.s)}`};
+ $(p+'gcheck').addEventListener('click',check);$(p+'gnext').addEventListener('click',next);$(p+'ga').addEventListener('keydown',e=>{if(e.key==='Enter')check()});next();};
+const DG=[
+()=>{const m=ri(2,50),a=pick([.5,1,1.5,2,3,4,5]);return{t:'Ньютонның 2-заңы',q:`Массасы ${m} кг денеге ${fmt(a)} м/с² үдеу беру үшін қандай күш керек?`,a:m*a,u:'Н',s:`F = ma = ${m}·${fmt(a)} = ${fmt(m*a)} Н`}},
+()=>{const m=pick([2,4,5,8,10,20,25,50]),a=pick([.5,1,2,2.5,4,5]),F=m*a;return{t:'Ньютонның 2-заңы',q:`Массасы ${m} кг денеге ${fmt(F)} Н теңәрекет күш әсер етеді. Дененің үдеуін тап.`,a:a,u:'м/с²',s:`a = {F|m} = {${fmt(F)}|${m}} = ${fmt(a)} м/с²`}},
+()=>{const k=pick([100,200,250,400,500]),x=pick([2,4,5,10,20]);return{t:'Гук заңы',q:`Қатаңдығы ${k} Н/м серіппе ${x} см созылды. Серпімділік күшін тап.`,a:k*x/100,u:'Н',s:`Δx = ${x} см = ${fmt(x/100)} м. F = kΔx = ${k}·${fmt(x/100)} = ${fmt(k*x/100)} Н`}},
+()=>{const m=pick([.1,.2,.5,1,2]),k=pick([50,100,200,400,500]);const x=m*10/k*100;return{t:'Гук заңы',q:`Қатаңдығы ${k} Н/м серіппеге массасы ${fmt(m)} кг жүк ілінді. Серіппе неше сантиметрге созылады?`,a:x,u:'см',s:`F = mg = ${fmt(m*10)} Н. Δx = {F|k} = {${fmt(m*10)}|${k}} = ${fmt(x/100)} м = ${fmt(x)} см`}},
+()=>{const k1=pick([100,200,300,400,600]);let k2;do{k2=pick([100,200,300,400,600])}while(k2===k1);const par=Math.random()<.5,k=par?k1+k2:k1*k2/(k1+k2);return{t:'Серіппелерді қосу',q:`Қатаңдықтары ${k1} Н/м және ${k2} Н/м серіппелер ${par?'параллель':'тізбектей'} қосылды. Жүйенің қатаңдығын тап.`,a:k,u:'Н/м',s:par?`k = k₁ + k₂ = ${k1} + ${k2} = ${k} Н/м`:`k = {k₁k₂|k₁ + k₂} = {${k1}·${k2}|${k1+k2}} = ${fmt(k)} Н/м`}},
+()=>{const m=pick([50,60,70,80,90]),a=pick([1,2,2.5,4,5]),up=Math.random()<.5,P=up?m*(10+a):m*(10-a);return{t:'Лифттегі салмақ',q:`Массасы ${m} кг адам лифтте тұр. Лифт ${up?'жоғары':'төмен'} қарай ${fmt(a)} м/с² үдеумен қозғалады. Адамның салмағын тап.`,a:P,u:'Н',s:up?`P = m(g + a) = ${m}·(10 + ${fmt(a)}) = ${fmt(P)} Н`:`P = m(g − a) = ${m}·(10 − ${fmt(a)}) = ${fmt(P)} Н`}},
+()=>{const cv=Math.random()<.5,m=pick([1000,1500,2000]),v=pick([10,20]),R=v===10?pick([20,25,40,50,100]):pick([50,80,100,160]),c=v*v/R,P=cv?m*(10-c):m*(10+c);return{t:'Көпірдегі салмақ',q:`Массасы ${m} кг автомобиль радиусы ${R} м ${cv?'дөңес көпірдің жоғарғы':'ойыс көпірдің төменгі'} нүктесінен ${v} м/с жылдамдықпен өтеді. Көпірге түсіретін салмағын тап.`,a:P,u:'Н',s:`P = m(g ${cv?'−':'+'} {v²|R}) = ${m}·(10 ${cv?'−':'+'} {${v*v}|${R}}) = ${m}·${fmt(cv?10-c:10+c)} = ${fmt(P)} Н`}},
+()=>{const mu=pick([.1,.2,.25,.3,.4,.5]),m=pick([2,4,5,10,20,50]);return{t:'Үйкеліс күші',q:`Массасы ${m} кг білеуше горизонталь бетпен сырғанайды, үйкеліс коэффициенті ${fmt(mu)}. Үйкеліс күшін тап.`,a:mu*m*10,u:'Н',s:`F = μmg = ${fmt(mu)}·${m}·10 = ${fmt(mu*m*10)} Н`}},
+()=>{const mu=pick([.1,.2,.25,.3,.4,.5]),m=pick([2,4,5,10,20]),F=mu*m*10;return{t:'Үйкеліс коэффициенті',q:`Массасы ${m} кг жәшікті горизонталь бетпен бірқалыпты сүйреу үшін ${fmt(F)} Н күш керек. Үйкеліс коэффициентін тап.`,a:mu,u:'',s:`Бірқалыпты → F = μmg → μ = {F|mg} = {${fmt(F)}|${m*10}} = ${fmt(mu)}`}},
+()=>{const m=pick([1000,1200,1500,2000]),a=pick([.5,1,1.5,2]),mu=pick([.02,.05,.1]),F=m*a+mu*m*10;return{t:'Тарту күші',q:`Массасы ${m} кг автомобиль орнынан ${fmt(a)} м/с² үдеумен қозғала бастады. Кедергі коэффициенті ${fmt(mu)}. Тарту күшін тап.`,a:F,u:'Н',s:`F = ma + μmg = ${m}·${fmt(a)} + ${fmt(mu)}·${m}·10 = ${fmt(m*a)} + ${fmt(mu*m*10)} = ${fmt(F)} Н`}},
+()=>{const m=pick([60,70,80,90,100]);return{t:'Ортаның кедергісі',q:`Жалпы массасы ${m} кг парашютші тұрақты жылдамдықпен түсіп келеді. Ауаның кедергі күші неге тең?`,a:m*10,u:'Н',s:`Жылдамдық тұрақты → теңәрекет нөл → F<sub>кед</sub> = mg = ${m}·10 = ${m*10} Н`}}
+];
+makeGen('d',DG);
+
+/* ---------- generic SOR ---------- */
+const makeSor=(p,mk,key)=>{let T=[],timer=0,left=0,done=false;
+ const tick=()=>{left--;const m=Math.max(0,left);$(p+'sorTime').textContent=String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');if(left<=0){clearInterval(timer);$(p+'sorTime').textContent='Уақыт бітті';grade()}};
+ const start=()=>{T=mk();done=false;clearInterval(timer);left=25*60;const total=T.reduce((a,t)=>a+t.pts,0);
+  $(p+'sorForm').innerHTML=T.map(t=>{let b='';const n=p+'s'+t.i;
+   if(t.type==='mc')b=t.opts.map(o=>`<label class="ch"><input type="radio" name="${n}" value="${esc(o)}">${FR(o)}</label>`).join('');
+   if(t.type==='match')b=t.rows.map((r,j)=>`<div class="mt"><b>${r}</b><select id="${n}-${j}" aria-label="${r}"><option value="">— таңда —</option>${shuffle(t.ch.map((c,k)=>[c,k])).map(([c,k])=>`<option value="${k}">${c}</option>`).join('')}</select></div>`).join('');
+   if(t.type==='tf')b=t.items.map((it,j)=>`<div class="tf"><span>${FR(it[0])}</span><label><input type="radio" name="${n}-${j}" value="1">Д</label><label><input type="radio" name="${n}-${j}" value="0">Ж</label></div>`).join('');
+   if(t.type==='num')b=`<div class="row"><input type="number" step="any" inputmode="decimal" id="${n}" aria-label="Жауап"><b>${t.u}</b></div>`;
+   if(t.type==='open')b=`<textarea id="${n}" placeholder="Жауабыңды осында жаз"></textarea>`;
+   return `<div class="task" id="${p}tk${t.i}"><div class="thead"><b>${t.i+1}-тапсырма</b><span>${t.pts} балл</span></div><p>${FR(t.q)}</p>${b}<div class="tres" id="${p}tr${t.i}"></div></div>`}).join('')+
+   `<div class="row" style="margin-top:14px"><button class="btn" type="submit" id="${p}sorSubmit">Тапсыру</button><button class="btn ghost" type="button" id="${p}sorNew">Жаңа нұсқа</button></div><div id="${p}sorSum" class="task" hidden></div>`;
+  $(p+'sorForm').hidden=false;$(p+'sorIntro').hidden=true;$(p+'sorBar').hidden=false;$(p+'sorScore').textContent='Барлығы: '+total+' балл';$(p+'sorTime').textContent='25:00';
+  $(p+'sorNew').addEventListener('click',()=>{start();window.scrollTo(0,0)});timer=setInterval(tick,1000)};
+ const total=()=>{let got=0,max=0;T.forEach(t=>{max+=t.pts;got+=t.got||0});const pct=Math.round(got/max*100),lvl=pct>=85?'Жоғары деңгей':pct>=50?'Орта деңгей':'Төмен деңгей';
+  const pb=parseFloat(store.get(key)||'-1');if(got>pb)store.set(key,String(got));const bn=Math.max(got,pb);
+  $(p+'sorScore').textContent=`Нәтиже: ${fmt(got)} / ${max} балл (${pct}%)`;const sm=$(p+'sorSum');sm.hidden=false;
+  sm.innerHTML=`<div class="thead"><b>Нәтиже: ${fmt(got)} / ${max} балл (${pct}%)</b><span>${lvl} · ең жақсы: ${fmt(bn)} / ${max}</span></div><p>${pct>=85?'Керемет! СОР-ға дайынсың.':pct>=50?'Жаман емес. Қате тапсырмалардың шешімін қарап, конспектіні қайталап шық.':'Конспектіні қайта оқып, тренажерлармен жаттығып, жаңа нұсқаны тапсыр.'} Ашық сұрақтың балын дескрипторларды белгілеп өзің қос.</p>`};
+ const grade=()=>{if(done)return;done=true;clearInterval(timer);const used=25*60-Math.max(0,left);
+  T.forEach(t=>{const n=p+'s'+t.i;let got=0,extra='';
+   if(t.type==='mc'){const c=document.querySelector(`input[name="${n}"]:checked`);got=c&&c.value===t.ok?t.pts:0;extra='Дұрыс жауап: '+FR(t.ok)+'. '}
+   if(t.type==='match'){const k=t.rows.filter((r,j)=>$(n+'-'+j).value===String(j)).length;got=k===3?2:k===2?1:0}
+   if(t.type==='tf'){const k=t.items.filter((it,j)=>{const c=document.querySelector(`input[name="${n}-${j}"]:checked`);return c&&(c.value==='1')===it[1]}).length;got=k*.5;extra='Дұрыс: '+t.items.map(it=>it[1]?'Д':'Ж').join(', ')+'. '}
+   if(t.type==='num'){const v=parseFloat(String($(n).value).replace(',','.'));got=!isNaN(v)&&Math.abs(v-t.a)<=Math.max(.011,Math.abs(t.a)*.01)?t.pts:0;extra='Жауабы: '+fmt(t.a)+' '+t.u+'. '}
+   t.got=got;const el=$(p+'tk'+t.i);el.classList.add(t.type==='open'?'part':got===t.pts?'good':got>0?'part':'bad');
+   el.querySelectorAll('input,select,textarea').forEach(x=>x.disabled=true);
+   $(p+'tr'+t.i).innerHTML=t.type==='open'?`<div class="expl">${FR(t.s)}</div><div class="desc"><p style="margin:10px 0 4px"><b>Дескрипторлар (өзің бағала):</b></p>${t.desc.map(d=>`<label><input type="checkbox" data-t="${t.i}">${d} — 1 балл</label>`).join('')}</div>`:
+    `<div class="expl"><b style="color:${got===t.pts?'var(--ok)':got>0?'#b88a00':'var(--bad)'}">${fmt(got)} / ${t.pts} балл.</b> ${extra}<br>Шешуі: ${FR(t.s)}</div>`});
+  $(p+'sorForm').querySelectorAll('.desc input').forEach(c=>c.addEventListener('change',()=>{const t=T[+c.dataset.t];t.got=$(p+'sorForm').querySelectorAll(`.desc input[data-t="${t.i}"]:checked`).length;total()}));
+  $(p+'sorSubmit').disabled=true;total();if(left>0)$(p+'sorTime').textContent=Math.floor(used/60)+' мин '+used%60+' с жұмсалды';$(p+'sorSum').scrollIntoView({block:'center'})};
+ $(p+'sorStart').addEventListener('click',start);$(p+'sorForm').addEventListener('submit',e=>{e.preventDefault();grade()});
+ const b=store.get(key);if(b){const q=document.createElement('p');q.className='lead';q.textContent='Сенің ең жақсы нәтижең: '+b.replace('.',',')+' / 24 балл';$(p+'sorIntro').appendChild(q)}
+ return ()=>T;
+};
+const mkDSor=()=>{
+ const m6=ri(2,40),a6=pick([.5,1,2,2.5,4]);
+ const k7=pick([100,200,250,400,500]),x7=pick([2,4,5,10,20]);
+ const k1=pick([100,200,300,600]);let k2;do{k2=pick([100,200,300,600])}while(k2===k1);const par=Math.random()<.5,k8=par?k1+k2:k1*k2/(k1+k2);
+ const m9=pick([50,60,70,80]),a9=pick([1,2,2.5,4,5]),up=Math.random()<.5,P9=up?m9*(10+a9):m9*(10-a9);
+ const m10=pick([1000,1500,2000]),a10=pick([.5,1,2]),mu10=pick([.02,.05,.1]),F10=m10*a10+mu10*m10*10;
+ const m11=pick([1000,1500,2000]),v11=10,R11=pick([20,25,40,50,100]),P11=m11*(10-v11*v11/R11);
+ const tf=shuffle([['Серпімділік күшінің өлшем бірлігі — джоуль.',false],['Гук заңына серпімді деформация бағынады.',true],['Тұрақты жылдамдықпен қозғалған денеге әсер ететін теңәрекет күш нөлге тең.',true],['Үдеумен қозғалған денеге әсер ететін теңәрекет күш нөлге тең.',false],['Параллель қосылған серіппелер бірдей шамаға ұзарады.',true],['Тізбектей қосылған екі серіппеге түсірілетін күштер әртүрлі.',false],['Бірдей салмақта домалау үйкеліс күші сырғанау үйкеліс күшінен аз.',true],['Орбитада ғарышкердің массасы азаяды.',false]]).slice(0,4);
+ return [
+ {pts:1,type:'mc',q:'Инерция дегеніміз —',ok:'денеге басқа денелер әрекет етпеген кезде оның жылдамдығын сақтау құбылысы',opts:['денеге басқа денелер әрекет етпеген кезде оның жылдамдығын сақтау құбылысы','дененің деформациялану қасиеті','дененің Жерге тартылу құбылысы','дене салмағының артуы'],s:'Инерция — денеге басқа денелер әрекет етпеген кездегі жылдамдығын сақтау құбылысы.'},
+ {pts:1,type:'mc',q:'Ньютонның 3-заңының өрнегі:',ok:'F⃗₁ = −F⃗₂',opts:['F⃗₁ = −F⃗₂','a⃗ = {F⃗|m}','F = −kΔx','F = μN'],s:'Әрекет ету күші мен қарсы әрекет ету күші модулі бойынша тең, бағыттары қарама-қарсы.'},
+ {pts:2,type:'match',q:'Заңды (күшті) оның формуласымен сәйкестендір.',rows:['Ньютонның 2-заңы','Гук заңы','Үйкеліс күші'],ch:['a = F/m','F = kΔx','F = μN'],s:'2-заң — a = F/m; Гук заңы — F = kΔx; үйкеліс — F = μN. (3 дұрыс — 2 балл, 2 дұрыс — 1 балл)'},
+ {pts:2,type:'tf',q:'Тұжырымдар дұрыс (Д) ма, жалған (Ж) ма? (әрқайсысы 0,5 балл)',items:tf,s:'Серпімділік күші — ньютонмен; үдемелі қозғалыста теңәрекет ≠ 0; тізбектей серіппелерге бірдей күш түседі; масса өзгермейді.'},
+ {pts:1,type:'mc',q:'Лифт жоғары қарай үдеумен қозғала бастады. Ондағы адамның салмағы:',ok:'артады (асқын салмақ)',opts:['артады (асқын салмақ)','азаяды','өзгермейді','нөлге тең болады'],s:'P = m(g + a) > mg.'},
+ {pts:2,type:'num',q:`Массасы ${m6} кг денеге ${fmt(a6)} м/с² үдеу беретін теңәрекет күшті тап.`,a:m6*a6,u:'Н',s:`F = ma = ${m6}·${fmt(a6)} = ${fmt(m6*a6)} Н`},
+ {pts:2,type:'num',q:`Қатаңдығы ${k7} Н/м серіппе ${x7} см созылды. Серпімділік күші неге тең?`,a:k7*x7/100,u:'Н',s:`Δx = ${fmt(x7/100)} м; F = kΔx = ${k7}·${fmt(x7/100)} = ${fmt(k7*x7/100)} Н`},
+ {pts:2,type:'num',q:`Қатаңдықтары ${k1} Н/м және ${k2} Н/м серіппелер ${par?'параллель':'тізбектей'} қосылды. Жүйенің қатаңдығын тап.`,a:k8,u:'Н/м',s:par?`k = k₁ + k₂ = ${k8} Н/м`:`k = {k₁k₂|k₁ + k₂} = {${k1}·${k2}|${k1+k2}} = ${fmt(k8)} Н/м`},
+ {pts:3,type:'num',q:`Массасы ${m9} кг адам лифтте тұр. Лифт ${up?'жоғары':'төмен'} қарай ${fmt(a9)} м/с² үдеумен қозғалады. Адамның салмағын тап.`,a:P9,u:'Н',s:up?`Жоғары үдеу: P = m(g + a) = ${m9}·(10 + ${fmt(a9)}) = ${fmt(P9)} Н`:`Төмен үдеу: P = m(g − a) = ${m9}·(10 − ${fmt(a9)}) = ${fmt(P9)} Н`},
+ {pts:3,type:'num',q:`Массасы ${m10} кг автомобиль орнынан ${fmt(a10)} м/с² үдеумен қозғала бастады. Кедергі коэффициенті ${fmt(mu10)}. Қозғалтқыштың тарту күшін тап.`,a:F10,u:'Н',s:`2-заң: F − μmg = ma → F = ma + μmg = ${fmt(m10*a10)} + ${fmt(mu10*m10*10)} = ${fmt(F10)} Н`},
+ {pts:3,type:'num',q:`Массасы ${m11} кг автомобиль радиусы ${R11} м дөңес көпірдің жоғарғы нүктесінен ${v11} м/с жылдамдықпен өтеді. Көпірге түсіретін салмағын тап.`,a:P11,u:'Н',s:`P = m(g − {v²|R}) = ${m11}·(10 − {100|${R11}}) = ${fmt(P11)} Н`},
+ {pts:2,type:'open',q:'Парашют ашылғаннан кейін біраз уақыттан соң парашютші неліктен тұрақты жылдамдықпен түседі? Күштер арқылы түсіндір.',desc:['Ауаның кедергі күші жылдамдық артқан сайын артатынын айтады','Кедергі күші ауырлық күшіне теңескенде теңәрекет күш нөлге тең болып, жылдамдық тұрақты болатынын (1-заң) түсіндіреді'],s:'Үлгі жауап: ортаның кедергі күші жылдамдыққа тәуелді (F = k₂v²) және жылдамдық артқан сайын артады. Кедергі күші ауырлық күшіне теңескенде теңәрекет күш нөлге тең, үдеу жоқ, сондықтан Ньютонның 1-заңы бойынша парашютші тұрақты жылдамдықпен түседі.'}
+ ].map((t,i)=>({...t,i,opts:t.opts?shuffle(t.opts):t.opts}));
+};
+makeSor('d',mkDSor,'dyn-sor-best');
+
+/* ---------- dynamics cards ---------- */
+const DC=[['Инерция','Денеге басқа денелер әрекет етпеген кездегі жылдамдығын сақтау құбылысы.'],['Инерттілік','Әрекеттесу барысында дененің жылдамдығын әртүрлі өзгерте алу қасиеті. Өлшемі — масса.'],['Масса','Инерттілікті сипаттайтын шама, кг. Жылдамдыққа тәуелді емес, аддитивті.'],['Ньютонның 1-заңы','Күштер әсер етпесе не теңгерілсе — тыныштық не бірқалыпты түзусызықты қозғалыс.'],['Ньютонның 2-заңы','a = {F|m}: үдеу күшке тура, массаға кері пропорционал.'],['Ньютонның 3-заңы','F⃗₁ = −F⃗₂: әрекет пен қарсы әрекет тең, қарама-қарсы.'],['1 ньютон','1 с ішінде 1 кг дененің жылдамдығын 1 м/с өзгертетін күш.'],['Серпімді деформация','Күш алынған соң пішін мен өлшем қалпына келеді.'],['Пластикалық деформация','Күш алынған соң пішін қалпына келмейді.'],['Гук заңы','F = −kΔx, тек серпімді деформация үшін.'],['Қатаңдық k','Н/м; пішінге, өлшемге, материалға тәуелді; 1 м ұзарғандағы күш.'],['Серіппелерді қосу','Параллель: k = k₁ + k₂. Тізбектей: {1|k} = {1|k₁} + {1|k₂}.'],['Салмақ','Жерге тартылу салдарынан тірекке не аспаға әрекет ететін күш; P = mg.'],['Асқын салмақ','Жоғары үдегенде: P = m(g + a).'],['Салмақсыздық','Салмақ нөлге тең күй; a = g болғанда P = m(g − a) = 0.'],['Үйкеліс күші','Жанасқанда пайда болады, қозғалысқа қарсы; F = μN.'],['Үйкеліс түрлері','Тыныштық, сырғанау, домалау. Домалау < сырғанау.'],['Ортаның кедергі күші','Пішінге, жылдамдыққа, тұтқырлыққа тәуелді; F = k₁v, F = k₂v².']];
+$('dcardGrid').innerHTML=DC.map(c=>`<button class="card" aria-expanded="false"><b>${esc(c[0])}</b><span class="back">${FR(c[1])}</span><span class="hint">Басып, анықтамасын көр</span></button>`).join('');
+const dcards=[...$('dcardGrid').querySelectorAll('.card')];
+dcards.forEach(c=>c.addEventListener('click',()=>{c.classList.toggle('open');c.setAttribute('aria-expanded',c.classList.contains('open'))}));
+$('dcOpen').addEventListener('click',()=>dcards.forEach(c=>{c.classList.add('open');c.setAttribute('aria-expanded','true')}));
+$('dcClose').addEventListener('click',()=>dcards.forEach(c=>{c.classList.remove('open');c.setAttribute('aria-expanded','false')}));
+}
+const drawAll=()=>{drawSc();drawWr();drawTh()};window.drawAll=drawAll;drawWr();drawTh();
+}
+</script>
+<script>document.getElementById("langBtn").addEventListener("click",function(){this.href=this.getAttribute("href").split("#")[0]+location.hash})</script>
+</body>
+</html>

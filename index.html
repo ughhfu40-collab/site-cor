@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>jaqsartu — СОР мен СОЧ-қа дайындық</title>
+<meta name="description" content="7–12 сыныптар: физика, химия, биология, география, Қазақстан тарихы, информатика. Конспект, формулалар, терминдер, тест.">
+<meta name="theme-color" content="#0f6b5c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b5c'/%3E%3Cpath d='M7 22.5l6-6 4 4 8-9' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='11.5' r='2.4' fill='%23ffd84d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=Montserrat:wght@700;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f6f2,#121513);--panel:light-dark(#ffffff,#1a1e1b);--sunk:light-dark(#efede6,#161a17);
+--ink:light-dark(#1a1d1b,#eceee9);--mute:light-dark(#5b6059,#a3a9a2);--line:light-dark(#e2dfd6,#2c322e);
+--acc:light-dark(#0f6b5c,#5fc9b0);--on-acc:light-dark(#ffffff,#0d1a17);--acc-soft:light-dark(#e3f0ec,#1b2c27);
+--mark:light-dark(#ffd84d,#ffd84d);--hi:light-dark(#fff1b3,#4a3f12);--ok:light-dark(#1e7a44,#6fd49a);--bad:light-dark(#b3261e,#ff8a7f);
+--r:10px;--serif:Montserrat,Manrope,sans-serif;--sans:Manrope,system-ui,sans-serif;--brandf:Unbounded,Manrope,sans-serif}
+[data-theme=light]{color-scheme:light}[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.18;margin:0 0 12px;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,46px)}
+h2{font-size:clamp(20px,3vw,24px)}
+h3{font-size:19px}
+a{color:var(--acc)}
+button{font:inherit;color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+#top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.tbin{display:flex;align-items:center;gap:8px;padding:max(10px,env(safe-area-inset-top)) 0 10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:800 24px/1.25 Montserrat,Manrope,sans-serif;letter-spacing:-.01em;margin-right:auto}
+.brand svg{width:34px;height:34px;flex:none}
+.brand .dot{color:var(--acc)}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:44px;padding:8px 14px;border-radius:var(--r);border:1px solid var(--line);background:var(--panel);font:600 15px var(--sans);cursor:pointer;text-decoration:none;color:var(--ink);transition:border-color .15s}
+.pill:hover{border-color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.crumbs{font-size:14px;color:var(--mute);padding:16px 0 0}
+.crumbs a{color:var(--mute);text-decoration:none}.crumbs a:hover{color:var(--acc)}
+main{padding:20px 0 64px;min-height:70vh}
+.lead{color:var(--mute);max-width:58ch;margin:0 0 28px;font-size:18px}
+.eyebrow{font:600 13px var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--acc);margin:0 0 8px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.card{position:relative;display:flex;flex-direction:column;gap:4px;padding:18px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink);min-height:120px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--acc);transform:translateY(-1px)}
+.card b{font:800 17px var(--serif)}
+.card small{color:var(--mute);font-size:14px}
+.card .ico{display:grid;place-items:center;width:40px;height:40px;border-radius:9px;background:var(--acc-soft);color:var(--acc);margin-bottom:8px}
+.card .ico svg{width:22px;height:22px}
+.card.big{min-height:150px;justify-content:flex-end}
+.card.big b{font:700 54px/1 var(--brandf);letter-spacing:-.03em}
+.card.big b span{font:600 15px var(--sans);letter-spacing:0;color:var(--mute);margin-left:6px}
+.card.dim{opacity:.6}
+.bar{height:4px;border-radius:9px;background:var(--sunk);overflow:hidden;margin-top:auto}.bar i{display:block;height:100%;background:var(--acc)}
+.card .bar{margin-top:12px}
+.sec{border:1px solid var(--line);border-radius:var(--r);margin:0 0 10px;overflow:hidden;background:var(--panel)}
+.sec summary{cursor:pointer;padding:15px 18px;font:700 16px var(--serif);display:flex;gap:12px;align-items:baseline;list-style:none}
+.sec summary::-webkit-details-marker{display:none}
+.sec summary .n{color:var(--acc);font:700 14px var(--sans);min-width:22px}
+.sec summary small{margin-left:auto;color:var(--mute);font:600 13px var(--sans);white-space:nowrap}
+.sec[open] summary{border-bottom:1px solid var(--line)}
+.topic{display:flex;gap:12px;align-items:center;min-height:48px;padding:10px 18px;text-decoration:none;color:var(--ink);border-top:1px solid var(--line)}
+.topic:first-of-type{border-top:0}
+.topic:hover{background:var(--sunk)}
+.topic .dot{width:8px;height:8px;border-radius:50%;background:var(--acc);flex:none}
+.topic.soon{color:var(--mute)}.topic.soon .dot{background:transparent;border:1.5px solid var(--line)}
+.topic em{margin-left:auto;font:600 12px var(--sans);color:var(--mute);font-style:normal}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin:0 0 20px;padding:4px;background:var(--sunk);border-radius:12px;width:fit-content;max-width:100%}
+.tab{min-height:42px;padding:8px 16px;border-radius:9px;background:transparent;border:0;font-weight:600;cursor:pointer;color:var(--mute)}
+.tab:hover{color:var(--ink)}
+.tab.on{background:var(--panel);color:var(--ink);box-shadow:0 1px 2px rgb(0 0 0/.08),0 0 0 1px var(--line)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin:0 0 14px}
+.box p{margin:0 0 12px;max-width:68ch}.box p:last-child{margin:0}
+.box b{font-weight:700}
+.goals{background:var(--acc-soft);border-color:transparent}
+.goals>b{font:600 13px var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--acc)}
+.goals ul{margin:6px 0 0;padding-left:20px}
+.keys{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin:0 0 14px}
+.key{border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;background:var(--panel)}
+.key b{display:block;color:var(--acc);font-size:14px;margin-bottom:2px}
+.hl{background:linear-gradient(transparent 58%,var(--mark) 58%,var(--mark) 94%,transparent 94%);color:inherit;padding:0 .08em}
+.f{display:inline-block;background:linear-gradient(transparent 12%,var(--hi) 12%,var(--hi) 88%,transparent 88%);padding:2px 8px;font:800 20px/1.7 var(--sans)}
+.ft{width:100%;border-collapse:collapse}
+.ft td{padding:14px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.ft tr:last-child td{border-bottom:0}
+.ft td:first-child{font-weight:600;width:34%}
+.ft small{color:var(--mute)}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 2px;line-height:1.15}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+.fr>span{padding:0 3px}
+.terms dt{font:800 18px var(--sans);margin-top:14px}.terms dt:first-child{margin-top:0}.terms dd{margin:2px 0 0;color:var(--mute)}
+.q{border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:0 0 12px;background:var(--panel)}
+.q p{margin:0 0 10px;font-weight:600}
+.opt{display:block;width:100%;min-height:46px;text-align:left;padding:10px 14px;margin:6px 0;border-radius:9px;border:1px solid var(--line);background:var(--bg);cursor:pointer;transition:border-color .15s}
+.opt:hover{border-color:var(--acc)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.expl{font-size:15px;color:var(--mute);margin-top:8px}
+.score{font:700 22px var(--serif);margin:8px 0 16px}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:28px}
+.pn a{max-width:48%}
+.soonbox{text-align:center;padding:44px 20px}
+.cta{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:18px 22px;border-radius:var(--r);background:var(--acc);color:var(--on-acc);text-decoration:none;margin:0 0 20px}
+.cta b{font:700 19px var(--serif)}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding:22px 0 44px}
+@media(max-width:600px){body{font-size:16px}.wrap{padding:0 16px}#ttl{display:none}.brand{font-size:20px}.brand svg{width:30px;height:30px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:14px;min-height:104px}.card b{font-size:17px}.card.big{min-height:118px}.card.big b{font-size:42px}.box{padding:16px}.tabs{width:100%;display:grid;grid-template-columns:1fr 1fr}.tab{padding:8px 6px;font-size:15px}.ft tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.ft tr:last-child{border-bottom:0}.ft td{display:block;border:0;padding:2px 2px}.ft td:first-child{width:auto;color:var(--mute);font-size:14px}.f{white-space:nowrap}.pn{flex-direction:column}.pn a{max-width:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.ic{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(127,127,127,.14);padding:.05em .35em;border-radius:4px;white-space:nowrap}</style>
+</head>
+<body>
+<header id="top"><div class="wrap tbin">
+<a class="brand" href="#/" aria-label="jaqsartu"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--acc)"/><path d="M7 22.5l6-6 4 4 8-9" stroke="var(--on-acc)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="11.5" r="2.4" fill="var(--mark)"/></svg><span>jaqsartu</span></a>
+<button class="pill" id="langBtn" type="button">RU</button>
+<button class="pill" id="themeBtn" type="button" aria-label="Тақырып"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg><span id="ttl"></span></button>
+</div></header>
+<div class="wrap"><nav class="crumbs" id="crumbs" aria-label="breadcrumb"></nav><main id="app" aria-live="polite"></main></div>
+<footer><div class="wrap" id="foot"></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let L=store.get('dayyn-lang')||'kz';
+const T={
+ kz:{home:'Басты бет',grades:'Сыныпты таңда',gradeN:n=>n+'-сынып',lead:'Әр тақырып бойынша қысқа конспект, формулалар, терминдер және өзіңді тексеретін тест. СОР мен СОЧ-қа дайындал.',subj:'Пәнді таңда',topics:'тақырып',ready:'дайын',soon:'жақында',notes:'Конспект',formulas:'Формулалар',terms:'Терминдер',test:'Тест',goals:'Оқу мақсаттары',soonT:'Бұл тақырыптың конспекті әзірленуде',soonP:'Жақын арада қосылады. Әзірге дайын тақырыптарды қара.',prev:'← Алдыңғы',next:'Келесі →',score:(a,b)=>`Нәтиже: ${a} / ${b}`,again:'Қайта бастау',right:'Дұрыс!',wrong:'Қате.',dark:'Түнгі',light:'Күндізгі',trainer:'Физика 9 · 2-тоқсан: тренажерлар мен сынақ СОР',open:'Ашу →',none:'Бұл бөлімде формула жоқ.',noneT:'Терминдер жоқ.',foot:'jaqsartu — СОР мен СОЧ-қа дайындық. Конспектілер NIS бағдарламасының тақырыптары бойынша жазылған.',load:'Жүктелуде…',err:'Деректер жүктелмеді. Бетті жаңартып көр.'},
+ ru:{home:'Главная',grades:'Выбери класс',gradeN:n=>n+' класс',lead:'По каждой теме — короткий конспект, формулы, термины и тест для самопроверки. Готовься к СОР и СОЧ.',subj:'Выбери предмет',topics:'тем',ready:'готово',soon:'скоро',notes:'Конспект',formulas:'Формулы',terms:'Термины',test:'Тест',goals:'Цели обучения',soonT:'Конспект этой темы готовится',soonP:'Скоро добавим. Пока посмотри готовые темы.',prev:'← Назад',next:'Далее →',score:(a,b)=>`Результат: ${a} / ${b}`,again:'Начать заново',right:'Верно!',wrong:'Неверно.',dark:'Тёмная',light:'Светлая',trainer:'Физика 9 · 2 четверть: тренажёры и пробный СОР',open:'Открыть →',none:'В этой теме нет формул.',noneT:'Терминов нет.',foot:'jaqsartu — подготовка к СОР и СОЧ. Конспекты написаны по темам программы НИШ.',load:'Загрузка…',err:'Не удалось загрузить данные. Обнови страницу.'}};
+const t=k=>T[L][k];
+const SUBJ={1:{kz:'Физика',ru:'Физика',ico:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg>',key:'physics'},2:{kz:'Химия',ru:'Химия',ico:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/></svg>',key:'chemistry'},3:{kz:'Биология',ru:'Биология',ico:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c0 6 10 6 10 12s-10 6-10 6M17 3c0 6-10 6-10 12"/><path d="M8.5 7h7M8.5 17h7"/></svg>',key:'biology'},4:{kz:'География',ru:'География',ico:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',key:'geography'},5:{kz:'Қазақстан тарихы',ru:'История Казахстана',ico:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h11v14H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 0 2 2h13V7"/><path d="M8 7h5M8 11h5"/></svg>',key:'history'},6:{kz:'Информатика',ru:'Информатика',ico:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M2 20h20M9 9l-2 2 2 2M15 9l2 2-2 2"/></svg>',key:'informatics'},7:{kz:'Математика',ru:'Математика',ico:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M12 5v0M5 12h6M8 9v6M14 11l5 5M19 11l-5 5M5 19h6"/></svg>',key:'math'},8:{kz:'Дүниежүзі тарихы',ru:'Всемирная история',ico:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>',key:'world'}};
+const GR=[7,8,9,10,11,12];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const FR=s=>esc(s).replace(/`([^`]+)`/g,'<code class="ic">$1</code>').replace(/\{([^{}|]+)\|([^{}|]+)\}/g,'<span class="fr"><span>$1</span><span>$2</span></span>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\^\(([^)]+)\)/g,'<sup>$1</sup>').replace(/_\(([^)]+)\)/g,'<sub>$1</sub>').replace(/(^|[^\p{L}])(\p{L})_([\p{L}\p{N}]+)/gu,'$1$2<sub>$3</sub>');
+const pick=o=>o==null?'':typeof o==='string'?o:(o[L]??o.kz??o.ru??'');
+let CAT=null;const CACHE={};
+const getJSON=async u=>{if(CACHE[u])return CACHE[u];const r=await fetch(u);if(!r.ok)throw new Error(r.status);return CACHE[u]=await r.json()};
+const crumbs=a=>{$('crumbs').innerHTML=a.map((x,i)=>i<a.length-1?`<a href="${x[1]}">${esc(x[0])}</a>`:`<span>${esc(x[0])}</span>`).join(' / ')};
+const subjOf=(g,s)=>CAT&&CAT[g]&&CAT[g][s];
+const countReady=(sec)=>sec.reduce((n,x)=>n+x.t.filter(y=>y.r).length,0),countAll=sec=>sec.reduce((n,x)=>n+x.t.length,0);
+
+function vHome(){crumbs([]);document.title=L==='kz'?'jaqsartu — СОР мен СОЧ-қа дайындық':'jaqsartu — подготовка к СОР и СОЧ';
+ $('app').innerHTML=`<h1>${L==='kz'?'<mark class="hl">СОР</mark> мен СОЧ-қа дайындық':'Подготовка к <mark class="hl">СОР</mark> и СОЧ'}</h1><p class="lead">${t('lead')}</p><h2>${t('grades')}</h2><div class="grid">${GR.map(g=>{const c=CAT[g]||{};const all=Object.values(c).reduce((n,s)=>n+countAll(s),0),rd=Object.values(c).reduce((n,s)=>n+countReady(s),0);return `<a class="card big" href="#/${g}"><b>${g}<span>${L==='kz'?'сынып':'класс'}</span></b><small>${Object.keys(c).length} ${L==='kz'?'пән':'предметов'} · ${all} ${t('topics')}</small><span class="bar"><i style="width:${all?rd/all*100:0}%"></i></span></a>`}).join('')}</div>`}
+
+function vGrade(g){const c=CAT[g];if(!c)return vHome();crumbs([[t('home'),'#/'],[t('gradeN')(g),'']]);
+ let h=`<h1>${t('gradeN')(g)}</h1><h2>${t('subj')}</h2>`;
+ if(g===9)h+=`<a class="cta" href="physics9/${L==='kz'?'index':'ru'}.html"><b>${t('trainer')}</b><span>${t('open')}</span></a>`;
+ h+=`<div class="grid">${Object.keys(c).map(s=>{const S=SUBJ[s],all=countAll(c[s]),rd=countReady(c[s]);return `<a class="card ${rd?'':'dim'}" href="#/${g}/${S.key}"><span class="ico">${S.ico}</span><b>${S[L]}</b><small>${all} ${t('topics')} · ${rd} ${t('ready')}</small><span class="bar"><i style="width:${all?rd/all*100:0}%"></i></span></a>`}).join('')}</div>`;
+ $('app').innerHTML=h}
+
+const keyToId=k=>Object.keys(SUBJ).find(i=>SUBJ[i].key===k);
+function vSubject(g,sk){const s=keyToId(sk),sec=subjOf(g,s);if(!sec)return vGrade(g);const S=SUBJ[s];
+ crumbs([[t('home'),'#/'],[t('gradeN')(g),'#/'+g],[S[L],'']]);
+ $('app').innerHTML=`<p class="eyebrow">${t('gradeN')(g)}</p><h1>${S[L]}</h1><p class="lead">${countAll(sec)} ${t('topics')} · ${countReady(sec)} ${t('ready')}</p>`+sec.map((x,i)=>`<details class="sec" ${i===0||x.t.some(y=>y.r)?'open':''}><summary><span class="n">${i+1}</span><span>${esc(pick(x.n))}</span><small>${x.t.filter(y=>y.r).length}/${x.t.length}</small></summary>${x.t.map(y=>`<a class="topic ${y.r?'':'soon'}" href="#/${g}/${sk}/${y.id}"><span class="dot"></span><span>${esc(pick(y.n))}</span>${y.r?'':`<em>${t('soon')}</em>`}</a>`).join('')}</details>`).join('')}
+
+async function vTopic(g,sk,id){const s=keyToId(sk),sec=subjOf(g,s);if(!sec)return vGrade(g);const S=SUBJ[s];
+ const flat=sec.flatMap(x=>x.t.map(y=>({...y,sec:x})));const i=flat.findIndex(y=>String(y.id)===String(id));if(i<0)return vSubject(g,sk);const tp=flat[i];
+ crumbs([[t('home'),'#/'],[t('gradeN')(g),'#/'+g],[S[L],`#/${g}/${sk}`],[pick(tp.n),'']]);document.title=pick(tp.n)+' · '+S[L]+' '+g;
+ const pn=`<div class="pn">${i>0?`<a class="pill" href="#/${g}/${sk}/${flat[i-1].id}">${t('prev')}</a>`:'<span></span>'}${i<flat.length-1?`<a class="pill" href="#/${g}/${sk}/${flat[i+1].id}">${t('next')}</a>`:''}</div>`;
+ const head=`<p class="crumbs" style="padding:0;margin:0 0 6px">${esc(pick(tp.sec.n))}</p><h1>${esc(pick(tp.n))}</h1>`;
+ if(!tp.r){$('app').innerHTML=head+`<div class="box soonbox"><h3>${t('soonT')}</h3><p>${t('soonP')}</p></div>`+pn;return}
+ $('app').innerHTML=head+`<p>${t('load')}</p>`;
+ let D;try{D=await getJSON(`data/${g}-${sk}.json`)}catch(e){$('app').innerHTML=head+`<p>${t('err')}</p>`;return}
+ const C=D[tp.id];if(!C){$('app').innerHTML=head+`<div class="box soonbox"><h3>${t('soonT')}</h3></div>`+pn;return}
+ const FL={history:{kz:'Даталар',ru:'Даты'},biology:{kz:'Схемалар',ru:'Схемы'},geography:{kz:'Схемалар',ru:'Схемы'},informatics:{kz:'Код',ru:'Код'}}[sk];const tabs=[['notes',t('notes')],...(C.formulas&&C.formulas.length?[['formulas',FL?FL[L]:t('formulas')]]:[]),['terms',t('terms')],['test',t('test')]];
+ const cur=(location.hash.split('?t=')[1])||'notes';
+ const body={
+  notes:()=>`${C.goals&&C.goals.length?`<div class="box goals"><b>${t('goals')}</b><ul>${C.goals.map(x=>`<li>${FR(pick(x))}</li>`).join('')}</ul></div>`:''}${C.keys&&C.keys.length?`<div class="keys">${C.keys.map(k=>`<div class="key"><b>${FR(pick(k[0]))}</b>${FR(pick(k[1]))}</div>`).join('')}</div>`:''}${(pick(C.notes)||[]).map(b=>`<div class="box">${b.h?`<h3>${FR(b.h)}</h3>`:''}${b.p.map(p=>`<p>${FR(p)}</p>`).join('')}</div>`).join('')}`,
+  formulas:()=>C.formulas&&C.formulas.length?`<div class="box"><table class="ft">${C.formulas.map(f=>`<tr><td>${FR(pick(f[0]))}</td><td><span class="f">${FR(typeof f[1]==="object"?pick(f[1]):f[1])}</span>${f[2]?`<br><small>${FR(pick(f[2]))}</small>`:''}</td></tr>`).join('')}</table></div>`:`<div class="box">${t('none')}</div>`,
+  terms:()=>C.terms&&C.terms.length?`<div class="box"><dl class="terms">${C.terms.map(x=>`<dt>${FR(pick(x[0]))}</dt><dd>${FR(pick(x[1]))}</dd>`).join('')}</dl></div>`:`<div class="box">${t('noneT')}</div>`,
+  test:()=>`<div id="quiz"></div>`};
+ const render=k=>{$('app').innerHTML=head+`<div class="tabs" role="tablist">${tabs.map(x=>`<button class="tab ${x[0]===k?'on':''}" role="tab" aria-selected="${x[0]===k}" data-k="${x[0]}">${x[1]}</button>`).join('')}</div><div id="tb">${body[k]()}</div>`+pn;
+  document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.hash.split('?')[0]+'?t='+b.dataset.k);render(b.dataset.k)});
+  if(k==='test')quiz(C.quiz||[])};
+ render(body[cur]?cur:'notes')}
+
+function quiz(Q){let ok=0,done=0;const el=$('quiz');if(!Q.length){el.innerHTML=`<div class="box">—</div>`;return}
+ const order=Q.map((q,i)=>({q,a:q.a.map((x,j)=>[x,j]).sort(()=>Math.random()-.5)}));
+ el.innerHTML=`<div class="score" id="qs"></div>`+order.map((o,i)=>`<div class="q" data-i="${i}"><p>${i+1}. ${FR(pick(o.q.q))}</p>${o.a.map(([x,j])=>`<button class="opt" data-j="${j}">${FR(pick(x))}</button>`).join('')}<div class="expl" hidden></div></div>`).join('')+`<button class="pill" id="qagain">${t('again')}</button>`;
+ const sc=()=>$('qs').textContent=t('score')(ok,Q.length);sc();
+ el.querySelectorAll('.q').forEach(qe=>{const o=order[qe.dataset.i];qe.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(qe.dataset.done)return;qe.dataset.done=1;done++;const j=+b.dataset.j,right=j===(o.q.ok||0);if(right)ok++;b.classList.add(right?'ok':'no');if(!right)qe.querySelector(`.opt[data-j="${o.q.ok||0}"]`).classList.add('ok');const ex=qe.querySelector('.expl');ex.hidden=false;ex.innerHTML=`<b>${right?t('right'):t('wrong')}</b> ${FR(pick(o.q.e))}`;sc()})});
+ $('qagain').onclick=()=>quiz(Q)}
+
+async function route(){const h=location.hash.replace(/^#\/?/,'').split('?')[0].split('/').filter(Boolean);
+ if(!CAT){$('app').innerHTML=`<p>${t('load')}</p>`;try{CAT=await getJSON('data/catalog.json')}catch(e){$('app').innerHTML=`<p>${t('err')}</p>`;return}}
+ const g=+h[0];
+ if(!h.length||!GR.includes(g))vHome();else if(h.length===1)vGrade(g);else if(h.length===2)vSubject(g,h[1]);else await vTopic(g,h[1],h[2]);
+ if(!location.hash.includes('?t='))scrollTo(0,0)}
+const root=document.documentElement;const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+const ui=()=>{root.lang=L==='kz'?'kk':'ru';$('langBtn').textContent=L==='kz'?'RU':'ҚАЗ';$('ttl').textContent=isDark()?t('light'):t('dark');$('foot').textContent=t('foot')};
+const th=store.get('dayyn-theme');if(th)root.dataset.theme=th;
+$('themeBtn').onclick=()=>{const v=isDark()?'light':'dark';root.dataset.theme=v;store.set('dayyn-theme',v);ui()};
+$('langBtn').onclick=()=>{L=L==='kz'?'ru':'kz';store.set('dayyn-lang',L);ui();route()};
+addEventListener('hashchange',route);ui();route();
+</script>
+</body>
+</html>

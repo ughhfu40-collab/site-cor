@@ -1,0 +1,4 @@
+<script>
+addEventListener('message',async e=>{const d=e.data;if(!d||!d.want)return;const out=[];for(const n of d.want){out.push({n,b:await (await fetch('/'+n)).arrayBuffer()})}e.source.postMessage({files:out},'*')});
+opener&&opener.postMessage({ready:1},'*');
+</script>

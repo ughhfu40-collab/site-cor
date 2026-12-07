@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Физика 9, 2-я четверть</title>
+<meta name="description" content="Физика 9 класс, 2-я четверть: законы Ньютона, закон Гука, вес, трение, равновесие, момент силы. Конспект, тренажёры, тест и пробный СОР.">
+<meta property="og:title" content="Физика 9 · 2-я четверть: подготовка к СОР">
+<meta property="og:description" content="Динамика и статика: конспект, тренажёры, тест, задачи и пробный СОР.">
+<meta name="theme-color" content="#2457d6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232457d6'/%3E%3Cpath d='M4 13h24' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M16 13l-5 13h10z' fill='%23fff'/%3E%3Crect x='6' y='15' width='5' height='5' rx='1' fill='%23ffe27a'/%3E%3Crect x='21' y='15' width='5' height='5' rx='1' fill='%23ffe27a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study: clear, friendly, exam-focused
+   IDEA a school physics lab bench: a lever on a pivot with hanging weights
+   PICTURE live balance beam at the top; wrench, threads and three balls below
+   COLOUR white ground, ink, force red, moment blue, yellow highlighter for formulas
+   TYPE Rubik for headings, Inter for text (both cover Kazakh Cyrillic)
+   LAYOUT title + live lever first; sticky section links; one column of study blocks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10141b);--ink:light-dark(#14181f,#e8ecf2);--mute:light-dark(#5a6472,#9aa6b6);--line:light-dark(#dde2ea,#2a323e);--panel:light-dark(#f3f6fa,#171d26);--red:light-dark(#d63a22,#ff6b52);--blue:light-dark(#2457d6,#6f9bff);--hi:light-dark(#ffe27a,#5c4a00);--ok:light-dark(#1d7a46,#5fd394);--bad:light-dark(#c0271b,#ff7b6e);--beam:light-dark(#8a5a2b,#c99560)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Inter,sans-serif;line-height:1.1;letter-spacing:-.01em;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,48px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:700}
+h3{font-size:20px;font-weight:700;margin-top:1.4em}
+p{margin:.4em 0 .8em;max-width:72ch}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.alt{background:var(--panel)}
+.lead{color:var(--mute);font-size:17px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.fig{position:relative;min-height:320px;border-radius:14px;background:var(--panel);overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke:var(--panel);stroke-width:4px;font:600 14px Inter,sans-serif;fill:var(--ink)}
+.ctrls{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 22px;margin-top:14px}
+.ctrls label{display:grid;gap:2px;font-weight:600;font-size:15px}
+.ctrls output{font-variant-numeric:tabular-nums;color:var(--mute);font-weight:600}
+input[type=range]{width:100%;height:32px;accent-color:var(--blue)}
+.readout{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;margin-top:12px;font-size:17px}
+.readout b{font-family:Rubik,sans-serif;font-size:24px;white-space:nowrap}
+.verdict{font-family:Rubik,sans-serif;font-weight:700;font-size:20px}
+.btn{font:600 16px Inter,sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,.card:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.f{display:inline-block;background:var(--hi);padding:2px 8px;border-radius:6px;font-weight:700;white-space:nowrap;font-family:Rubik,sans-serif;vertical-align:middle}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.15;font-size:.9em;margin:0 3px}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px 1px}
+.fr>span:last-child{padding:1px 3px 0}
+.v{display:inline-block;position:relative}
+.v::before{content:"\2192";position:absolute;left:50%;top:-.62em;transform:translateX(-50%);font-size:.7em;line-height:1}
+.def{border-left:4px solid var(--blue);padding:8px 14px;background:var(--panel);border-radius:0 10px 10px 0;margin:10px 0;max-width:76ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px 36px}
+.formulas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.fm{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.fm .big{font-family:Rubik,sans-serif;font-size:24px;font-weight:700;margin:4px 0}
+.fm small{color:var(--mute);font-size:14px}
+.eq3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.eq3 figure{margin:0;text-align:center}
+.eq3 svg{width:100%;height:auto;background:var(--panel);border-radius:12px}
+.eq3 figcaption{font-weight:700;margin-top:6px}
+.eq3 figcaption span{display:block;font-weight:400;color:var(--mute);font-size:14px}
+.quiz{border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,28px);background:var(--bg);max-width:820px}
+.qtop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--mute);font-weight:600;font-size:15px}
+.bar{height:6px;border-radius:9px;background:var(--line);margin:8px 0 16px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);transition:width .3s}
+.qq{font-family:Rubik,sans-serif;font-size:21px;font-weight:600;margin:0 0 14px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;font:16px/1.4 Inter,sans-serif;padding:12px 14px;min-height:48px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.opt:hover{border-color:var(--blue)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--bg))}
+.opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 13%,var(--bg))}
+.expl{margin-top:12px;padding:10px 14px;border-radius:10px;background:var(--panel);font-size:15px}
+select,input[type=number]{font:16px Inter,sans-serif;min-height:44px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input[type=number]{width:9em}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.card{border:1.5px solid var(--line);border-radius:14px;padding:16px;min-height:130px;background:var(--bg);cursor:pointer;text-align:left;font:16px/1.45 Inter,sans-serif;color:var(--ink)}
+.card b{font-family:Rubik,sans-serif;font-size:19px;display:block}
+.card .back{display:none;margin-top:8px}
+.card.open{border-color:var(--blue)}.card.open .back{display:block}
+.card .hint{color:var(--mute);font-size:13px;display:block;margin-top:8px}
+.card.open .hint{display:none}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--bg);max-width:900px}
+summary{cursor:pointer;font-weight:600}
+details .sol{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.gen{border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,26px);max-width:820px;background:var(--bg)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--panel);color:var(--mute);margin-right:6px}
+footer{color:var(--mute);font-size:14px}
+[hidden]{display:none!important}
+:root{--tb:110px}
+html{scroll-padding-top:calc(var(--tb) + 8px)}
+.topbar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tbin{max-width:1180px;margin:0 auto;padding:10px max(5vw,16px) 10px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:28px;height:28px;border-radius:7px;background:var(--blue);flex:none;position:relative}
+.logo::before{content:"";position:absolute;left:5px;right:5px;top:11px;height:3px;border-radius:2px;background:#fff}
+.logo::after{content:"";position:absolute;left:10px;top:14px;border:4px solid transparent;border-bottom:9px solid #fff;border-top:0}
+.bt{font-family:Rubik,sans-serif;font-weight:700;font-size:18px;flex:1}
+.brand .tt{margin-left:auto}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.units{display:flex;gap:3px;padding:3px;border-radius:12px;background:var(--panel);border:1px solid var(--line)}
+.unit{padding:7px 14px;border-radius:9px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;font-family:Rubik,sans-serif}
+.unit.on{background:var(--ink);color:var(--bg)}
+.unit:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tab{padding:9px 16px;border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid transparent;text-align:center}
+.tab:hover{border-color:var(--line)}
+.sh{display:none}
+.tab.on{background:var(--blue);color:#fff}
+.tab:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.pn{padding-top:8px;padding-bottom:8px}
+.pn .btn{text-decoration:none;display:inline-flex;align-items:center}
+@media(max-width:600px){.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.tab{padding:9px 2px;font-size:13px}.lg{display:none}.sh{display:inline}.bt{display:none}.units{flex:1}.unit{flex:1;text-align:center;padding:7px 4px;font-size:14px}.tt{padding:6px 10px;font-size:13px}}
+.task{border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0;background:var(--bg);max-width:860px}
+.task.good{border-color:var(--ok)}.task.part{border-color:#d9a400}.task.bad{border-color:var(--bad)}
+.thead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:Rubik,sans-serif}
+.thead b{font-size:18px}.thead span{color:var(--mute);font-weight:600;white-space:nowrap}
+.ch{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;margin:6px 0;cursor:pointer}
+.ch input,.tf input{width:20px;height:20px;accent-color:var(--blue);flex:none}
+.tf{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 14px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.tf label{display:flex;gap:6px;align-items:center;font-weight:600;cursor:pointer;min-height:40px}
+.mt{display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px;align-items:center;margin:8px 0}
+.mt select{width:100%}
+.task textarea{width:100%;min-height:90px;font:16px/1.5 Inter,sans-serif;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.tres{margin-top:12px}
+.tres:empty{display:none}
+.sorbar{position:sticky;top:calc(var(--tb) + 6px);z-index:4;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:860px;padding:10px 16px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:600}
+.sorbar b{font-family:Rubik,sans-serif;font-variant-numeric:tabular-nums}
+.ballpic{width:180px;max-width:100%;height:auto;background:var(--panel);border-radius:10px;display:block;margin:6px 0}
+.desc label{display:flex;gap:10px;align-items:flex-start;margin:6px 0;cursor:pointer}
+.desc input{width:20px;height:20px;flex:none;margin-top:2px}
+@media(max-width:600px){.mt{grid-template-columns:minmax(0,1fr)}}
+.tt{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.tt:hover{background:var(--panel)}
+.tt:focus-visible{outline:3px solid var(--blue)}
+@media(max-width:430px){.pad .padrow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+#scFig{min-height:230px;position:sticky;top:var(--tb);z-index:3;box-shadow:0 6px 12px -8px rgba(0,0,0,.35)}
+.scread{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px}
+.side{padding:8px 10px}
+.lx{display:none}
+.calc span{font-size:13px}
+.calc b{font-size:20px}
+.sign{font-size:28px}
+.band{padding-left:14px;padding-right:14px}
+h2{font-size:24px}
+.qq{font-size:18px}
+}
+.scroll{overflow-x:auto}
+.gl{border-collapse:collapse;width:100%;max-width:760px;font-size:16px}
+.gl th,.gl td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}
+.gl th{font-family:Rubik,sans-serif}
+.fm p{margin:4px 0 0}
+#scFig{min-height:330px;margin-top:6px}
+.scread{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin-top:12px}
+.side{background:var(--panel);border-radius:12px;padding:10px 14px;border-left:5px solid var(--blue)}
+.side.sr{border-left-color:var(--red)}
+.side .lab{font-size:14px;color:var(--mute);font-weight:600}
+.calc span{display:block;font-size:15px}
+.calc b{font-family:Rubik,sans-serif;font-size:26px}
+.sign{font-family:Rubik,sans-serif;font-size:46px;font-weight:800;text-align:center;min-width:1em}
+.pad{display:grid;gap:8px;margin-top:6px}
+.padrow{display:grid;grid-template-columns:6em repeat(6,minmax(0,1fr));gap:6px;align-items:center}
+.plab{font-weight:700}
+.cell{display:grid;grid-template-columns:auto 1fr auto;align-items:center;border:1px solid var(--line);border-radius:10px;padding:4px;text-align:center}
+.cell small{grid-column:1/-1;color:var(--mute);font-size:13px;white-space:nowrap}
+.cell b{font-family:Rubik,sans-serif;font-size:18px}
+.cell button{width:40px;height:40px;border-radius:8px;border:0;background:var(--panel);color:var(--ink);font:700 22px Rubik,sans-serif;cursor:pointer}
+.cell button:hover{background:var(--line)}
+.cell button:focus-visible{outline:3px solid var(--blue)}
+@media(max-width:760px){.padrow{grid-template-columns:repeat(3,minmax(0,1fr))}.plab{grid-column:1/-1}.scread{grid-template-columns:minmax(0,1fr)}.sign{font-size:34px}}
+@media(max-width:600px){.eq3{grid-template-columns:minmax(0,1fr)}.eq3 svg{max-height:160px}.fig{min-height:260px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+a.tt{text-decoration:none}.tt+.tt{margin-left:6px}@media(max-width:600px){.logo{display:none}#ttl{display:none}.tt{min-height:38px}.tt+.tt{margin-left:4px}}</style>
+</head>
+<body>
+
+<div class="topbar" id="topbar"><div class="tbin">
+<div class="brand"><span class="logo" aria-hidden="true"></span><span class="bt">Физика 9 · 2-я четверть</span>
+<div class="units" aria-label="Раздел"><a class="unit" data-u="d" href="#d-notes">Динамика</a><a class="unit" data-u="s" href="#scale">Статика</a></div>
+<button class="tt" id="themeBtn" type="button" aria-label="Сменить тему"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg><span id="ttl">Тёмная</span></button><a class="tt" id="langBtn" href="index.html" hreflang="kk" aria-label="Қазақша нұсқа">ҚАЗ</a></div>
+<nav class="tabs" id="tabs" aria-label="Вкладки"></nav>
+</div></div>
+
+<section class="band" data-tab="d-notes" id="dshort"><div class="wrap">
+<h1>Динамика: кратко</h1>
+<p class="lead">2-я четверть, уроки 1–10: законы Ньютона, деформация и закон Гука, вес тела, сила трения. По презентациям и заданиям учителя, g = 10 Н/кг.</p>
+<div class="formulas">
+<div class="fm"><small>1-й закон (инерция)</small><p>Если на тело не действуют силы или они уравновешены, тело покоится или движется равномерно и прямолинейно.</p></div>
+<div class="fm"><small>2-й закон</small><div class="big">a = {F|m}</div><p>Больше сила — больше ускорение; больше масса — меньше ускорение.</p></div>
+<div class="fm"><small>3-й закон</small><div class="big">F⃗₁ = −F⃗₂</div><p>Действие = противодействие, направления противоположны.</p></div>
+<div class="fm"><small>Закон Гука</small><div class="big">F = kΔx</div><p>Чем сильнее растянута пружина, тем больше сила упругости.</p></div>
+<div class="fm"><small>Вес</small><div class="big">P = m(g ± a)</div><p>Ускорение вверх — вес растёт, вниз — уменьшается, при a = g — невесомость.</p></div>
+<div class="fm"><small>Трение</small><div class="big">F = μN</div><p>Направлено против движения; на горизонтальной поверхности N = mg.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" data-tab="d-notes" id="dn1"><div class="wrap">
+<h2>Уроки 1–3. Инерция. Законы Ньютона</h2>
+<p>Скорость тела меняется по величине и направлению <b>только при действии на него другого тела</b> .</p>
+<div class="def"><b>Инерция</b> — явление сохранения скорости тела, когда на него не действуют другие тела (Галилео Галилей). Если на тело не действуют другие тела, оно остаётся в покое или продолжает равномерное прямолинейное движение.</div>
+<div class="def"><b>Инертность</b> — свойство тела по-разному изменять скорость при взаимодействии. Величина, характеризующая инертность, — <b>масса m</b>, в СИ — килограмм (кг).</div>
+<div class="cols">
+<div>
+<h3>Масса</h3>
+<p>Масса — количественная мера инертных и гравитационных свойств тела (впервые ввёл И. Ньютон).</p>
+<p>1 мг = 10⁻⁶ кг · 1 г = 10⁻³ кг · 1 т = 10³ кг</p>
+<p><b>Свойства:</b> не зависит от скорости (υ ≪ c); аддитивна (массы частей складываются); в замкнутой системе выполняется закон сохранения массы.</p>
+<h3>Опыт с двумя тележками</h3>
+<p>Тележка, скорость которой после взаимодействия изменилась <b>меньше</b> — у неё масса <b>больше</b>, она инертнее. Если скорости изменились одинаково, массы равны. Отношение масс равно обратному отношению изменений скоростей (ускорений): <span class="f">{m₁|m₂} = {a₂|a₁}</span>.</p>
+</div>
+<div>
+<h3>Сила</h3>
+<p>Сила — причина изменения скорости или деформации тела. Характеристики: <b>модуль, направление, точка приложения</b>. Единица измерения — <b>ньютон (Н)</b>: 1 Н — сила, которая за 1 с изменяет скорость тела массой 1 кг на 1 м/с. Силу измеряет <b>динамометр</b> .</p>
+<p><b>Равнодействующая сила</b> — сила, равная геометрической сумме сил, действующих на тело, и заменяющая их действие.</p>
+</div>
+</div>
+<div class="formulas" style="margin-top:14px">
+<div class="fm"><small>1-й закон Ньютона</small><p>Если на тело не действуют другие тела или их действие скомпенсировано, тело сохраняет состояние покоя или равномерного прямолинейного движения.</p></div>
+<div class="fm"><small>2-й закон Ньютона</small><div class="big">a⃗ = {F⃗|m}</div><p>Ускорение тела прямо пропорционально действующей силе и обратно пропорционально массе. Здесь F — равнодействующая сила.</p></div>
+<div class="fm"><small>3-й закон Ньютона</small><div class="big">F⃗₁ = −F⃗₂</div><p>Силы, с которыми тела действуют друг на друга, равны по модулю и противоположны по направлению.</p></div>
+</div>
+<h3>Запомни (из тестовых заданий)</h3>
+<p>• На камень, брошенный вверх, после отрыва от руки действует только сила тяжести: она <b>направлена вниз и постоянна</b>.<br>• Без сопротивления воздуха ускорение свободного падения <b>постоянно</b>, не зависит от массы.<br>• Если тело движется с постоянной скоростью (пёрышко, велосипедист, автомобиль), действующая на него <b>равнодействующая равна нулю</b>: например, сила тяги = сила трения.<br>• Если тело движется с ускорением, равнодействующая <b>не равна нулю</b>: F = ma.</p>
+</div></section>
+
+<section class="band" data-tab="d-notes" id="dn2"><div class="wrap">
+<h2>Уроки 4–5. Виды деформации. Закон Гука</h2>
+<div class="cols">
+<div>
+<div class="def"><b>Упругая деформация</b> — после прекращения действия силы форма и размеры тела восстанавливаются.</div>
+<div class="def"><b>Пластическая (неупругая) деформация</b> — после прекращения действия силы форма и размеры не восстанавливаются.</div>
+<p><b>Виды деформации:</b> растяжение, сжатие, кручение, изгиб, сдвиг. Прибор для измерения деформации — тензометр.</p>
+<p><b>Абсолютная деформация (удлинение):</b> Δl = l − l₀. <b>Относительная деформация:</b> <span class="f">ε = {Δl|l₀}</span>.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Сила упругости</h3>
+<p>При растяжении или сжатии тела меняется расстояние между молекулами: при сближении они отталкиваются, при удалении — притягиваются. Поэтому возникает <b>сила упругости</b> . Она направлена против деформирующей силы, единица — <b>ньютон</b> (не джоуль!).</p>
+<div class="fm"><small>Закон Гука (только для упругой деформации)</small><div class="big">F = −kΔx</div>Минус: сила упругости направлена против удлинения. Модуль F = kΔx, тогда <span class="f">k = {F|Δx}</span>.</div>
+</div>
+</div>
+<p><b>Жёсткость k</b> (Н/м) зависит от формы, размеров и материала тела. Численно равна силе упругости при удлинении тела на 1 м.</p>
+<p><b>Предел пропорциональности</b> — после него закон Гука не выполняется. <b>Предел упругости</b> — после него пружина не возвращается к исходной форме, даже если убрать силу.</p>
+<h3>Соединение пружин</h3>
+<div class="cols">
+<div class="fm"><small>Параллельно</small><div class="big">k = k₁ + k₂</div>Пружины <b>удлиняются одинаково</b>, силы складываются. Система жёстче.</div>
+<div class="fm"><small>Последовательно</small><div class="big">{1|k} = {1|k₁} + {1|k₂}</div>На каждую пружину действует <b>одинаковая сила</b> , удлинения складываются. Система мягче.</div>
+</div>
+<p>Пример (из презентации): k₁ = 200 Н/м, k₂ = 300 Н/м. Параллельно: k = 500 Н/м. Последовательно: <span class="f">k = {k₁k₂|k₁ + k₂} = {200·300|500} = 120 Н/м</span>.</p>
+</div></section>
+
+<section class="band alt" data-tab="d-notes" id="dn3"><div class="wrap">
+<h2>Уроки 7–8. Вес тела. Невесомость</h2>
+<div class="def"><b>Вес P</b> (Н) — сила, с которой тело из-за притяжения к Земле действует на опору или подвес. Вес — это сила упругости. В покое P = mg.</div>
+<div class="scroll"><table class="gl"><thead><tr><th></th><th>Сила тяжести</th><th>Вес</th></tr></thead><tbody>
+<tr><td>К чему приложена</td><td>К телу</td><td>К опоре или подвесу</td></tr>
+<tr><td>Какое взаимодействие</td><td>Тело и Земля</td><td>Тело и опора</td></tr>
+<tr><td>Направление</td><td>Вниз</td><td>Перпендикулярно опоре</td></tr>
+<tr><td>Величина</td><td>Постоянна</td><td>Может меняться</td></tr>
+</tbody></table></div>
+<h3>Вес при движении с ускорением (лифт)</h3>
+<div class="scroll"><table class="gl"><thead><tr><th>Условие</th><th>Формула</th><th>Результат</th></tr></thead><tbody>
+<tr><td>a = 0 (покой или равномерное движение)</td><td><b>P = mg</b></td><td>Вес не меняется</td></tr>
+<tr><td>ускорение a вверх</td><td><b>P = m(g + a)</b></td><td>Вес растёт — перегрузка</td></tr>
+<tr><td>ускорение a вниз</td><td><b>P = m(g − a)</b></td><td>Вес уменьшается; при a = g P = 0 — невесомость</td></tr>
+</tbody></table></div>
+<div class="cols" style="margin-top:12px">
+<div class="def"><b>Невесомость</b> — состояние, при котором вес тела равен нулю (тело не действует на опору или подвес).</div>
+<div class="def"><b>Перегрузка</b> — увеличение веса тела из-за ускоренного движения опоры или подвеса. Коэффициент перегрузки: <span class="f">n = {P|mg}</span>.</div>
+</div>
+<h3>Выпуклый и вогнутый мост</h3>
+<p>В верхней точке выпуклого моста: <span class="f">P = m(g − {v²|R})</span> — вес уменьшается. В нижней точке вогнутого моста (качелей): <span class="f">P = m(g + {v²|R})</span> — вес увеличивается.</p>
+<p>Пример: автомобиль 2 т едет по выпуклому мосту R = 40 м со скоростью 36 км/ч (10 м/с): P = 2000·(10 − {100|40}) = 15 000 Н = 15 кН.</p>
+<p><b>Запомни:</b> масса не меняется, а вес меняется. На орбите масса космонавта не меняется, вес уменьшается. Если лифт движется <b>равномерно</b> (вверх или вниз), вес P = mg.</p>
+</div></section>
+
+<section class="band" data-tab="d-notes" id="dn4"><div class="wrap">
+<h2>Урок 9. Сила трения. Сила сопротивления среды</h2>
+<div class="def"><b>Сила трения</b> — сила, возникающая при непосредственном соприкосновении тел. Она направлена <b>против</b> движения и приложена к месту контакта тел.</div>
+<div class="cols">
+<div>
+<p><b>Причины возникновения:</b> шероховатость поверхностей; взаимодействие молекул соприкасающихся тел.</p>
+<p><b>Виды:</b> трение покоя, скольжения, качения. При одинаковом весе <b>сила трения качения меньше силы трения скольжения</b>.</p>
+<p><b>Измерение:</b> равномерно тянем брусок динамометром. При равномерном движении сила упругости равна силе трения, поэтому динамометр показывает силу трения. Чем больше сила прижатия, тем больше сила трения.</p>
+</div>
+<div>
+<div class="fm"><small>Сила трения</small><div class="big">F = μN = μmg</div>μ — коэффициент трения, N — сила нормального давления (реакции опоры); на горизонтальной поверхности N = P = mg. Из графика: <span class="f">μ = {ΔF|ΔP}</span>.</div>
+<p><b>Уменьшить:</b> смазать подшипники, заменить скольжение качением. <b>Увеличить:</b> сделать протектор шин шероховатым, посыпать скользкую дорогу песком, увеличить массу тела.</p>
+</div>
+</div>
+<h3>Сила сопротивления среды</h3>
+<p>Зависит от <b>формы и состояния поверхности</b>, <b>относительной скорости</b>тела и от <b>вязкости</b>среды. При малой скорости <span class="f">F = k₁v</span>, при большой скорости <span class="f">F = k₂v²</span> (k — коэффициент сопротивления среды).</p>
+<p>С ростом скорости растёт сила сопротивления, и в какой-то момент силы уравновешиваются — тело движется с постоянной скоростью: у автомобиля F<sub>т</sub> = F<sub>сопр</sub>, у капли дождя и парашютиста сила тяжести = сила сопротивления.</p>
+<h3>Уравнения, которые часто встречаются в задачах</h3>
+<p>• Сила тяги (с сопротивлением): <span class="f">F<sub>т</sub> = ma + μmg</span><br>• Равномерное волочение: F<sub>т</sub> = μmg; волочение пружиной: kΔx = μmg<br>• Торможение (только трение): a = μg</p>
+</div></section>
+
+<section class="band alt" data-tab="d-formulas" id="dformulas"><div class="wrap">
+<h2>Формулы динамики</h2>
+<div class="formulas">
+<div class="fm"><small>2-й закон Ньютона</small><div class="big">a = {F|m}</div>F = ma</div>
+<div class="fm"><small>3-й закон Ньютона</small><div class="big">F⃗₁ = −F⃗₂</div>Модули равны, направления противоположны</div>
+<div class="fm"><small>Отношение масс</small><div class="big">{m₁|m₂} = {a₂|a₁}</div>Обратное отношение ускорений</div>
+<div class="fm"><small>Закон Гука</small><div class="big">F = kΔx</div>k — Н/м, Δx — м</div>
+<div class="fm"><small>Жёсткость</small><div class="big">k = {F|Δx}</div>Сила при удлинении на 1 м</div>
+<div class="fm"><small>Относительная деформация</small><div class="big">ε = {Δl|l₀}</div>Δl = l − l₀</div>
+<div class="fm"><small>Параллельные пружины</small><div class="big">k = k₁ + k₂</div>Удлинения одинаковы</div>
+<div class="fm"><small>Последовательные пружины</small><div class="big">{1|k} = {1|k₁} + {1|k₂}</div>Силы одинаковы</div>
+<div class="fm"><small>Вес в покое</small><div class="big">P = mg</div>g = 10 Н/кг</div>
+<div class="fm"><small>Ускорение вверх</small><div class="big">P = m(g + a)</div>Перегрузка</div>
+<div class="fm"><small>Ускорение вниз</small><div class="big">P = m(g − a)</div>a = g → P = 0</div>
+<div class="fm"><small>Выпуклый / вогнутый мост</small><div class="big">P = m(g ∓ {v²|R})</div>На выпуклом минус, на вогнутом плюс</div>
+<div class="fm"><small>Коэффициент перегрузки</small><div class="big">n = {P|mg}</div></div>
+<div class="fm"><small>Сила трения</small><div class="big">F = μN</div>На горизонтальной поверхности N = mg</div>
+<div class="fm"><small>Сопротивление среды</small><div class="big">F = k₁v; F = k₂v²</div>Малая / большая скорость</div>
+<div class="fm"><small>Сила тяги</small><div class="big">F = ma + μmg</div>Ускорение + трение</div>
+</div>
+</div></section>
+
+<section class="band" data-tab="d-labs" id="dlabs"><div class="wrap">
+<h1>Тренажёры по динамике</h1>
+<div class="cols">
+<div>
+<h3 style="margin-top:0">Вес в лифте</h3>
+<div class="fig"><svg id="lift" role="img" aria-label="Лифт и весы"></svg></div>
+<div class="ctrls">
+<label for="lm">Масса m <output id="lmo"></output><input type="range" id="lm" min="20" max="100" step="5" value="60"></label>
+<label for="la">Ускорение a <output id="lao"></output><input type="range" id="la" min="0" max="10" step="0.5" value="2"></label>
+<label for="ld">Движение<select id="ld"><option value="up">Ускоряется вверх</option><option value="down">Ускоряется вниз</option><option value="none">Равномерно / покой</option></select></label>
+</div>
+<div class="readout"><span>P = <b id="lp"></b></span><span>mg = <b id="lmg"></b></span></div>
+<p class="verdict" id="lv2"></p>
+<p class="lead" id="lf"></p>
+</div>
+<div>
+<h3 style="margin-top:0">Пружина: закон Гука</h3>
+<div class="fig"><svg id="spr" role="img" aria-label="Груз на пружине"></svg></div>
+<div class="ctrls">
+<label for="sk">Жёсткость каждой пружины k <output id="sko"></output><input type="range" id="sk" min="50" max="500" step="50" value="200"></label>
+<label for="sm">Масса груза m <output id="smo"></output><input type="range" id="sm" min="0.1" max="2" step="0.1" value="1"></label>
+<label for="sc2">Соединение<select id="sc2"><option value="1">Одна пружина</option><option value="p">Две пружины параллельно</option><option value="s">Две пружины последовательно</option></select></label>
+</div>
+<div class="readout"><span>k = <b id="sko2"></b></span><span>F = mg = <b id="sf"></b></span><span>Δx = <b id="sx"></b></span></div>
+<p class="lead" id="sfm"></p>
+</div>
+</div>
+</div></section>
+
+<section class="band" data-tab="d-test" id="dtest"><div class="wrap">
+<h1>Динамика: тест</h1>
+<div class="row" style="margin-bottom:14px">
+<label for="dqset" style="font-weight:600">Тема:</label>
+<select id="dqset"><option value="all">Все</option><option value="n">Законы Ньютона</option><option value="h">Деформация, закон Гука</option><option value="w">Вес, невесомость</option><option value="f">Трение, сопротивление</option></select>
+<label for="dqn" style="font-weight:600">Число вопросов:</label>
+<select id="dqn"><option>10</option><option selected>15</option><option value="99">Все</option></select>
+<button class="btn" id="dqstart">Начать</button>
+<span id="dbest" class="lead" style="margin:0"></span>
+</div>
+<div class="quiz" id="dqbox"></div>
+</div></section>
+
+<section class="band alt" data-tab="d-sor" id="dsor"><div class="wrap">
+<h1>Динамика: пробный СОР</h1>
+<p class="lead">Тренировочный вариант по презентациям и заданиям учителя (не официальный СОР). 12 заданий, 24 балла, 25 минут. g = 10 Н/кг. Каждый раз числа новые.</p>
+<div class="sorbar" id="dsorBar" hidden><span>Время: <b id="dsorTime">25:00</b></span><span id="dsorScore"></span></div>
+<div id="dsorIntro" class="task"><p style="margin-top:0"><b>Как проходит:</b> Нажми «Начать», запустится таймер. В конце нажми «Сдать». Тест и задачи проверяются автоматически, открытый вопрос оцениваешь сам по дескрипторам.</p><button class="btn" id="dsorStart">Начать</button></div>
+<form id="dsorForm" hidden></form>
+</div></section>
+
+<section class="band" data-tab="d-tasks" id="dtasks"><div class="wrap">
+<h1>Динамика: решение задач</h1>
+<p class="lead">Каждое нажатие — новые числа. Введи ответ; если ошибёшься, покажется полное решение.</p>
+<div class="gen">
+<div class="row" style="justify-content:space-between"><span id="dgtag" class="tag"></span><span id="dgscore" class="lead" style="margin:0"></span></div>
+<p id="dgq" style="font-size:18px;font-weight:600;max-width:none"></p>
+<div class="row"><input type="number" id="dga" step="any" inputmode="decimal" aria-label="Ответ"><span id="dgunit" style="font-weight:600"></span><button class="btn" id="dgcheck">Проверить</button><button class="btn ghost" id="dgnext">Следующая задача</button></div>
+<div id="dgres" class="expl" style="display:none"></div>
+</div>
+<h3>Задачи из презентаций (с ответами)</h3>
+<details><summary>Лифт: космонавт 80 кг, ракета ускоряется вверх с 15 м/с²</summary><div class="sol"><p>P = m(g + a) = 80·(10 + 15) = <b>2000 Н = 2 кН</b>.</p></div></details>
+<details><summary>Канат выдерживает 5000 Н, груз 400 кг: наибольшее ускорение?</summary><div class="sol"><p>T = m(g + a) → a = {T|m} − g = {5000|400} − 10 = <b>2,5 м/с²</b>.</p></div></details>
+<details><summary>Выпуклый мост: автомобиль 2 т, R = 40 м, v = 36 км/ч</summary><div class="sol"><p>v = 10 м/с. P = m(g − {v²|R}) = 2000·(10 − 2,5) = <b>15 000 Н = 15 кН</b>.</p></div></details>
+<details><summary>Качели: мальчик 50 кг, l = 4 м, в нижней точке v = 6 м/с</summary><div class="sol"><p>P = m(g + {v²|R}) = 50·(10 + {36|4}) = 50·19 = <b>950 Н</b>.</p></div></details>
+<details><summary>Точки А и В: m = 40 кг; R₁ = 20 м, v₁ = 10 м/с (вогнутый); R₂ = 10 м, v₂ = 5 м/с (выпуклый)</summary><div class="sol"><p>A: P = 40·(10 + {100|20}) = <b>600 Н</b>. B: P = 40·(10 − {25|10}) = <b>300 Н</b>.</p></div></details>
+<details><summary>Какое ускорение нужно, чтобы вес увеличился / уменьшился в 2 раза?</summary><div class="sol"><p>m(g + a₁) = 2mg → <b>a₁ = g</b> (вверх). m(g − a₂) = {mg|2} → <b>a₂ = {g|2}</b> (вниз).</p></div></details>
+<details><summary>Пружины: 200 Н/м и 300 Н/м</summary><div class="sol"><p>Параллельно: k = 200 + 300 = <b>500 Н/м</b>. Последовательно: k = {200·300|200 + 300} = <b>120 Н/м</b>.</p></div></details>
+<details><summary>Парашютист спускается с постоянной скоростью. Чему равно сопротивление воздуха?</summary><div class="sol"><p>Скорость постоянна → a = 0 → равнодействующая равна нулю (1-й закон). Поэтому <b>F<sub>сопр</sub> = mg</b> — равна общей силе тяжести.</p></div></details>
+<details><summary>Тело брошено вертикально вверх: 40 г, v₀ = 30 м/с, высшей точки достигло за 2,5 с. Средняя сила сопротивления воздуха?</summary><div class="sol"><p>Замедление a = {v₀|t} = {30|2,5} = 12 м/с². При движении вверх и сила тяжести, и сопротивление направлены вниз: m·a = mg + F → F = m(a − g) = 0,04·(12 − 10) = <b>0,08 Н</b>.</p></div></details>
+<details><summary>Какой минимальный μ нужен, чтобы автомобиль со скоростью 14 м/с прошёл поворот R = 100 м без заноса?</summary><div class="sol"><p>Трение создаёт центростремительную силу: μmg = {mv²|R} → μ = {v²|gR} = {196|1000} ≈ <b>0,2</b>.</p></div></details>
+</div></section>
+
+<section class="band alt" data-tab="d-cards" id="dcards"><div class="wrap">
+<h1>Динамика: карточки</h1>
+<div class="row" style="margin-bottom:12px"><button class="btn ghost" id="dcOpen">Открыть все</button><button class="btn ghost" id="dcClose">Закрыть все</button></div>
+<div class="cards" id="dcardGrid"></div>
+<h2 style="margin-top:32px">Словарь терминов (казахский — русский)</h2>
+<div class="scroll"><table class="gl"><thead><tr><th>Казахский</th><th>Русский</th></tr></thead><tbody>
+<tr><td>Инерция</td><td>Инерция</td></tr><tr><td>Инерттілік</td><td>Инертность</td></tr><tr><td>Үдеу</td><td>Ускорение</td></tr><tr><td>Теңәрекет (тең әсерлі, қорытқы) күш</td><td>Равнодействующая сила</td></tr><tr><td>Әрекет / қарсы әрекет</td><td>Действие / противодействие</td></tr><tr><td>Деформация</td><td>Деформация</td></tr><tr><td>Серпімді / пластикалық</td><td>Упругая / пластическая</td></tr><tr><td>Созылу, сығылу</td><td>Растяжение, сжатие</td></tr><tr><td>Бұралу, майысу, ығысу</td><td>Кручение, изгиб, сдвиг</td></tr><tr><td>Серпімділік күші</td><td>Сила упругости</td></tr><tr><td>Қатаңдық</td><td>Жёсткость</td></tr><tr><td>Ұзару</td><td>Удлинение</td></tr><tr><td>Тізбектей / параллель</td><td>Последовательно / параллельно</td></tr><tr><td>Салмақ</td><td>Вес</td></tr><tr><td>Салмақсыздық</td><td>Невесомость</td></tr><tr><td>Асқын салмақ</td><td>Перегрузка</td></tr><tr><td>Тірек / аспа</td><td>Опора / подвес</td></tr><tr><td>Үйкеліс күші</td><td>Сила трения</td></tr><tr><td>Сырғанау / домалау / тыныштық үйкелісі</td><td>Трение скольжения / качения / покоя</td></tr><tr><td>Үйкеліс коэффициенті</td><td>Коэффициент трения</td></tr><tr><td>Ортаның кедергі күші</td><td>Сила сопротивления среды</td></tr><tr><td>Тұтқырлық</td><td>Вязкость</td></tr><tr><td>Тарту күші</td><td>Сила тяги</td></tr><tr><td>Бірқалыпты түзусызықты қозғалыс</td><td>Равномерное прямолинейное движение</td></tr>
+</tbody></table></div>
+</div></section>
+
+<header class="band" data-tab="scale">
+<div class="wrap">
+<h1>Весы равновесия</h1>
+<p class="lead">Физика 9 класс, глава 5 (5.1 и 5.2). Весь материал основан на тексте учебника, g = 10 Н/кг. Переходи по разделам через вкладки.</p>
+<p style="max-width:none">Нажми на крючок или <b>+</b> / <b>−</b> кнопками добавь или убери груз. У каждого крючка подписано расстояние от оси (плечо). Весы в равновесии, если <b>сумма моментов слева = сумма моментов справа</b> (правило моментов, ΣM⁺ = ΣM⁻).</p>
+<div class="fig" id="scFig"><svg id="sc" role="img" aria-label="Весы равновесия"></svg></div>
+<div class="scread">
+<div class="side sl"><span class="lab">Слева<span class="lx"> — вращает против часовой стрелки</span></span><div id="sumL" class="calc"></div></div>
+<div class="sign" id="sign">=</div>
+<div class="side sr"><span class="lab">Справа<span class="lx"> — вращает по часовой стрелке</span></span><div id="sumR" class="calc"></div></div>
+</div>
+<p class="verdict" id="scv"></p>
+<div class="pad" id="pad"><div class="padrow" id="padL"></div><div class="padrow" id="padR"></div></div>
+<div class="row" style="margin-top:14px">
+<label for="wL" style="font-weight:600">Один груз слева <select id="wL"><option value="1">1 Н</option><option value="2">2 Н</option><option value="5">5 Н</option></select></label>
+<label for="wR" style="font-weight:600">Один груз справа <select id="wR"><option value="1">1 Н</option><option value="2">2 Н</option><option value="5">5 Н</option></select></label>
+</div>
+<div class="row" style="margin-top:10px"><button class="btn" id="scTask">Получить задание</button><button class="btn ghost" id="scEx">Пример</button><button class="btn ghost" id="scClr">Очистить</button></div>
+<p id="scMsg" style="font-weight:600;max-width:none;margin-top:12px"></p>
+</div>
+</header>
+
+
+
+<section data-tab="notes" class="band alt" id="short"><div class="wrap">
+<h2>Кратко: 6 главных правил</h2>
+<div class="formulas">
+<div class="fm"><small>Что такое равновесие?</small><p>Тело покоится: не движется и не вращается.</p></div>
+<div class="fm"><small>Чтобы не двигалось</small><div class="big">ΣF⃗ = 0</div><p>Все силы компенсируют друг друга (1-е условие).</p></div>
+<div class="fm"><small>Чтобы не вращалось</small><div class="big">ΣM⃗ = 0</div><p>Все моменты компенсируют друг друга (2-е условие).</p></div>
+<div class="fm"><small>Момент — сила вращения</small><div class="big">M = F·d</div><p>Чем больше сила или длиннее плечо, тем легче повернуть.</p></div>
+<div class="fm"><small>Правило весов</small><div class="big">F₁·d₁ = F₂·d₂</div><p>Момент слева = момент справа.</p></div>
+<div class="fm"><small>Пара сил</small><p>Две равные, противоположные, параллельные силы: не сдвигают тело, но вращают его (руль, крышка банки).</p></div>
+</div>
+</div></section>
+
+<section data-tab="notes" class="band" id="t51"><div class="wrap">
+<h2>5.1 Равновесие тел. Пара сил</h2>
+<p><b>Ключевые слова:</b> равновесие, эквивалентные силы.</p>
+<div class="def"><b>Статика</b> — раздел механики, изучающий виды механического равновесия и условия, при которых тела находятся в равновесии.</div>
+<p>Если условия равновесия не выполняются, тело выходит из состояния покоя и начинает двигаться. В результате воздействия тело может начать вращаться вокруг своей оси.</p>
+<div class="cols">
+<div>
+<h3>Равнодействующая сила</h3>
+<div class="def">Одну силу, заменяющую действие нескольких сил, приложенных к телу, называют <b>равнодействующей силой</b> .</div>
+<p>Она рассматривается как сила, полностью заменяющая действие других сил для сохранения равновесия тела или неизменного состояния движения. Термины «равнодействующая» и «результирующая» сила используются в одном смысле.</p>
+<p>Равнодействующую находят <b>геометрическим (векторным) способом</b> . Если силы действуют на тело под углом, их параллельно переносят по линиям действия в точку пересечения и находят равнодействующую по правилу сложения векторов (рис. 5.2).</p>
+<p>И наоборот, одну силу можно <b>разложить</b> на две или более составляющих. При этом величина и направление равнодействующей не меняются.</p>
+</div>
+<div>
+<h3>Пара сил</h3>
+<div class="def"><b>Парой сил</b> называют систему двух параллельных сил, равных по модулю и противоположно направленных.</div>
+<p>Когда откручиваешь крышку банки, пальцы действуют в противоположных направлениях — это пример пары сил. Равнодействующая сил равна нулю, но возникает <b>вращающий момент силы</b> , поэтому крышка начинает вращаться вокруг своей оси.</p>
+<p>При повороте руля (рис. 5.4) две руки действуют в противоположных направлениях с равной силой: равнодействующая равна нулю, а вращающий момент возникает, и руль поворачивается вокруг оси. Значит, пара сил, приложенная к телу, вращает его вокруг оси.</p>
+<p>Это показывает, что равновесие тел зависит не только от сил, но и от моментов сил.</p>
+</div>
+</div>
+<h3>Два условия равновесия</h3>
+<div class="cols">
+<div class="fm"><small>Первое условие (5.1)</small><div class="big">ΣF⃗ = F⃗₁ + F⃗₂ + … + F⃗ₙ = 0</div>Тело находится в равновесии, если векторная сумма всех сил, действующих на поступательно движущееся тело, равна нулю.</div>
+<div class="fm"><small>Второе условие (5.2)</small><div class="big">ΣM⃗ = M⃗₁ + M⃗₂ + … + M⃗ₙ = 0</div>Тело, вращающееся вокруг закреплённой оси, находится в равновесии, если векторная сумма всех моментов сил, действующих на него, равна нулю. M⃗ — вектор момента силы.</div>
+</div>
+<h3>Правило моментов</h3>
+<p>Если вращающий момент против часовой стрелки равен моменту по часовой стрелке, тело находится в равновесии относительно закреплённой оси. При этом сумма всех вращающих моментов равна нулю.</p>
+<h3>Виды равновесия (рис. 5.5)</h3>
+<div class="eq3" id="eq3">
+<figure><svg viewBox="0 0 120 80" aria-label="Шар в вогнутой поверхности"><path d="M10 10 A50 50 0 0 0 110 10" fill="none" stroke="currentColor" stroke-width="4"/><circle id="b1" r="8" fill="var(--blue)"/></svg><figcaption>Устойчивое<span>Сила F направлена так, чтобы вернуть тело в положение равновесия</span></figcaption></figure>
+<figure><svg viewBox="0 0 120 80" aria-label="Шар на вершине выпуклой поверхности"><path d="M10 78 A50 50 0 0 1 110 78" fill="none" stroke="currentColor" stroke-width="4"/><circle id="b2" r="8" fill="var(--red)"/></svg><figcaption>Неустойчивое<span>Сила F направлена так, чтобы удалить тело от положения равновесия</span></figcaption></figure>
+<figure><svg viewBox="0 0 120 80" aria-label="Шар на горизонтальной поверхности"><line x1="5" y1="60" x2="115" y2="60" stroke="currentColor" stroke-width="4"/><circle id="b3" r="8" fill="var(--ink)"/></svg><figcaption>Безразличное<span>Равнодействующая F равна нулю</span></figcaption></figure>
+</div>
+<div class="row" style="margin-top:12px"><button class="btn ghost" id="push">Толкни шары</button><span class="lead" style="margin:0">Посмотри, как ведёт себя каждый шар после отклонения.</span></div>
+<h3>Это интересно! Биомеханика</h3>
+<p>Кости и суставы рук и ног человека выполняют опорную и двигательную функции. На языке физики каждая подвижная кость — <b>рычаг</b>, а сустав — его <b>точка опоры</b>. Стопа держит всё тело. При подъёме груза в суставах возникает вращающий момент, поэтому груз трудно держать на вытянутой руке, а ближе к телу — легче.</p>
+</div></section>
+
+<section data-tab="notes" class="band alt" id="t52"><div class="wrap">
+<h2>5.2 Момент силы. Правило моментов</h2>
+<p><b>Ключевые слова:</b> плечо силы, момент силы.</p>
+<p>Дверь легко открыть за ручку, а возле петель нужна гораздо большая сила. Чтобы вращать тело вокруг оси, важно знать не только величину силы, но и расстояние от оси до точки её приложения.</p>
+<div class="def"><b>Плечом силы (d)</b> называют кратчайшее расстояние от оси вращения до линии действия силы.</div>
+<div class="def"><b>Момент силы</b> — произведение силы на плечо силы: <span class="f">M = F·d</span> (5.3). Здесь M — момент силы (Н·м), F — сила (Н), d — плечо силы (м). Единица в СИ — <b>ньютон-метр (Н·м)</b>, особого названия нет.</div>
+<div class="cols">
+<div>
+<h3>Пример с дверью (рис. 5.12)</h3>
+<p>• Если сила приложена к ручке двери перпендикулярно, на расстоянии <b>d</b> от оси вращения: <span class="f">M = F·d</span>.</p>
+<p>• Если сила приложена к середине двери, <b>{d|2}</b> от оси вращения: <span class="f">M = F·{d|2}</span>. Чтобы момент остался тем же, силу нужно <b>увеличить в 2 раза</b> .</p>
+<p>• Если сила приложена к ручке под углом θ: <span class="f">M = F·d·sin θ</span>. Дверь вращает только перпендикулярная составляющая силы F·sin θ, поэтому с уменьшением угла момент тоже уменьшается.</p>
+</div>
+<div>
+<h3>Общий случай</h3>
+<p>Если сила приложена к рычагу под углом α: <span class="f">M = F·d·sin α</span> (5.4), где d — расстояние от оси вращения до точки приложения силы, α — угол между силой и радиус-вектором.</p>
+<p>Чтобы найти плечо силы, опускаем перпендикуляр из точки O на линию действия силы (рис. 5.14). Если вращать гайку ключом под разными углами, плечо и момент силы меняются (рис. 5.15).</p>
+<p>Момент силы — величина, которая характеризуется не только значением, но и <b>направлением</b> : он стремится вращать тело по часовой стрелке или против. Направление определяют по <b>правилу правой руки (правого винта)</b> (рис. 5.16).</p>
+</div>
+</div>
+<h3>Правило моментов</h3>
+<p>Чтобы тело, способное вращаться вокруг закреплённой оси, было в равновесии, сумма моментов, вращающих по часовой стрелке, должна быть равна сумме моментов, вращающих против часовой стрелки: <span class="f">ΣM⁺ = ΣM⁻</span>.</p>
+<h3>Тело на двух нитях (рис. 5.18)</h3>
+<p>Условие равновесия: R⃗ + P⃗ = 0, то есть R = P = mg. Здесь R = 2T·cos{α|2}. Тогда <span class="f">T = {mg|2·cos{α|2}}</span>. Если угол 0°, T = {mg|2}; если угол приближается к 180°, T → ∞. Значит, чем больше угол между нитями, тем больше сила натяжения.</p>
+<h3>А ты знаешь?</h3>
+<p>Ахиллово сухожилие — самое прочное в теле человека. Его сила F создаёт относительно голеностопного сустава вращающий момент по часовой стрелке (отрицательный) (рис. 5.11).</p>
+<h3>Итоги главы</h3>
+<p>Часто статику рассматривают как частный случай динамики. Тело находится в равновесии, если: оно покоится, его ускорение равно нулю; геометрическая сумма всех сил равна нулю. Для абсолютно твёрдого тела это — <b>первое условие</b>. На практике тело, которое ограничивает свободное движение другого тела, называют <b>связью</b> (груз на пружине или нити, тело на закреплённой оси, руль машины и т. п.). Для тела на оси алгебраическая сумма моментов сил должна быть равна нулю — это <b>второе условие</b>.</p>
+</div></section>
+
+<section class="band alt" data-tab="notes" id="t53"><div class="wrap">
+<h2>Дополнительно из презентации уроков 13–14</h2>
+<div class="cols">
+<div>
+<p><b>Равновесие</b> — состояние тела в покое, в равномерном прямолинейном движении или в равномерном вращении относительно неподвижной оси.</p>
+<p><b>Абсолютно твёрдое тело</b> — тело, деформацией которого можно пренебречь.</p>
+<div class="def"><b>Центр тяжести</b> — точка, через которую проходит равнодействующая всех параллельных сил тяжести, действующих на части тела. Впервые его определил Архимед.</div>
+<h3>Пара сил</h3>
+<p>Две силы, приложенные к одному телу, с параллельными линиями действия, не лежащие на одной прямой, равные по величине и противоположные по направлению. <b>Плечо пары h</b> — наименьшее расстояние между линиями действия сил. <b>Момент пары</b> <span class="f">M = F·h</span>.</p>
+<p>Пары с равными моментами <b>эквивалентны</b>. Равновесие пар: алгебраическая сумма моментов равна нулю.</p>
+<p><b>О знаке:</b> в презентации момент по часовой стрелке — положительный (M &gt; 0), а в учебнике (пример с ахилловым сухожилием) — отрицательный. Используй обозначения учителя; правило моментов ΣM⁺ = ΣM⁻ одинаково в обоих случаях.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Виды равновесия и энергия</h3>
+<div class="scroll"><table class="gl"><thead><tr><th>Вид</th><th>Признак</th><th>Eп</th></tr></thead><tbody>
+<tr><td>Устойчивое</td><td>Центр тяжести ниже точки опоры; при отклонении возвращается</td><td>min</td></tr>
+<tr><td>Неустойчивое</td><td>Точка опоры ниже центра тяжести; при отклонении падает</td><td>max</td></tr>
+<tr><td>Безразличное</td><td>Равновесие сохраняется в любом положении</td><td>const</td></tr>
+</tbody></table></div>
+<h3>Упадёт ли тело? (алгоритм)</h3>
+<p>1) Находим центр тяжести. 2) Проводим от него вертикально вниз вектор силы тяжести. 3) Если линия действия <b>проходит через площадь опоры — тело не падает</b>, если нет — падает.</p>
+<p>Тело устойчивее, если: <b>площадь основания большая</b>, <b>центр тяжести низко</b>, масса большая. Пример: сидя прямо, с ногами под 90°, нельзя встать, не наклонившись вперёд — центр тяжести не проходит через стопы.</p>
+</div>
+</div>
+</div></section>
+
+<section data-tab="formulas" class="band" id="formulas"><div class="wrap">
+<h2>Все формулы в одном месте</h2>
+<div class="formulas">
+<div class="fm"><small>1-е условие равновесия</small><div class="big">ΣF⃗ = 0</div>Векторная сумма всех сил равна нулю</div>
+<div class="fm"><small>2-е условие равновесия</small><div class="big">ΣM⃗ = 0</div>Сумма всех моментов сил равна нулю</div>
+<div class="fm"><small>Момент силы (5.3)</small><div class="big">M = F·d</div>M — Н·м, F — Н, d — м</div>
+<div class="fm"><small>Сила под углом (5.4)</small><div class="big">M = F·d·sin α</div>F·sin α — перпендикулярная составляющая</div>
+<div class="fm"><small>Правило моментов</small><div class="big">ΣM⁺ = ΣM⁻</div>По часовой = против часовой</div>
+<div class="fm"><small>Равновесие рычага</small><div class="big">F₁·d₁ = F₂·d₂</div>Правило моментов для двух сил</div>
+<div class="fm"><small>Сила тяжести</small><div class="big">P = mg</div>g = 10 Н/кг</div>
+<div class="fm"><small>Две нити, угол α</small><div class="big">T = {mg|2·cos{α|2}}</div>α = 0° → T = {mg|2}</div>
+</div>
+</div></section>
+
+<section data-tab="labs" class="band alt" id="labs"><div class="wrap">
+<h2>Тренажёры</h2>
+<div class="cols">
+<div>
+<h3 style="margin-top:0">Ключ: плечо силы и угол</h3>
+<div class="fig"><svg id="wr" role="img" aria-label="Ключ, сила и плечо силы"></svg></div>
+<div class="ctrls">
+<label for="wf">Сила F <output id="wfo"></output><input type="range" id="wf" min="10" max="100" step="5" value="40"></label>
+<label for="wa">Угол α <output id="wao"></output><input type="range" id="wa" min="10" max="170" value="60"></label>
+<label for="wr0">Длина ключа r <output id="wro"></output><input type="range" id="wr0" min="10" max="50" step="5" value="30"></label>
+</div>
+<div class="readout"><span>d = r·sin α = <b id="wd"></b></span><span>M = F·d = <b id="wm"></b></span></div>
+<p class="lead">При α = 90° плечо силы наибольшее, значит, и момент наибольший.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Груз на двух нитях</h3>
+<div class="fig"><svg id="th" role="img" aria-label="Груз на двух нитях"></svg></div>
+<div class="ctrls">
+<label for="tm">Масса m <output id="tmo"></output><input type="range" id="tm" min="1" max="10" value="2"></label>
+<label for="ta">Угол между нитями α <output id="tao"></output><input type="range" id="ta" min="0" max="170" step="5" value="120"></label>
+</div>
+<div class="readout"><span>P = mg = <b id="tp"></b></span><span>T = <b id="tt"></b></span></div>
+<p class="lead">Пример из учебника: m = 2 кг, α = 120° → T = 20 Н.</p>
+</div>
+</div>
+</div></section>
+
+<section data-tab="test" class="band" id="quiz"><div class="wrap">
+<h2>Тест</h2>
+<div class="row" style="margin-bottom:14px">
+<label for="qset" style="font-weight:600">Тема:</label>
+<select id="qset"><option value="all">Все</option><option value="5.1">5.1 Равновесие, пара сил</option><option value="5.2">5.2 Момент силы</option></select>
+<label for="qn" style="font-weight:600">Число вопросов:</label>
+<select id="qn"><option>10</option><option selected>15</option><option value="99">Все</option></select>
+<button class="btn" id="qstart">Начать</button>
+<span id="best" class="lead" style="margin:0"></span>
+</div>
+<div class="quiz" id="qbox"></div>
+</div></section>
+
+<section data-tab="sor" class="band alt" id="sor"><div class="wrap">
+<h2>Пробный СОР</h2>
+<p class="lead">Тренировочный вариант по учебнику (не официальный СОР). 12 заданий, 24 балла, 25 минут. g = 10 Н/кг. Каждый раз числа новые.</p>
+<div class="sorbar" id="sorBar" hidden><span>Время: <b id="sorTime">25:00</b></span><span id="sorScore"></span></div>
+<div id="sorIntro" class="task"><p style="margin-top:0"><b>Как проходит:</b> Нажми кнопку «Начать», запустится таймер. Выполни все задания, в конце нажми «Сдать». Тест и задачи проверяются автоматически, а открытые вопросы сравниваешь с образцом ответа и оцениваешь сам по дескрипторам.</p><button class="btn" id="sorStart">Начать</button></div>
+<form id="sorForm" hidden></form>
+</div></section>
+
+<section data-tab="tasks" class="band" id="gen"><div class="wrap">
+<h2>Тренажёр решения задач</h2>
+<p class="lead">Каждое нажатие — новые числа. Введи ответ; если ошибёшься, покажется полное решение.</p>
+<div class="gen">
+<div class="row" style="justify-content:space-between"><span id="gtag" class="tag"></span><span id="gscore" class="lead" style="margin:0"></span></div>
+<p id="gq" style="font-size:18px;font-weight:600;max-width:none"></p>
+<div class="row"><input type="number" id="ga" step="any" inputmode="decimal" aria-label="Ответ"><span id="gunit" style="font-weight:600"></span><button class="btn" id="gcheck">Проверить</button><button class="btn ghost" id="gnext">Следующая задача</button></div>
+<div id="gres" class="expl" style="display:none"></div>
+</div>
+<h3>Решённые примеры из учебника</h3>
+<details open><summary>Балка и фонари (рис. 5.6)</summary><div class="sol">
+<p>Деревянная балка массой 5 кг закреплена под крышей дома на опорах A и B. На её концах висят два фонаря массой по 2 кг (концы в 0,5 м от опор, расстояние между опорами 2 м). Найди силы, действующие на опоры A и B.</p>
+<p>1) Силы: в опорах A, B — вверх; силы тяжести фонарей (2 кг) и балки (5 кг) — вниз.<br>2) Правило моментов: M_A + M_B = M + M₁ + M₂.<br>3) Условие равновесия: F_A + F_B = Mg + 2mg = 50 Н + 40 Н = 90 Н.<br>Система симметрична, F_A = F_B, поэтому <b>F_A = F_B = 45 Н</b>.</p>
+</div></details>
+<details><summary>Тело на двух нитях (рис. 5.18)</summary><div class="sol">
+<p>Тело массой 2 кг подвешено с двух сторон на одинаковых нитях, угол между нитями 120°. Чему равна сила натяжения?</p>
+<p>R⃗ + P⃗ = 0 → R = P = mg. R = 2T·cos{α|2}. Тогда 2T·cos{α|2} = mg → T = {mg|2·cos{α|2}} = {20 Н|2·cos 60°} = {20 Н|2·0,5} = <b>20 Н</b>. При α = 0° T = 10 Н; при α → 180° T → ∞.</p>
+</div></details>
+</div></section>
+
+<section data-tab="tasks" class="band alt" id="book"><div class="wrap">
+<h2>Разбор вопросов учебника</h2>
+<p class="lead">Вопросы, ответ на которые можно найти в тексте. Сначала подумай сам, потом открой.</p>
+<div id="bookList"></div>
+</div></section>
+
+<section data-tab="cards" class="band" id="cards"><div class="wrap">
+<h2>Карточки: выучи определения</h2>
+<div class="row" style="margin-bottom:12px"><button class="btn ghost" id="cOpen">Открыть все</button><button class="btn ghost" id="cClose">Закрыть все</button></div>
+<div class="cards" id="cardGrid"></div>
+</div></section>
+
+<section data-tab="cards" class="band alt" id="dict"><div class="wrap">
+<h2>Словарь терминов (казахский — русский)</h2>
+<div class="scroll"><table class="gl"><thead><tr><th>Казахский</th><th>Русский</th></tr></thead><tbody>
+<tr><td>Тепе-теңдік</td><td>Равновесие</td></tr><tr><td>Статика</td><td>Статика</td></tr><tr><td>Теңәрекет (теңәсерлі) күші</td><td>Равнодействующая сила</td></tr><tr><td>Қос күш</td><td>Пара сил</td></tr><tr><td>Күш моменті</td><td>Момент силы</td></tr><tr><td>Күш иіні</td><td>Плечо силы</td></tr><tr><td>Айналу осі</td><td>Ось вращения</td></tr><tr><td>Моменттер ережесі</td><td>Правило моментов</td></tr><tr><td>Орнықты тепе-теңдік</td><td>Устойчивое равновесие</td></tr><tr><td>Орнықсыз тепе-теңдік</td><td>Неустойчивое равновесие</td></tr><tr><td>Бейтарап тепе-теңдік</td><td>Безразличное равновесие</td></tr><tr><td>Иіндік (рычаг)</td><td>Рычаг</td></tr><tr><td>Тірек нүктесі</td><td>Точка опоры</td></tr><tr><td>Тіреу, тіреуіш</td><td>Опора</td></tr><tr><td>Керілу күші</td><td>Сила натяжения</td></tr><tr><td>Ауырлық күші</td><td>Сила тяжести</td></tr><tr><td>Сағат тілімен / сағат тіліне қарсы</td><td>По часовой / против часовой стрелки</td></tr><tr><td>Оң қол (оң бұрғы) ережесі</td><td>Правило правой руки (правого винта)</td></tr><tr><td>Байланыс</td><td>Связь</td></tr><tr><td>Ілгерілемелі қозғалыс</td><td>Поступательное движение</td></tr><tr><td>Топса</td><td>Дверная петля</td></tr><tr><td>Сіңір</td><td>Сухожилие</td></tr>
+</tbody></table></div>
+</div></section>
+
+<div class="band pn" id="pn"><div class="wrap row" style="justify-content:space-between"><a class="btn ghost" id="pPrev" href="#scale">← Назад</a><a class="btn" id="pNext" href="#notes">Далее →</a></div></div>
+<footer class="band"><div class="wrap">
+<p>Источник: Динамика — презентации и задания учителя, уроки 1–10 (Teams, 9А Физика, 2-я четверть). Статика — Физика 9, учебник НИШ, 5.1 «Равновесие тел. Пара сил» и 5.2 «Момент силы. Правило моментов», стр. 85–94. В задачах g = 10 Н/кг. Пробный СОР — для тренировки, не официальный СОР.</p>
+</div></footer>
+
+<script>
+{
+const FR=t=>{t=String(t).replace(/(.)\u20D7/g,'<span class="v">$1</span>');let p;do{p=t;t=t.replace(/\{([^{}|]+)\|([^{}|]+)\}/g,'<span class="fr"><span>$1</span><span>$2</span></span>')}while(t!==p);return t};
+document.querySelectorAll('section.band').forEach(e=>{if(/[|\u20D7]/.test(e.innerHTML))e.innerHTML=FR(e.innerHTML)});
+const $=id=>document.getElementById(id);
+{const root=document.documentElement;let saved=null;try{saved=localStorage.getItem('statika-theme')}catch(e){}
+ const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+ const lab=()=>{$('ttl').textContent=isDark()?'Светлая':'Тёмная'};
+ if(saved)root.dataset.theme=saved;lab();
+ $('themeBtn').addEventListener('click',()=>{const t=isDark()?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('statika-theme',t)}catch(e){};lab();if(typeof drawAll==='function')drawAll()});}
+const r1=x=>Math.round(x*100)/100;
+const fmt=x=>String(r1(x)).replace('.',',');
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const arrow=(x1,y1,x2,y2,c,w=3)=>{const a=Math.atan2(y2-y1,x2-x1),h=10;return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}"/><path d="M${x2} ${y2}L${x2-h*Math.cos(a-.45)} ${y2-h*Math.sin(a-.45)}L${x2-h*Math.cos(a+.45)} ${y2-h*Math.sin(a+.45)}Z" fill="${c}"/>`};
+
+/* ---------- tabs ---------- */
+const UT={d:[['d-notes','Конспект'],['d-formulas','Формулы','Формула'],['d-labs','Тренажёр'],['d-test','Тест'],['d-sor','Пробный СОР','СОР'],['d-tasks','Задачи'],['d-cards','Карточки','Карточки']],
+ s:[['scale','Весы'],['notes','Конспект'],['formulas','Формулы','Формула'],['labs','Тренажёр'],['test','Тест'],['sor','Пробный СОР','СОР'],['tasks','Задачи'],['cards','Карточки','Карточки']]};
+const ALL={};Object.entries(UT).forEach(([u,l])=>l.forEach(x=>ALL[x[0]]=[u,x[1]]));
+let curU='';
+const showTab=(h,keep)=>{const t=ALL[h]?h:(document.getElementById(h)?.closest('[data-tab]')?.dataset.tab||'d-notes');const u=ALL[t][0],L=UT[u];
+ if(u!==curU){curU=u;$('tabs').innerHTML=L.map(x=>`<a class="tab" href="#${x[0]}" data-go="${x[0]}">${x[2]?`<span class="lg">${x[1]}</span><span class="sh">${x[2]}</span>`:x[1]}</a>`).join('');
+  document.querySelectorAll('.unit').forEach(a=>{a.classList.toggle('on',a.dataset.u===u);if(a.dataset.u===u)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+ document.querySelectorAll('[data-tab]').forEach(el=>el.hidden=el.dataset.tab!==t);
+ document.querySelectorAll('.tab').forEach(a=>{const on=a.dataset.go===t;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ const k=L.findIndex(x=>x[0]===t),pv=$('pPrev'),nx=$('pNext');
+ pv.style.visibility=k?'visible':'hidden';if(k)pv.href='#'+L[k-1][0],pv.textContent='← '+L[k-1][1];
+ nx.style.visibility=k<L.length-1?'visible':'hidden';if(k<L.length-1)nx.href='#'+L[k+1][0],nx.textContent=L[k+1][1]+' →';
+ if(ALL[h]||!keep)window.scrollTo(0,0);else document.getElementById(h)?.scrollIntoView();
+};
+addEventListener('hashchange',()=>showTab(location.hash.slice(1),true));
+showTab(location.hash.slice(1),true);
+const tbo=new ResizeObserver(()=>document.documentElement.style.setProperty('--tb',$('topbar').offsetHeight+'px'));tbo.observe($('topbar'));
+
+/* ---------- balance scale ---------- */
+const sc=$('sc');const S={L:[0,0,0,0,0,0,0],R:[0,0,0,0,0,0,0]};let ang=0,goal=0,raf=0,task=false;
+const COL={L:'var(--blue)',R:'var(--red)'};
+const mom=k=>S[k].reduce((a,n,i)=>a+n*i,0)*(+$('w'+k).value);
+['L','R'].forEach(k=>{const idx=k==='L'?[6,5,4,3,2,1]:[1,2,3,4,5,6];
+ $('pad'+k).innerHTML=`<span class="plab" style="color:${COL[k]}">${k==='L'?'Слева':'Справа'}</span>`+idx.map(i=>`<div class="cell"><small>d = ${fmt(i/10)} м</small><button data-k="${k}" data-i="${i}" data-d="-1" aria-label="${k==='L'?'Слева':'Справа'}, ${fmt(i/10)} м: убрать груз">−</button><b id="c${k}${i}">0</b><button data-k="${k}" data-i="${i}" data-d="1" aria-label="${k==='L'?'Слева':'Справа'}, ${fmt(i/10)} м: добавить груз">+</button></div>`).join('')});
+const add=(k,i,d)=>{S[k][i]=Math.max(0,Math.min(8,S[k][i]+d));if(!task)$('scMsg').textContent='';update()};
+$('pad').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)add(b.dataset.k,+b.dataset.i,+b.dataset.d)});
+sc.addEventListener('click',e=>{const h=e.target.closest('[data-k]');if(h)add(h.dataset.k,+h.dataset.i,1)});
+const drawSc=()=>{
+ const W=sc.clientWidth,H=sc.clientHeight,cx=W/2,cy=Math.min(86,H*.27),half=Math.min(W*.46,470),u=half/6.6,big=u>=40;if(!W||!H)return;
+ const P=x=>[cx+x*u*Math.cos(ang),cy+x*u*Math.sin(ang)];
+ let s=`<path d="M${cx} ${cy} L${cx-16} ${H-20} L${cx+16} ${H-20}Z" fill="var(--mute)"/><rect x="${cx-70}" y="${H-20}" width="140" height="10" rx="4" fill="var(--mute)"/>`;
+ const [lx,ly]=P(-6.6),[rx,ry]=P(6.6);
+ s+=`<line x1="${lx}" y1="${ly}" x2="${rx}" y2="${ry}" stroke="var(--beam)" stroke-width="12" stroke-linecap="round"/>`;
+ ['L','R'].forEach(k=>{const sg=k==='L'?-1:1;for(let i=1;i<=6;i++){const [x,y]=P(sg*i),n=S[k][i];
+  if(u>=34||i%2===0)s+=`<text x="${x}" y="${y-14}" text-anchor="middle" style="font-size:13px" fill="var(--mute)">${fmt(i/10)}</text>`;s+=`<circle cx="${x}" cy="${y}" r="3.5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>`;
+  if(n){const top=y+14,avail=H-top-30,hw=Math.min(16,avail/n-2);
+   s+=`<line x1="${x}" y1="${y}" x2="${x}" y2="${top}" stroke="var(--ink)" stroke-width="1.5"/>`;
+   for(let j=0;j<n;j++)s+=`<rect x="${x-11}" y="${top+j*(hw+2)}" width="22" height="${hw}" rx="3" fill="${COL[k]}"/>`;
+   if(big)s+=`<text x="${x}" y="${top+n*(hw+2)+14}" text-anchor="middle" style="font-size:13px" fill="${COL[k]}">${n*(+$('w'+k).value)} Н</text>`;}
+  s+=`<rect data-k="${k}" data-i="${i}" x="${x-u/2}" y="${y-28}" width="${u}" height="${H-y+8}" fill="transparent" style="cursor:pointer"/>`;}});
+ s+=`<circle cx="${cx}" cy="${cy}" r="7" fill="var(--ink)"/>`;
+ const mL=mom('L'),mR=mom('R');s+=`<text x="12" y="24" fill="var(--blue)">M = ${fmt(mL/10)} Н·м</text><text x="${W-12}" y="24" text-anchor="end" fill="var(--red)">M = ${fmt(mR/10)} Н·м</text><text x="${cx}" y="24" text-anchor="middle" style="font-size:18px" fill="${mL===mR?'var(--ok)':'var(--ink)'}">${mL===mR?'=':mL>mR?'>':'<'}</text>`;
+ sc.innerHTML=s;
+};
+const tick=()=>{ang+=(goal-ang)*.12;if(Math.abs(goal-ang)<.0005)ang=goal;drawSc();if(ang!==goal)raf=requestAnimationFrame(tick)};
+const update=()=>{
+ const ML=mom('L'),MR=mom('R');
+ ['L','R'].forEach(k=>{const w=+$('w'+k).value,t=S[k].map((n,i)=>n?`${n*w} Н · ${fmt(i/10)} м`:'').filter(Boolean);
+  for(let i=1;i<=6;i++)$('c'+k+i).textContent=S[k][i];
+  $('sum'+k).innerHTML=`<span>${t.length?'M = '+t.join(' + '):'грузов нет'}</span><b>${fmt((k==='L'?ML:MR)/10)} Н·м</b>`});
+ $('sign').textContent=ML===MR?'=':ML>MR?'>':'<';
+ const v=$('scv');v.textContent=ML===MR?(ML?'Равновесие! Моменты равны: ΣM⁺ = ΣM⁻':'Весы пусты: добавь груз'):ML>MR?'Момент слева больше: весы поворачиваются против часовой стрелки':'Момент справа больше: весы поворачиваются по часовой стрелке';
+ v.style.color=ML===MR?'var(--ok)':'var(--ink)';
+ if(task&&ML===MR&&MR>0)$('scMsg').innerHTML=`<span style="color:var(--ok)">Молодец! Задание выполнено: ${fmt(ML/10)} Н·м = ${fmt(MR/10)} Н·м.</span>`;
+ goal=ML===MR?0:Math.tanh((MR-ML)/3)*12*Math.PI/180;
+ cancelAnimationFrame(raf);if(matchMedia('(prefers-reduced-motion: reduce)').matches){ang=goal;drawSc()}else raf=requestAnimationFrame(tick);
+};
+const clr=()=>{S.L.fill(0);S.R.fill(0)};
+$('wL').addEventListener('change',update);$('wR').addEventListener('change',update);
+$('scClr').addEventListener('click',()=>{clr();task=false;$('scMsg').textContent='';update()});
+$('scEx').addEventListener('click',()=>{clr();task=false;$('wL').value=1;$('wR').value=1;S.L[3]=2;S.R[2]=1;S.R[4]=1;
+ $('scMsg').textContent='Пример: слева 2 Н · 0,3 м = 0,6 Н·м; справа 1 Н · 0,2 м + 1 Н · 0,4 м = 0,6 Н·м. Моменты равны, поэтому весы стоят ровно.';update()});
+$('scTask').addEventListener('click',()=>{let ok=false,wL,wR,ML;
+ while(!ok){clr();wL=pick([1,2,5]);wR=pick([1,2,5]);const h=ri(1,2);for(let j=0;j<h;j++)S.L[ri(1,6)]+=ri(1,3);ML=S.L.reduce((a,n,i)=>a+n*i,0)*wL;
+  for(let n=1;n<=8&&!ok;n++)for(let i=1;i<=6;i++)if(n*i*wR===ML){ok=true;break}}
+ $('wL').value=wL;$('wR').value=wR;task=true;
+ $('scMsg').textContent=`Задание: момент слева ${fmt(ML/10)} Н·м. Повесь справа грузы по ${wR} Н и уравновесь весы. Сначала посчитай в тетради: F·d = ${fmt(ML/10)} Н·м.`;update()});
+const sro=new ResizeObserver(drawSc);sro.observe(sc);
+S.L[3]=2;S.R[5]=1;
+$('scMsg').textContent='Сейчас левая сторона тяжелее: 2 Н · 0,3 м = 0,6 Н·м, а справа 1 Н · 0,5 м = 0,5 Н·м. Добавь или передвинь груз справа и уравновесь.';
+update();
+
+/* ---------- wrench ---------- */
+const wr=$('wr');
+const drawWr=()=>{
+ const F=+$('wf').value,a=+$('wa').value,r=+$('wr0').value/100,rad=a*Math.PI/180;
+ $('wfo').textContent=F+' Н';$('wao').textContent=a+'°';$('wro').textContent=fmt(r)+' м';
+ const d=r*Math.sin(rad);$('wd').textContent=fmt(d)+' м';$('wm').textContent=fmt(F*d)+' Н·м';
+ const W=wr.clientWidth,H=wr.clientHeight,R=Math.min(W*0.62,H*0.8)*(r/0.5),x0=W*0.2,y0=H*0.55;if(!W||!H)return;
+ const px=x0+R,py=y0,dx=Math.cos(rad),dy=-Math.sin(rad),L=30+F*0.9;
+ const t=-R*Math.cos(rad),qx=px+t*dx,qy=py+t*dy;
+ let s=`<line x1="${x0}" y1="${y0}" x2="${px}" y2="${py}" stroke="var(--mute)" stroke-width="14" stroke-linecap="round"/><circle cx="${x0}" cy="${y0}" r="16" fill="var(--mute)"/><polygon points="${[0,1,2,3,4,5].map(i=>(x0+9*Math.cos(i*Math.PI/3))+','+(y0+9*Math.sin(i*Math.PI/3))).join(' ')}" fill="var(--panel)"/><text x="${x0-22}" y="${y0-20}" text-anchor="end">O</text>`;
+ s+=`<line x1="${qx-dx*30}" y1="${qy-dy*30}" x2="${px+dx*L}" y2="${py+dy*L}" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="6 5"/>`;
+ s+=`<line x1="${x0}" y1="${y0}" x2="${qx}" y2="${qy}" stroke="var(--blue)" stroke-width="3"/><circle cx="${qx}" cy="${qy}" r="3.5" fill="var(--blue)"/>`;
+ s+=`<text x="${(x0+qx)/2+(a<90?-10:10)}" y="${(y0+qy)/2+(a<90?16:-8)}" text-anchor="${a<90?'end':'start'}" fill="var(--blue)">d</text>`;
+ s+=arrow(px,py,px+dx*L,py+dy*L,'var(--red)',4)+`<text x="${px+dx*L+8}" y="${py+dy*L-6}" fill="var(--red)">F</text><text x="${(x0+px)/2}" y="${y0-16}" text-anchor="middle">r</text>`;
+ s+=`<path d="M${px+22} ${py} A22 22 0 0 0 ${px+22*dx} ${py+22*dy}" fill="none" stroke="var(--ink)" stroke-width="1.5"/><text x="${px+30}" y="${py-8}">α</text>`;
+ wr.innerHTML=s;
+};
+['wf','wa','wr0'].forEach(i=>$(i).addEventListener('input',drawWr));
+const wro=new ResizeObserver(drawWr);wro.observe(wr);
+
+/* ---------- threads ---------- */
+const th=$('th');
+const drawTh=()=>{
+ const m=+$('tm').value,a=+$('ta').value,h=a/2*Math.PI/180,P=m*10,T=P/(2*Math.cos(h));
+ $('tmo').textContent=m+' кг';$('tao').textContent=a+'°';$('tp').textContent=P+' Н';$('tt').textContent=fmt(T)+' Н';
+ const W=th.clientWidth,H=th.clientHeight,top=24,l=Math.min(H*0.45,W*0.44),cx=W/2,ky=top+l*Math.cos(h),ax=l*Math.sin(h);if(!W||!H)return;
+ let s=`<line x1="${cx-W*0.46}" y1="${top}" x2="${cx+W*0.46}" y2="${top}" stroke="var(--ink)" stroke-width="5"/>`;
+ s+=`<line x1="${cx-ax}" y1="${top}" x2="${cx}" y2="${ky}" stroke="var(--ink)" stroke-width="2"/><line x1="${cx+ax}" y1="${top}" x2="${cx}" y2="${ky}" stroke="var(--ink)" stroke-width="2"/>`;
+ const k=Math.min(1.6,70/P),tl=Math.min(T*k*1.0,l*0.9);
+ s+=arrow(cx,ky,cx-Math.sin(h)*tl,ky-Math.cos(h)*tl,'var(--blue)')+arrow(cx,ky,cx+Math.sin(h)*tl,ky-Math.cos(h)*tl,'var(--blue)');
+ s+=`<rect x="${cx-16}" y="${ky+10}" width="32" height="28" rx="4" fill="var(--mute)"/><line x1="${cx}" y1="${ky}" x2="${cx}" y2="${ky+10}" stroke="var(--ink)" stroke-width="2"/>`;
+ s+=arrow(cx,ky+38,cx,Math.min(H-8,ky+38+P*k*0.6+16),'var(--red)')+`<text x="${cx+12}" y="${Math.min(H-12,ky+60)}" fill="var(--red)">P</text>`;
+ s+=`<text x="${cx-Math.sin(h)*tl-8}" y="${ky-Math.cos(h)*tl+18}" text-anchor="end" fill="var(--blue)">T</text><text x="${cx+Math.sin(h)*tl+8}" y="${ky-Math.cos(h)*tl+18}" fill="var(--blue)">T</text>`;
+ if(a>0)s+=`<text x="${cx}" y="${ky-14}" text-anchor="middle">α</text>`;
+ th.innerHTML=s;
+};
+['tm','ta'].forEach(i=>$(i).addEventListener('input',drawTh));
+const tho=new ResizeObserver(drawTh);tho.observe(th);
+
+/* ---------- equilibrium types ---------- */
+const b1=$('b1'),b2=$('b2'),b3=$('b3');
+const place=(ph1,ph2,x3)=>{
+ b1.setAttribute('cx',60+40*Math.sin(ph1));b1.setAttribute('cy',10+40*Math.cos(ph1));
+ b2.setAttribute('cx',60+58*Math.sin(ph2));b2.setAttribute('cy',78-58*Math.cos(ph2));
+ b3.setAttribute('cx',x3);b3.setAttribute('cy',52);
+};
+place(0,0,40);let anim=0;
+$('push').addEventListener('click',()=>{
+ cancelAnimationFrame(anim);const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduce){place(0,1.2,70);return}
+ const t0=performance.now();
+ const step=now=>{const t=(now-t0)/1000;
+  const p1=.6*Math.exp(-t/1.3)*Math.cos(5*t);
+  const p2=Math.min(1.25,.08*Math.exp(2.4*t));
+  const x3=40+30*(1-Math.exp(-3*t));
+  place(p1,p2,x3);if(t<4)anim=requestAnimationFrame(step);
+ };anim=requestAnimationFrame(step);
+});
+
+/* ---------- quiz ---------- */
+const Q=[
+['5.1','Статика — какой раздел механики?',['Раздел, изучающий виды равновесия и условия, при которых тела находятся в равновесии','Раздел, изучающий ускоренное движение тел','Раздел, изучающий тепловые явления','Раздел, изучающий только вращательное движение'],'Учебник: статика — раздел механики, изучающий виды механического равновесия и условия, при которых тела находятся в равновесии.'],
+['5.1','Что такое равнодействующая сила?',['Одна сила, полностью заменяющая действие нескольких сил','Самая большая сила','Разность двух сил','Только сила тяжести'],'Одна сила, заменяющая действие нескольких сил, приложенных к телу, — равнодействующая.'],
+['5.1','Каким способом находят равнодействующую?',['Геометрическим (векторным) способом','Только сложением модулей сил','Умножением сил','Делением сил'],'Равнодействующую находят геометрическим (векторным) способом, по правилу сложения векторов.'],
+['5.1','Как меняются величина и направление равнодействующей при разложении силы на составляющие?',['Не меняются','Величина растёт','Направление меняется на противоположное','Величина уменьшается вдвое'],'Учебник: при разложении величина и направление равнодействующей не меняются.'],
+['5.1','Что такое пара сил?',['Система двух параллельных сил, равных по модулю и противоположно направленных','Две силы одного направления','Две силы разного модуля','Две равные силы вдоль одной прямой'],'Пара сил — система двух параллельных сил, равных по модулю, но противоположно направленных.'],
+['5.1','Чему равна равнодействующая пары сил?',['Нулю, но возникает вращающий момент','Сумме двух сил','Удвоенному значению одной силы','Нулю, и никакого действия нет'],'Пример с крышкой банки и рулём: равнодействующая равна нулю, но возникает вращающий момент, и тело вращается.'],
+['5.1','Первое условие равновесия:',['ΣF⃗ = 0','ΣM⃗ = 0','M = F·d','F = ma'],'Первое условие (5.1): ΣF⃗ = F⃗₁ + F⃗₂ + … + F⃗ₙ = 0.'],
+['5.1','Второе условие равновесия:',['ΣM⃗ = 0','ΣF⃗ = 0','P = mg','T = {mg|2}'],'Второе условие (5.2): ΣM⃗ = M⃗₁ + M⃗₂ + … + M⃗ₙ = 0.'],
+['5.1','К какому движению относится первое условие равновесия?',['К поступательно движущемуся телу','К телу, вращающемуся вокруг закреплённой оси','Только к падающему телу','Только к жидкости'],'Тело в равновесии, если векторная сумма сил, действующих на поступательно движущееся тело, равна нулю.'],
+['5.1','К какому телу применяется второе условие?',['К телу, вращающемуся вокруг закреплённой оси','Только к поступательно движущемуся телу','Только к газу','Только к упругому телу'],'Векторная сумма моментов сил, действующих на тело, вращающееся вокруг закреплённой оси, должна быть равна нулю.'],
+['5.1','Поворот руля двумя руками — пример чего?',['Пары сил','Безразличного равновесия','Неустойчивого равновесия','Силы трения'],'Рис. 5.4: две руки действуют в противоположных направлениях с равной силой — пара сил.'],
+['5.1','Как направлена равнодействующая F при устойчивом равновесии?',['Возвращает тело в положение равновесия','Удаляет тело от положения равновесия','F равна нулю','Всегда вверх'],'При устойчивом равновесии F направлена так, чтобы вернуть тело в положение равновесия.'],
+['5.1','При неустойчивом равновесии сила F:',['Направлена так, чтобы удалить тело от положения равновесия','Направлена так, чтобы вернуть тело','Равна нулю','Исчезает'],'При неустойчивом равновесии F направлена от положения равновесия.'],
+['5.1','При безразличном равновесии равнодействующая F:',['Равна нулю','Возвращает тело','Удаляет тело','Равна силе тяжести'],'При безразличном равновесии равнодействующая F равна нулю.'],
+['5.1','В каком равновесии шар на дне вогнутой поверхности (ямки)?',['Устойчивое','Неустойчивое','Безразличное','Не в равновесии'],'Если отклонить, шар снова вернётся на дно — устойчивое (рис. 5.5).'],
+['5.1','В каком равновесии шар на вершине выпуклой поверхности?',['Неустойчивое','Устойчивое','Безразличное','Не в равновесии'],'При малейшем отклонении шар скатится — неустойчивое (рис. 5.5).'],
+['5.1','В каком равновесии шар на горизонтальной плоской поверхности?',['Безразличное','Устойчивое','Неустойчивое','Вращательное'],'Куда ни сдвинь шар, он останется в равновесии — безразличное.'],
+['5.1','Что означают кость и сустав в биомеханике?',['Кость — рычаг, сустав — точка опоры','Кость — точка опоры, сустав — рычаг','Оба — пара сил','Кость — пружина, сустав — блок'],'Учебник: каждая подвижная кость — рычаг, а сустав — его точка опоры.'],
+['5.1','Почему груз трудно держать на вытянутой руке?',['В суставе возникает большой вращающий момент','Масса груза увеличивается','Сила тяжести уменьшается','Возникает пара сил'],'Чем дальше груз от тела, тем больше плечо, а значит, и вращающий момент. Ближе к телу держать легче.'],
+['5.1','Балка массой 5 кг закреплена на двух опорах, на концах висят два фонаря по 2 кг (симметрично). Сила на каждую опору?',['45 Н','90 Н','35 Н','50 Н'],'F_A + F_B = Mg + 2mg = 50 + 40 = 90 Н; F_A = F_B = 45 Н.'],
+['5.1','По правилу моментов тело в равновесии, если:',['Момент против часовой стрелки равен моменту по часовой стрелке','Все силы одинаковы','Силы направлены в одну сторону','Тело лёгкое'],'Моменты против и по часовой стрелке равны → сумма всех моментов равна нулю.'],
+['5.2','Что такое плечо силы?',['Кратчайшее расстояние от оси вращения до линии действия силы','Длина силы','Длина тела','Расстояние от оси до конца тела'],'Плечо силы (d) — кратчайшее расстояние от оси вращения до линии действия силы.'],
+['5.2','Формула момента силы:',['M = F·d','M = {F|d}','M = F + d','M = m·g'],'Момент силы — произведение силы на плечо силы (5.3).'],
+['5.2','Единица момента силы в СИ:',['Н·м (ньютон-метр)','Дж (джоуль)','Н/м','Вт'],'Н·м, у этой единицы нет особого названия.'],
+['5.2','Почему дверь трудно открыть возле петель?',['Плечо силы мало, поэтому для того же момента нужна большая сила','Дверь становится тяжелее','Растёт трение','Возникает пара сил'],'M = F·d: если d уменьшается, для того же момента F должна быть больше.'],
+['5.2','Если приложить силу перпендикулярно к середине двери ({d|2}), во сколько раз нужно увеличить силу для того же момента?',['В 2 раза','В 4 раза','Не нужно менять','В 0,5 раза'],'M = F·{d|2}, чтобы момент остался тем же, силу нужно увеличить в 2 раза.'],
+['5.2','Как вычислить момент, если сила приложена под углом θ?',['M = F·d·sin θ','M = F·d·cos θ','M = {F·d|sin θ}','M = F + d·sin θ'],'Дверь вращает только перпендикулярная составляющая силы F·sin θ.'],
+['5.2','Если угол между силой и рычагом уменьшается, момент силы:',['Уменьшается','Увеличивается','Не меняются','Всегда становится равным нулю'],'Учебник: с уменьшением угла уменьшается и момент силы.'],
+['5.2','При каком угле момент при вращении ключом наибольший?',['90°','0°','30°','180°'],'sin 90° = 1, плечо силы наибольшее (рис. 5.15).'],
+['5.2','Каким правилом определяется направление момента силы?',['Правило правой руки (правого винта)','Правило левой руки','Третий закон Ньютона','Закон Архимеда'],'Рис. 5.16: правило правой руки (правого винта).'],
+['5.2','Какая величина момент силы?',['Характеризуется величиной и направлением','Имеет только величину','Не имеет единицы измерения','Имеет только направление'],'Момент силы характеризуется не только величиной, но и направлением (по часовой или против).'],
+['5.2','Формула правила моментов:',['ΣM⁺ = ΣM⁻','ΣF = ma','M = {F|d}','ΣM = F'],'Сумма моментов по часовой стрелке равна сумме моментов против часовой стрелки.'],
+['5.2','Сила F = 20 Н приложена так, что плечо 0,5 м. Момент силы?',['10 Н·м','40 Н·м','20,5 Н·м','0,025 Н·м'],'M = F·d = 20 · 0,5 = 10 Н·м.'],
+['5.2','F = 10 Н, d = 0,4 м, α = 30°. M = ?',['2 Н·м','4 Н·м','3,46 Н·м','0,2 Н·м'],'M = F·d·sin α = 10 · 0,4 · 0,5 = 2 Н·м.'],
+['5.2','Тело массой 2 кг подвешено на двух нитях, угол между нитями 120°. Сила натяжения нити?',['20 Н','10 Н','40 Н','5 Н'],'T = {mg|2·cos 60°} = {20|1} = 20 Н.'],
+['5.2','Если угол между нитями 0°, натяжение нитей тела массой m:',['T = {mg|2}','T = mg','T = 2mg','T → ∞'],'cos 0° = 1 → T = {mg|2}.'],
+['5.2','С ростом угла между нитями сила натяжения:',['Увеличивается','Уменьшается','Не меняются','Становится равной нулю'],'Если угол приближается к 180°, T → ∞: с ростом угла натяжение растёт.'],
+['5.2','Какой момент создаёт сила F ахиллова сухожилия относительно голеностопного сустава?',['По часовой стрелке (отрицательный)','Против часовой стрелки (положительный)','Нулевой момент','Пара сил'],'«А ты знаешь?»: вращающий момент по часовой стрелке (отрицательный).'],
+['5.2','На концы бруска длиной L действуют силы 180 Н и 20 Н. На каком расстоянии от конца с 180 Н поставить опору?',['{L|10}','{L|2}','{L|9}','{9L|10}'],'180·x = 20·(L − x) → 200x = 20L → x = {L|10}.'],
+['5.2','Рычаг в равновесии: F₁ = 6 Н, d₁ = 0,5 м, F₂ = 10 Н. d₂ = ?',['0,3 м','0,83 м','0,5 м','3 м'],'F₁·d₁ = F₂·d₂ → d₂ = {6·0,5|10} = 0,3 м.'],
+['5.2','Что имел в виду Архимед, говоря «Дайте мне точку опоры, и я сдвину Землю»?',['Если плечо достаточно длинное, малой силой можно получить большой момент','Что Земля лёгкая','Что равнодействующая пары сил равна нулю','Что силы тяжести нет'],'M = F·d: при очень большом d малая F даёт большой момент.'],
+['5.1','Центр тяжести — это',['Точка, через которую проходит равнодействующая всех параллельных сил тяжести, действующих на части тела','Самая нижняя точка тела','Ось вращения','Всегда опора в середине тела'],'Центр тяжести впервые определил Архимед (уроки 13–14).'],
+['5.1','Чтобы тело не упало:',['Линия действия силы тяжести должна проходить через площадь опоры','Тело должно быть лёгким','Центр тяжести должен быть высоко','Площадь основания должна быть маленькой'],'Если вертикаль из центра тяжести пересекает площадь опоры — тело не падает.'],
+['5.1','При устойчивом равновесии потенциальная энергия тела:',['Наименьшая (min)','Наибольшая (max)','Постоянная (const)','Всегда равна нулю'],'Устойчивое — min, неустойчивое — max, безразличное — const.'],
+['5.1','Другое название безразличного равновесия:',['Безразличное','Устойчивое','Неустойчивое','Динамическое'],'В презентации называется «талғаусыз» (безразличное) равновесие.'],
+['5.1','Какое тело устойчивее?',['С большой площадью основания и низким центром тяжести','С маленьким основанием и высоким центром тяжести','Лёгкое высокое тело','Тело с центром тяжести вне площади опоры'],'Если площадь основания большая и центр тяжести низко, тело устойчиво.'],
+['5.2','Плечо пары сил h —',['Наименьшее расстояние между линиями действия сил пары','Сумма двух сил','Длина тела','Расстояние до центра тяжести'],'Момент пары M = F·h.'],
+['5.2','Две пары сил эквивалентны, если:',['Их моменты равны','Равны только силы','Равны только плечи','Направления одинаковы'],'Пары с равными моментами действуют на тело одинаково.']
+];
+const qbox=$('qbox');let qs=[],qi=0,qok=0,wrong=[];
+const showBest=()=>{const b=store.get('statika-best');$('best').textContent=b?'Лучший результат: '+b:''};
+const startQuiz=()=>{
+ const set=$('qset').value,n=+$('qn').value;
+ qs=shuffle(Q.filter(q=>set==='all'||q[0]===set)).slice(0,n).map(q=>({s:q[0],q:q[1],ok:q[2][0],a:shuffle(q[2]),e:q[3]}));
+ qi=0;qok=0;wrong=[];renderQ();
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const renderQ=()=>{
+ if(qi>=qs.length){
+  const pct=Math.round(qok/qs.length*100);const prev=store.get('statika-best');
+  if(!prev||pct>parseInt(prev))store.set('statika-best',pct+'%');showBest();
+  qbox.innerHTML=`<p class="qq">Результат: ${qok} / ${qs.length} (${pct}%)</p><p>${pct>=85?'Отлично! Ты готов к СОР.':pct>=60?'Хорошо, но пересмотри ошибки.':'Перечитай конспект и пройди тест ещё раз.'}</p>`+
+  (wrong.length?'<h3>Ошибки</h3>'+wrong.map(w=>`<div class="expl" style="margin-bottom:8px"><b>${FR(w.q)}</b><br>Правильный ответ: ${FR(w.ok)}<br><span style="color:var(--mute)">${FR(w.e)}</span></div>`).join(''):'')+
+  `<div class="row" style="margin-top:14px">${wrong.length?'<button class="btn" id="qwrong">Пройти ошибки заново</button>':''}<button class="btn ${wrong.length?'ghost':''}" id="qagain">Начать заново</button></div>`;
+  $('qagain').addEventListener('click',startQuiz);
+  if(wrong.length)$('qwrong').addEventListener('click',()=>{qs=shuffle(wrong).map(q=>({...q,a:shuffle(q.a)}));qi=0;qok=0;wrong=[];qbox.dataset.lock='0';renderQ()});return;
+ }
+ const q=qs[qi];
+ qbox.innerHTML=`<div class="qtop"><span>Вопрос ${qi+1} / ${qs.length} · тема ${q.s}</span><span>Верно: ${qok}</span></div><div class="bar"><i style="width:${qi/qs.length*100}%"></i></div><p class="qq">${FR(q.q)}</p><div class="opts">${q.a.map((a,i)=>`<button class="opt" data-i="${i}">${FR(a)}</button>`).join('')}</div><div id="qex"></div>`;
+ qbox.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
+  if(qbox.dataset.lock==='1')return;qbox.dataset.lock='1';
+  const chosen=q.a[+b.dataset.i],right=chosen===q.ok;
+  if(right)qok++;else wrong.push(q);
+  qbox.querySelectorAll('.opt').forEach(o=>{const t=q.a[+o.dataset.i];if(t===q.ok)o.classList.add('ok');else if(o===b)o.classList.add('no')});
+  $('qex').innerHTML=`<div class="expl"><b style="color:${right?'var(--ok)':'var(--bad)'}">${right?'Верно!':'Неверно.'}</b> ${FR(q.e)}</div><div class="row" style="margin-top:12px"><button class="btn" id="qnext">${qi+1<qs.length?'Следующий вопрос':'Посмотреть результат'}</button></div>`;
+  $('qnext').addEventListener('click',()=>{qi++;qbox.dataset.lock='0';renderQ()});$('qnext').focus();
+ }));
+};
+$('qstart').addEventListener('click',()=>{qbox.dataset.lock='0';startQuiz()});
+showBest();qbox.dataset.lock='0';startQuiz();
+
+/* ---------- mock SOR ---------- */
+let sorTasks=[],sorTimer=0,sorLeft=0,sorDone=false;
+const ballSvg=t=>t==='bowl'?'<path d="M20 10 A60 60 0 0 0 140 10" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="80" cy="60" r="9" fill="var(--blue)"/>':t==='dome'?'<path d="M20 88 A60 60 0 0 1 140 88" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="80" cy="17" r="9" fill="var(--blue)"/>':'<line x1="10" y1="70" x2="150" y2="70" stroke="currentColor" stroke-width="4"/><circle cx="80" cy="59" r="9" fill="var(--blue)"/>';
+const mkSor=()=>{
+ const F=pick([20,25,40,50]),d=pick([.2,.4,.5,.6]);
+ const F6=pick([10,20,40,60]),d6=pick([.2,.3,.5]);
+ let F1,d1,F2,d2;do{F1=ri(2,30);d1=ri(1,10)/10;F2=ri(2,30);d2=F1*d1/F2}while(Math.abs(d2*100-Math.round(d2*100))>1e-6||d2>1.5||F1===F2);
+ const Mb=ri(2,12),mb=ri(1,5),mT=ri(1,8),L=pick([1,2,4,5]),[Fa,Fb]=pick([[180,20],[90,10],[40,10],[30,20],[60,40],[150,50]]),x=Fb*L/(Fa+Fb);
+ const bt=pick(['bowl','dome','flat']),bAns={bowl:'Устойчивое',dome:'Неустойчивое',flat:'Безразличное'}[bt];
+ const tf=shuffle([['Равнодействующая пары сил равна нулю.',true],['Единица момента силы в СИ — джоуль.',false],['Если угол между силой и рычагом уменьшается, момент силы уменьшается.',true],['При безразличном равновесии сила F возвращает тело в положение равновесия.',false],['Плечо силы — кратчайшее расстояние от оси вращения до линии действия силы.',true],['Первое условие равновесия: ΣM = 0.',false]]).slice(0,4);
+ return [
+ {pts:1,type:'mc',q:'Пара сил — это',ok:'система двух параллельных сил, равных по модулю и противоположно направленных',opts:['система двух параллельных сил, равных по модулю и противоположно направленных','две параллельные силы одного направления','две силы вдоль одной прямой','две силы разного модуля'],s:'Пара сил — система двух параллельных сил, равных по модулю, но противоположно направленных.'},
+ {pts:1,type:'mc',q:'В каком равновесии находится шар на рисунке?',pic:ballSvg(bt),ok:bAns,opts:['Устойчивое','Неустойчивое','Безразличное'],s:'Шар в ямке — устойчивое, на вершине — неустойчивое, на плоскости — безразличное (рис. 5.5).'},
+ {pts:2,type:'match',q:'Сопоставь вид равновесия с описанием равнодействующей F.',rows:['Устойчивое','Неустойчивое','Безразличное'],ch:['F направлена так, чтобы вернуть тело в положение равновесия','F направлена так, чтобы удалить тело от положения равновесия','F равна нулю'],s:'Устойчивое — возвращает; неустойчивое — удаляет; безразличное — F = 0. (3 верно — 2 балла, 2 верно — 1 балл)'},
+ {pts:2,type:'tf',q:'Утверждения верны (В) или неверны (Н)? (каждое 0,5 балла)',items:tf,s:'Неверные утверждения: единица — Н·м (не джоуль); при безразличном F = 0; первое условие — ΣF = 0.'},
+ {pts:1,type:'mc',q:'Укажи второе условие равновесия.',ok:'ΣM⃗ = 0',opts:['ΣM⃗ = 0','ΣF⃗ = 0','M = F·d','P = mg'],s:'Второе условие: сумма моментов сил, действующих на тело, вращающееся вокруг закреплённой оси, равна нулю, ΣM⃗ = 0.'},
+ {pts:2,type:'num',q:`К ключу на расстоянии d = ${fmt(d)} м от оси перпендикулярно приложена сила F = ${F} Н. Вычисли момент силы.`,a:F*d,u:'Н·м',s:`M = F·d = ${F} · ${fmt(d)} = ${fmt(F*d)} Н·м`},
+ {pts:2,type:'num',q:`К ручке двери на расстоянии d = ${fmt(d6)} м от оси приложена сила F = ${F6} Н под углом 30°. Найди момент силы. (sin 30° = 0,5)`,a:F6*d6*.5,u:'Н·м',s:`M = F·d·sin α = ${F6} · ${fmt(d6)} · 0,5 = ${fmt(F6*d6*.5)} Н·м`},
+ {pts:3,type:'num',q:`Рычаг в равновесии. Слева на расстоянии d₁ = ${fmt(d1)} м приложена сила F₁ = ${F1} Н. Справа действует сила F₂ = ${F2} Н. Чему равно правое плечо d₂?`,a:d2,u:'м',s:`Правило моментов: F₁·d₁ = F₂·d₂ → d₂ = {F₁·d₁|F₂} = {${F1}·${fmt(d1)}|${F2}} = ${fmt(d2)} м`},
+ {pts:3,type:'num',q:`Балка массой ${Mb} кг симметрично закреплена на двух опорах. На её концах висят два фонаря массой по ${mb} кг. Найди силу, действующую на каждую опору.`,a:(Mb+2*mb)*5,u:'Н',s:`Условие равновесия: F_A + F_B = Mg + 2mg = ${Mb*10} + ${2*mb*10} = ${(Mb+2*mb)*10} Н. По симметрии F_A = F_B = {${(Mb+2*mb)*10}|2} = ${(Mb+2*mb)*5} Н`},
+ {pts:2,type:'num',q:`Тело массой ${mT} кг подвешено на двух одинаковых нитях, угол между нитями 120°. Найди силу натяжения каждой нити. (cos 60° = 0,5)`,a:mT*10,u:'Н',s:`T = {mg|2·cos{α|2}} = {${mT*10}|2·cos 60°} = {${mT*10}|2·0,5} = ${mT*10} Н`},
+ {pts:3,type:'num',q:`На концы лёгкого бруска длиной ${L} м действуют силы ${Fa} Н и ${Fb} Н (вниз). На каком расстоянии от конца с силой ${Fa} Н нужно поставить опору, чтобы брусок был в равновесии?`,a:x,u:'м',s:`Правило моментов: ${Fa}·x = ${Fb}·(${L} − x) → x = {${Fb}·${L}|${Fa} + ${Fb}} = ${fmt(x)} м`},
+ {pts:2,type:'open',q:'Почему дверь труднее открыть возле петель, чем за ручку? Объясни через момент силы.',desc:['Показывает, что возле петель плечо силы (d) мало','Объясняет по M = F·d: при малом d для того же момента F должна быть большой'],s:'Образец ответа: чтобы повернуть дверь, нужен определённый момент силы M = F·d. Возле петель плечо d мало, поэтому для того же момента силу нужно увеличить. У ручки d большое, поэтому хватает меньшей силы.'}
+ ].map((t,i)=>({...t,i,opts:t.opts?shuffle(t.opts):t.opts}));
+};
+const tick1=()=>{sorLeft--;const m=Math.max(0,sorLeft);$('sorTime').textContent=String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');if(sorLeft<=0){clearInterval(sorTimer);$('sorTime').textContent='Время вышло';gradeSor()}};
+const startSor=()=>{
+ sorTasks=mkSor();sorDone=false;clearInterval(sorTimer);sorLeft=25*60;
+ const total=sorTasks.reduce((a,t)=>a+t.pts,0);
+ $('sorForm').innerHTML=sorTasks.map(t=>{let b='';const n='s'+t.i;
+  if(t.type==='mc')b=(t.pic?`<svg class="ballpic" viewBox="0 0 160 90" aria-label="Шар">${t.pic}</svg>`:'')+t.opts.map(o=>`<label class="ch"><input type="radio" name="${n}" value="${esc(o)}">${FR(o)}</label>`).join('');
+  if(t.type==='match')b=t.rows.map((r,j)=>`<div class="mt"><b>${r}</b><select id="${n}-${j}" aria-label="${r}"><option value="">— выбери —</option>${shuffle(t.ch.map((c,k)=>[c,k])).map(([c,k])=>`<option value="${k}">${c}</option>`).join('')}</select></div>`).join('');
+  if(t.type==='tf')b=t.items.map((it,j)=>`<div class="tf"><span>${FR(it[0])}</span><label><input type="radio" name="${n}-${j}" value="1">В</label><label><input type="radio" name="${n}-${j}" value="0">Н</label></div>`).join('');
+  if(t.type==='num')b=`<div class="row"><input type="number" step="any" inputmode="decimal" id="${n}" aria-label="Ответ"><b>${t.u}</b></div>`;
+  if(t.type==='open')b=`<textarea id="${n}" placeholder="Напиши ответ здесь"></textarea>`;
+  return `<div class="task" id="tk${t.i}"><div class="thead"><b>${t.i+1}-е задание</b><span>${t.pts} балл</span></div><p>${FR(t.q)}</p>${b}<div class="tres" id="tr${t.i}"></div></div>`}).join('')+
+  `<div class="row" style="margin-top:14px"><button class="btn" type="submit" id="sorSubmit">Сдать</button><button class="btn ghost" type="button" id="sorNew">Новый вариант</button></div><div id="sorSum" class="task" hidden></div>`;
+ $('sorForm').hidden=false;$('sorIntro').hidden=true;$('sorBar').hidden=false;$('sorScore').textContent='Всего: '+total+' балл';$('sorTime').textContent='25:00';
+ $('sorNew').addEventListener('click',()=>{startSor();window.scrollTo(0,0)});
+ sorTimer=setInterval(tick1,1000);
+};
+const sorTotal=()=>{let got=0,max=0;sorTasks.forEach(t=>{max+=t.pts;got+=t.got||0});
+ const pct=Math.round(got/max*100),lvl=pct>=85?'Высокий уровень':pct>=50?'Средний уровень':'Низкий уровень';
+ $('sorScore').textContent=`Результат: ${fmt(got)} / ${max} балл (${pct}%)`;
+ const prevB=parseFloat(store.get('statika-sor-best')||'-1');if(got>prevB)store.set('statika-sor-best',String(got));const bestNow=Math.max(got,prevB);
+ const sm=$('sorSum');sm.hidden=false;sm.innerHTML=`<div class="thead"><b>Результат: ${fmt(got)} / ${max} балл (${pct}%)</b><span>${lvl} · лучший: ${fmt(bestNow)} / ${max}</span></div><p>${pct>=85?'Отлично! Ты готов к СОР.':pct>=50?'Неплохо. Посмотри решения ошибочных заданий и повтори конспект.':'Перечитай конспект, потренируйся на тренажёрах и пройди новый вариант.'} Баллы за открытый вопрос поставь сам, отметив дескрипторы ниже.</p>`;};
+const gradeSor=()=>{
+ if(sorDone)return;sorDone=true;clearInterval(sorTimer);
+ const used=25*60-Math.max(0,sorLeft);
+ sorTasks.forEach(t=>{const n='s'+t.i;let got=0,extra='';
+  if(t.type==='mc'){const c=document.querySelector(`input[name="${n}"]:checked`);got=c&&c.value===t.ok?t.pts:0;extra='Правильный ответ: '+FR(t.ok)+'. '}
+  if(t.type==='match'){const k=t.rows.filter((r,j)=>$(n+'-'+j).value===String(j)).length;got=k===3?2:k===2?1:0}
+  if(t.type==='tf'){const k=t.items.filter((it,j)=>{const c=document.querySelector(`input[name="${n}-${j}"]:checked`);return c&&(c.value==='1')===it[1]}).length;got=k*.5;extra='Верно: '+t.items.map(it=>it[1]?'В':'Н').join(', ')+'. '}
+  if(t.type==='num'){const v=parseFloat(String($(n).value).replace(',','.'));got=!isNaN(v)&&Math.abs(v-t.a)<=Math.max(.011,Math.abs(t.a)*.01)?t.pts:0;extra='Ответ: '+fmt(t.a)+' '+t.u+'. '}
+  t.got=got;
+  const el=$('tk'+t.i);el.classList.add(t.type==='open'?'part':got===t.pts?'good':got>0?'part':'bad');
+  el.querySelectorAll('input,select,textarea').forEach(x=>x.disabled=true);
+  $('tr'+t.i).innerHTML=t.type==='open'?`<div class="expl">${FR(t.s)}</div><div class="desc"><p style="margin:10px 0 4px"><b>Дескрипторы (оцени сам):</b></p>${t.desc.map((d,j)=>`<label><input type="checkbox" data-t="${t.i}">${d} — 1 балл</label>`).join('')}</div>`:
+   `<div class="expl"><b style="color:${got===t.pts?'var(--ok)':got>0?'#b88a00':'var(--bad)'}">${fmt(got)} / ${t.pts} балл.</b> ${extra}<br>Решение: ${FR(t.s)}</div>`;
+ });
+ document.querySelectorAll('.desc input').forEach(c=>c.addEventListener('change',()=>{const t=sorTasks[+c.dataset.t];t.got=document.querySelectorAll(`.desc input[data-t="${t.i}"]:checked`).length;sorTotal()}));
+ $('sorSubmit').disabled=true;sorTotal();
+ if(sorLeft>0)$('sorTime').textContent=Math.floor(used/60)+' мин '+used%60+' с затрачено';
+ $('sorSum').scrollIntoView({block:'center'});
+};
+$('sorStart').addEventListener('click',startSor);
+{const b=store.get('statika-sor-best');if(b){const p=document.createElement('p');p.className='lead';p.textContent='Твой лучший результат: '+b.replace('.',',')+' / 24 балла';$('sorIntro').appendChild(p)}}
+$('sorForm').addEventListener('submit',e=>{e.preventDefault();gradeSor()});
+
+/* ---------- generator ---------- */
+const sinT={30:.5,90:1,150:.5};
+const G=[
+()=>{const F=pick([5,8,10,12,15,20,25,40,50]),d=pick([.1,.2,.3,.4,.5,.6,.8,1.2,1.5]);return{t:'Момент силы',q:`Сила F = ${F} Н приложена перпендикулярно, плечо d = ${fmt(d)} м. Найди момент силы.`,a:F*d,u:'Н·м',s:`M = F·d = ${F} · ${fmt(d)} = ${fmt(F*d)} Н·м`}},
+()=>{const F=pick([10,20,40,50,60]),d=pick([.2,.3,.4,.5]),a=pick([30,90,150]);return{t:'Сила под углом',q:`К ключу на расстоянии d = ${fmt(d)} м от оси приложена сила F = ${F} Н под углом α = ${a}°. Чему равен момент силы? (sin 30° = sin 150° = 0,5)`,a:F*d*sinT[a],u:'Н·м',s:`M = F·d·sin α = ${F} · ${fmt(d)} · ${fmt(sinT[a])} = ${fmt(F*d*sinT[a])} Н·м`}},
+()=>{let F1,d1,F2,d2;do{F1=ri(2,30);d1=ri(1,10)/10;F2=ri(2,30);d2=F1*d1/F2}while(Math.abs(d2*100-Math.round(d2*100))>1e-6||d2>1.5||F1===F2);return{t:'Правило моментов',q:`Рычаг в равновесии. Слева F₁ = ${F1} Н, плечо d₁ = ${fmt(d1)} м. Справа F₂ = ${F2} Н. Каково правое плечо d₂?`,a:d2,u:'м',s:`F₁·d₁ = F₂·d₂ → d₂ = {F₁·d₁|F₂} = {${F1}·${fmt(d1)}|${F2}} = ${fmt(d2)} м`}},
+()=>{let F1,d1,d2,F2;do{F1=ri(2,40);d1=ri(1,10)/10;d2=ri(1,10)/10;F2=F1*d1/d2}while(Math.abs(F2*100-Math.round(F2*100))>1e-6||d1===d2);return{t:'Правило моментов',q:`Слева на рычаг действует сила F₁ = ${F1} Н с плечом d₁ = ${fmt(d1)} м. Справа плечо d₂ = ${fmt(d2)} м. Какой должна быть F₂ для равновесия?`,a:F2,u:'Н',s:`F₁·d₁ = F₂·d₂ → F₂ = {F₁·d₁|d₂} = {${F1}·${fmt(d1)}|${fmt(d2)}} = ${fmt(F2)} Н`}},
+()=>{const m=ri(1,10),a=pick([0,120]),T=a?m*10:m*5;return{t:'Тело на двух нитях',q:`Тело массой ${m} кг подвешено на двух одинаковых нитях, угол между нитями ${a}°. Найди силу натяжения каждой нити.`,a:T,u:'Н',s:`T = {mg|2·cos{α|2}} = {${m*10}|2·cos ${a/2}°} = {${m*10}|${fmt(2*(a?.5:1))}} = ${fmt(T)} Н`}},
+()=>{const M=ri(2,20),m=ri(1,6),F=(M+2*m)*5;return{t:'Опоры балки',q:`Балка массой ${M} кг симметрично закреплена на двух опорах, на её концах висят фонари массой по ${m} кг. Какая сила действует на каждую опору?`,a:F,u:'Н',s:`F_A + F_B = Mg + 2mg = ${M*10} + ${2*m*10} = ${(M+2*m)*10} Н. Симметрия: F_A = F_B = {${(M+2*m)*10}|2} = ${fmt(F)} Н`}},
+()=>{const L=pick([1,2,3,4,5]);let F1,F2;do{F1=pick([20,30,40,60,80,90,100,120,150,180]);F2=pick([10,20,30,40,50,60])}while(F1===F2||Math.abs((F2*L/(F1+F2))*100-Math.round(F2*L/(F1+F2)*100))>1e-6);const x=F2*L/(F1+F2);return{t:'Точка опоры',q:`На концы лёгкого бруска длиной ${L} м действуют силы ${F1} Н и ${F2} Н (вниз). На каком расстоянии от стороны с ${F1} Н поставить опору для равновесия?`,a:x,u:'м',s:`${F1}·x = ${F2}·(${L} − x) → x = {${F2}·${L}|${F1} + ${F2}} = ${fmt(x)} м`}}
+];
+let cur=null,gok=0,gall=0;
+const nextG=()=>{cur=pick(G)();$('gtag').textContent=cur.t;$('gq').textContent=cur.q;$('gunit').textContent=cur.u;$('ga').value='';$('gres').style.display='none'};
+const checkG=()=>{
+ const v=parseFloat(String($('ga').value).replace(',','.'));if(isNaN(v))return;
+ const ok=Math.abs(v-cur.a)<=Math.max(.011,Math.abs(cur.a)*.01);gall++;if(ok)gok++;
+ $('gscore').textContent=`Верно: ${gok} / ${gall}`;
+ const r=$('gres');r.style.display='block';r.innerHTML=`<b style="color:${ok?'var(--ok)':'var(--bad)'}">${ok?'Верно!':'Неверно. Ответ: '+esc(fmt(cur.a)+' '+cur.u)}</b><br>Решение: ${FR(cur.s)}`;
+};
+$('gcheck').addEventListener('click',checkG);$('gnext').addEventListener('click',nextG);
+$('ga').addEventListener('keydown',e=>{if(e.key==='Enter')checkG()});
+nextG();
+
+/* ---------- textbook questions ---------- */
+const B=[
+['5.1, №1 (стр. 88)','В центрифуге (рис. 5.7) по обе стороны плеча закреплены грузы одинаковой массы. Будут ли одинаковы расстояния грузов от оси и отношение плеч?','Так как массы одинаковы, для выполнения правила моментов (m·g·d₁ = m·g·d₂) плечи должны быть равны: d₁ = d₂. Значит, грузы находятся на одинаковом расстоянии от оси, отношение плеч 1 : 1.'],
+['5.1, №6 (стр. 89)','Как направлены силы при откручивании крышки бутылки?','Пальцы действуют на крышку параллельными силами, равными по модулю и противоположно направленными, — это пара сил. Равнодействующая равна нулю, но вращающий момент поворачивает крышку вокруг оси.'],
+['5.1, №7 (стр. 89) и закрепление главы №8','На оба конца бруска длиной L действуют силы 180 Н и 20 Н. Где поставить опору для равновесия?','Опора только у конца не даст равновесия. Правило моментов: 180·x = 20·(L − x) → 200x = 20L → x = {L|10}. Опору нужно поставить на расстоянии {L|10} от конца, где действует 180 Н.'],
+['5.1, №5 (стр. 89)','Почему мы не можем долго стоять на руках, как на ногах?','По разделу «Это интересно!»: кость — рычаг, сустав — точка опоры. Площадь стопы как площадь опоры удерживает тело устойчиво; при стойке на руках на суставы действуют большие вращающие моменты, поэтому мышцы быстро устают.'],
+['5.2, №1 (стр. 93)','Как поднять тяжёлый ящик: длинным шестом-рычагом или верёвкой с блоком? Связь длины плеча и момента силы.','M = F·d. Чем длиннее плечо, тем меньше силы нужно для того же момента. Поэтому рычаг с длинным плечом даёт выигрыш в силе.'],
+['5.2, №2 (стр. 93)','Доска длиной L и массой m положена концами на две опоры. С какой силой она давит на опору?','Сила тяжести доски mg приложена к её середине, опоры симметричны. Первое условие: F₁ + F₂ = mg, по симметрии F₁ = F₂ = {mg|2}.'],
+['5.2, №6 (стр. 93)','К концам стержня массой 2 кг и длиной 1 м приложены силы 30 Н и 50 Н. Где установить ось вращения?','Считаем обе силы направленными вниз. Сила тяжести стержня 20 Н приложена к середине (0,5 м). Если ось на расстоянии x от конца с 30 Н: 30·x + 20·(x − 0,5) = 50·(1 − x) → 100x = 60 → x = 0,6 м. То есть 0,6 м от конца с 30 Н (0,4 м от конца с 50 Н).'],
+['5.2, №7 (стр. 93)','Концы стержня массой m и длиной L подвешены на пружинах с жёсткостями 1:2. Куда поставить груз массой M, чтобы стержень был горизонтален?','Пружины должны растянуться одинаково → силы 1:2. Первое условие: F₁ + F₂ = (m+M)g, тогда F₂ = {2(m+M)g|3}. Моменты относительно конца со слабой пружиной: F₂·L = mg·{L|2} + Mg·x → x = {L(m + 4M)|6M}от конца со слабой пружиной. (Груз ближе к жёсткой пружине.)'],
+['Закрепление главы №2','Что имел в виду Архимед: «Найду точку опоры — сдвину Землю с места»?','Правило рычага: M = F·d. Если плечо достаточно длинное, малой силой можно получить очень большой момент.'],
+['Закрепление главы №4','Корабль тянут двумя взаимно перпендикулярными канатами с силой по 120 Н. Определи силу сопротивления воды.','Находим равнодействующую векторным способом: для перпендикулярных сил R = √(120² + 120²) = 120√2 ≈ 170 Н. Если корабль движется равномерно (в равновесии), ΣF = 0, значит, сила сопротивления ≈ 170 Н и направлена против равнодействующей.'],
+['Закрепление главы №1','Зачем нужно определять центр масс тела?','Считается, что сила тяжести приложена к центру масс тела. Не зная его, нельзя определить плечо силы тяжести, а значит, её момент и вид равновесия.']
+];
+$('bookList').innerHTML=B.map(b=>`<details><summary><span class="tag">${esc(b[0])}</span>${FR(b[1])}</summary><div class="sol"><p>${FR(b[2])}</p></div></details>`).join('');
+
+/* ---------- flashcards ---------- */
+const C=[
+['Статика','Раздел механики, изучающий виды равновесия и условия, при которых тела находятся в равновесии.'],
+['Равнодействующая сила','Одна сила, полностью заменяющая действие нескольких сил.'],
+['Пара сил','Система двух параллельных сил, равных по модулю и противоположно направленных. Равнодействующая ноль, но тело вращается.'],
+['1-е условие','ΣF⃗ = 0 — векторная сумма всех сил равна нулю.'],
+['2-е условие','ΣM⃗ = 0 — сумма всех моментов сил равна нулю.'],
+['Устойчивое равновесие','F направлена так, чтобы вернуть тело в положение равновесия (шар в ямке).'],
+['Неустойчивое равновесие','F направлена так, чтобы удалить тело от положения равновесия (шар на вершине).'],
+['Безразличное равновесие','Равнодействующая F равна нулю (шар на плоскости).'],
+['Плечо силы d','Кратчайшее расстояние от оси вращения до линии действия силы.'],
+['Момент силы','M = F·d, единица Н·м (особого названия нет).'],
+['Сила под углом','M = F·d·sin α; вращает только перпендикулярная составляющая F·sin α.'],
+['Правило моментов','ΣM⁺ = ΣM⁻: моменты по часовой и против часовой стрелки равны.'],
+['Правило правой руки','Определяет направление момента силы (правило правого винта).'],
+['Связь','Тело, ограничивающее свободное движение другого тела: нить, пружина, ось и т. д.'],
+['Биомеханика','Кость — рычаг, сустав — точка опоры.'],
+['Натяжение двух нитей','T = {mg|2·cos{α|2}}; если угол растёт, T растёт.']
+];
+$('cardGrid').innerHTML=C.map(c=>`<button class="card" aria-expanded="false"><b>${esc(c[0])}</b><span class="back">${FR(c[1])}</span><span class="hint">Нажми, чтобы увидеть определение</span></button>`).join('');
+const cards=[...document.querySelectorAll('.card')];
+cards.forEach(c=>c.addEventListener('click',()=>{c.classList.toggle('open');c.setAttribute('aria-expanded',c.classList.contains('open'))}));
+$('cOpen').addEventListener('click',()=>cards.forEach(c=>{c.classList.add('open');c.setAttribute('aria-expanded','true')}));
+$('cClose').addEventListener('click',()=>cards.forEach(c=>{c.classList.remove('open');c.setAttribute('aria-expanded','false')}));
+
+{
+/* ---------- DYNAMICS: lift ---------- */
+const lift=$('lift');
+const drawLift=()=>{
+ const m=+$('lm').value,a=+$('la').value,d=$('ld').value,ae=d==='none'?0:a;
+ $('lmo').textContent=m+' кг';$('lao').textContent=fmt(a)+' м/с²';$('la').disabled=d==='none';
+ const P=d==='up'?m*(10+ae):d==='down'?m*(10-ae):m*10,mg=m*10;
+ $('lp').textContent=fmt(P)+' Н';$('lmg').textContent=mg+' Н';
+ const v=$('lv2');
+ if(d==='none'||ae===0){v.textContent='Вес не меняется: P = mg';v.style.color='var(--ink)';$('lf').textContent='a = 0 → P = mg = '+m+'·10 = '+mg+' Н'}
+ else if(d==='up'){v.textContent='Перегрузка: вес вырос в '+fmt(P/mg)+' раз';v.style.color='var(--red)';$('lf').textContent='P = m(g + a) = '+m+'·(10 + '+fmt(a)+') = '+fmt(P)+' Н'}
+ else{v.textContent=P===0?'Невесомость: P = 0 (a = g)':'Вес уменьшился';v.style.color=P===0?'var(--blue)':'var(--ink)';$('lf').textContent='P = m(g − a) = '+m+'·(10 − '+fmt(a)+') = '+fmt(P)+' Н'}
+ const W=lift.clientWidth,H=lift.clientHeight,cw=Math.min(170,W*0.42),ch=Math.min(230,H-70),cx=W*0.42,top=(H-ch)/2+10;if(!W||!H)return;
+ let s=`<line x1="${cx-cw/2-14}" y1="0" x2="${cx-cw/2-14}" y2="${H}" stroke="var(--line)" stroke-width="4"/><line x1="${cx+cw/2+14}" y1="0" x2="${cx+cw/2+14}" y2="${H}" stroke="var(--line)" stroke-width="4"/><line x1="${cx}" y1="0" x2="${cx}" y2="${top}" stroke="var(--ink)" stroke-width="2"/>`;
+ s+=`<rect x="${cx-cw/2}" y="${top}" width="${cw}" height="${ch}" rx="8" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>`;
+ const fy=top+ch-14,sw=cw*0.62;
+ s+=`<rect x="${cx-sw/2}" y="${fy-12}" width="${sw}" height="12" rx="3" fill="var(--mute)"/><rect x="${cx-26}" y="${fy-9}" width="52" height="7" rx="2" fill="var(--bg)"/>`;
+ const sq=Math.max(0.25,Math.min(1.6,P/mg||0)),bh=Math.min(ch*0.55,110),hx=cx,by=fy-12;
+ const fl=P===0?18:0;
+ s+=`<g transform="translate(0,${-fl})"><circle cx="${hx}" cy="${by-bh-16}" r="14" fill="var(--blue)"/><rect x="${hx-16}" y="${by-bh}" width="32" height="${bh*0.6}" rx="8" fill="var(--blue)"/><rect x="${hx-14}" y="${by-bh*0.42}" width="11" height="${bh*0.42}" rx="4" fill="var(--blue)"/><rect x="${hx+3}" y="${by-bh*0.42}" width="11" height="${bh*0.42}" rx="4" fill="var(--blue)"/></g>`;
+ s+=`<text x="${cx}" y="${fy+2}" text-anchor="middle" style="font-size:12px">${fmt(P)} Н</text>`;
+ const ax=cx+cw/2+40;
+ if(d!=='none'&&ae>0){const L=20+ae*7;s+=arrow(ax,top+ch/2+(d==='up'?L/2:-L/2),ax,top+ch/2+(d==='up'?-L/2:L/2),'var(--red)',4)+`<text x="${ax+10}" y="${top+ch/2+5}" fill="var(--red)">a</text>`}
+ else s+=`<text x="${ax-6}" y="${top+ch/2+5}">a = 0</text>`;
+ const pl=Math.min(70,14+P/18);s+=arrow(cx-cw/2-36,by,cx-cw/2-36,by+pl,'var(--ink)',3)+`<text x="${cx-cw/2-44}" y="${by+pl/2+4}" text-anchor="end">P</text>`;
+ lift.innerHTML=s;
+};
+['lm','la'].forEach(i=>$(i).addEventListener('input',drawLift));$('ld').addEventListener('change',drawLift);
+const lio=new ResizeObserver(drawLift);lio.observe(lift);
+
+/* ---------- DYNAMICS: spring ---------- */
+const spr=$('spr');
+const zig=(x,y1,y2,w)=>{const n=12,h=(y2-y1-16)/n;let p=`M${x} ${y1} L${x} ${y1+8}`;for(let i=0;i<n;i++)p+=` L${x+(i%2?-w:w)} ${y1+8+h*(i+.5)}`;p+=` L${x} ${y2-8} L${x} ${y2}`;return `<path d="${p}" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round"/>`};
+const drawSpr=()=>{
+ const k=+$('sk').value,m=+$('sm').value,c=$('sc2').value,ke=c==='p'?2*k:c==='s'?k/2:k,F=m*10,dx=F/ke;
+ $('sko').textContent=k+' Н/м';$('smo').textContent=fmt(m)+' кг';$('sko2').textContent=fmt(ke)+' Н/м';$('sf').textContent=fmt(F)+' Н';$('sx').textContent=fmt(dx*100)+' см';
+ $('sfm').textContent=(c==='p'?'Параллельно: k = k₁ + k₂ = '+fmt(ke)+' Н/м. ':c==='s'?'Последовательно: 1/k = 1/k₁ + 1/k₂ → k = '+fmt(ke)+' Н/м. ':'')+'Δx = F/k = '+fmt(F)+' / '+fmt(ke)+' = '+fmt(dx)+' м';
+ const W=spr.clientWidth,H=spr.clientHeight,cx=W*0.45,top=16,L0=c==='s'?110:80,sc=(H-top-L0-80)/0.8,ext=Math.min(dx,0.8)*sc,end=top+L0+ext;if(!W||!H)return;
+ let s=`<rect x="${cx-90}" y="0" width="180" height="${top}" fill="var(--mute)"/>`;
+ if(c==='p'){s+=zig(cx-28,top,end,12)+zig(cx+28,top,end,12)+`<line x1="${cx-40}" y1="${end}" x2="${cx+40}" y2="${end}" stroke="var(--ink)" stroke-width="3"/>`}
+ else if(c==='s'){const mid=top+(end-top)/2;s+=zig(cx,top,mid,12)+`<circle cx="${cx}" cy="${mid}" r="4" fill="var(--ink)"/>`+zig(cx,mid,end,12)}
+ else s+=zig(cx,top,end,12);
+ const bw=30+m*16;s+=`<rect x="${cx-bw/2}" y="${end}" width="${bw}" height="${bw*0.8}" rx="4" fill="var(--ink)" opacity=".85"/>`;
+ s+=arrow(cx+bw/2+16,end+bw*0.4,cx+bw/2+16,end+bw*0.4+Math.min(60,16+F*2),'var(--red)',3)+`<text x="${cx+bw/2+24}" y="${end+bw*0.4+24}" fill="var(--red)">mg</text>`;
+ const rx=W*0.82,l0y=top+L0;
+ s+=`<line x1="${rx}" y1="${l0y}" x2="${rx}" y2="${end}" stroke="var(--red)" stroke-width="3"/><line x1="${rx-10}" y1="${l0y}" x2="${cx+50}" y2="${l0y}" stroke="var(--mute)" stroke-dasharray="4 4"/><line x1="${rx-10}" y1="${end}" x2="${rx+10}" y2="${end}" stroke="var(--red)" stroke-width="2"/><text x="${rx+8}" y="${(l0y+end)/2+5}" fill="var(--red)">Δx</text>`;
+ spr.innerHTML=s;
+};
+['sk','sm'].forEach(i=>$(i).addEventListener('input',drawSpr));$('sc2').addEventListener('change',drawSpr);
+const spo=new ResizeObserver(drawSpr);spo.observe(spr);
+
+/* ---------- generic quiz ---------- */
+const makeQuiz=(p,DATA,key,TL)=>{
+ const box=$(p+'qbox');let qs=[],qi=0,qok=0,wrong=[],lock=false;
+ const best=()=>{const b=store.get(key);$(p+'best').textContent=b?'Лучший результат: '+b:''};
+ const render=()=>{
+  if(qi>=qs.length){const pct=Math.round(qok/qs.length*100),prev=store.get(key);if(!prev||pct>parseInt(prev))store.set(key,pct+'%');best();
+   box.innerHTML=`<p class="qq">Результат: ${qok} / ${qs.length} (${pct}%)</p><p>${pct>=85?'Отлично! Ты готов к СОР.':pct>=60?'Хорошо, но пересмотри ошибки.':'Перечитай конспект и пройди тест ещё раз.'}</p>`+(wrong.length?'<h3>Ошибки</h3>'+wrong.map(w=>`<div class="expl" style="margin-bottom:8px"><b>${FR(w.q)}</b><br>Правильный ответ: ${FR(w.ok)}<br><span style="color:var(--mute)">${FR(w.e)}</span></div>`).join(''):'')+
+    `<div class="row" style="margin-top:14px">${wrong.length?`<button class="btn" id="${p}qwrong">Пройти ошибки заново</button>`:''}<button class="btn ${wrong.length?'ghost':''}" id="${p}qagain">Начать заново</button></div>`;
+   $(p+'qagain').addEventListener('click',start);
+   if(wrong.length)$(p+'qwrong').addEventListener('click',()=>{qs=shuffle(wrong).map(q=>({...q,a:shuffle(q.a)}));qi=0;qok=0;wrong=[];lock=false;render()});return}
+  const q=qs[qi];
+  box.innerHTML=`<div class="qtop"><span>Вопрос ${qi+1} / ${qs.length} · ${TL[q.s]}</span><span>Верно: ${qok}</span></div><div class="bar"><i style="width:${qi/qs.length*100}%"></i></div><p class="qq">${FR(q.q)}</p><div class="opts">${q.a.map((a,i)=>`<button class="opt" data-i="${i}">${FR(a)}</button>`).join('')}</div><div id="${p}qex"></div>`;
+  box.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{if(lock)return;lock=true;
+   const ch=q.a[+b.dataset.i],right=ch===q.ok;if(right)qok++;else wrong.push(q);
+   box.querySelectorAll('.opt').forEach(o=>{const t=q.a[+o.dataset.i];if(t===q.ok)o.classList.add('ok');else if(o===b)o.classList.add('no')});
+   $(p+'qex').innerHTML=`<div class="expl"><b style="color:${right?'var(--ok)':'var(--bad)'}">${right?'Верно!':'Неверно.'}</b> ${FR(q.e)}</div><div class="row" style="margin-top:12px"><button class="btn" id="${p}qnext">${qi+1<qs.length?'Следующий вопрос':'Посмотреть результат'}</button></div>`;
+   $(p+'qnext').addEventListener('click',()=>{qi++;lock=false;render()});$(p+'qnext').focus()}));
+ };
+ const start=()=>{const set=$(p+'qset').value,n=+$(p+'qn').value;qs=shuffle(DATA.filter(q=>set==='all'||q[0]===set)).slice(0,n).map(q=>({s:q[0],q:q[1],ok:q[2][0],a:shuffle(q[2]),e:q[3]}));qi=0;qok=0;wrong=[];lock=false;render()};
+ $(p+'qstart').addEventListener('click',start);best();start();
+};
+const DQ=[
+['n','Инерция — это',['Явление сохранения скорости тела, когда на него не действуют другие тела','Явление падения тела на Землю','Свойство тела деформироваться','Изменение веса тела'],'Инерция — явление сохранения скорости тела, когда на него не действуют другие тела (Галилей).'],
+['n','Инертность — это',['Свойство тела по-разному изменять скорость при взаимодействии','Свойство тела оставаться в покое','Свойство тела растягиваться','Единица силы'],'Инертность — свойство тела по-разному изменять скорость при взаимодействии.'],
+['n','Величина, характеризующая инертность тела:',['Масса','Скорость','Ускорение','Вес'],'Масса тела — физическая величина, характеризующая инертность, единица — кг.'],
+['n','Две тележки взаимодействовали. Скорость первой изменилась меньше. Значит, её масса:',['Больше, она инертнее','Меньше, она инертнее','Такая же, как у второй','Равна нулю'],'Масса тележки, скорость которой изменилась меньше, больше — она инертнее.'],
+['n','1-й закон Ньютона:',['Если на тело не действуют другие тела или их действие скомпенсировано, тело покоится или движется равномерно и прямолинейно','Ускорение прямо пропорционально силе и обратно пропорционально массе','Тела действуют друг на друга равными и противоположными силами','Сила трения прямо пропорциональна силе давления'],'Это закон инерции (1-й закон).'],
+['n','Формула 2-го закона Ньютона:',['a = {F|m}','a = F·m','F = {m|a}','F = −kΔx'],'Ускорение прямо пропорционально силе и обратно пропорционально массе: a = F/m.'],
+['n','1 ньютон — это',['Сила, которая за 1 с изменяет скорость тела массой 1 кг на 1 м/с','Вес тела массой 1 кг','Сила тела, движущегося со скоростью 1 м/с','Сила пружины, растянутой на 1 м'],'1 Н = 1 кг·1 м/с².'],
+['n','Прибор для измерения силы:',['Динамометр','Тензометр','Барометр','Спидометр'],'Силу измеряет динамометр; тензометр — деформацию.'],
+['n','3-й закон Ньютона:',['Силы, с которыми тела действуют друг на друга, равны по модулю и противоположны по направлению','Сила действия всегда больше противодействия','Сила прямо пропорциональна массе','Равнодействующая всегда равна нулю'],'F⃗₁ = −F⃗₂.'],
+['n','Камень брошен вертикально вверх (без сопротивления воздуха). После отрыва от руки на него действует сила:',['Направленная вниз и постоянная','Направленная вниз и растущая','Направленная вверх и постоянная','Направленная вверх и убывающая'],'Действует только сила тяжести mg: она всегда направлена вниз и постоянна.'],
+['n','Ускорение свободного падения без сопротивления воздуха:',['Постоянна','Зависит от массы','Зависит от объёма','Растёт от нуля'],'Ускорение свободного падения g постоянно и не зависит от массы.'],
+['n','Пёрышко падает с постоянной скоростью. Какое утверждение верно?',['Равнодействующая сил, действующих на него, равна нулю','Сопротивление воздуха больше силы тяжести','На него действует равнодействующая, направленная вниз','На него не действует сила тяжести'],'Скорость постоянна → ускорение ноль → равнодействующая ноль.'],
+['n','На тело массой 2 кг действует равнодействующая 10 Н. Ускорение:',['5 м/с²','20 м/с²','0,2 м/с²','12 м/с²'],'a = {F|m} = {10|2} = 5 м/с².'],
+['n','Велосипедист едет с постоянной скоростью, сила трения 50 Н. Сила тяги:',['50 Н','0 Н','100 Н','25 Н'],'Скорость постоянна → равнодействующая ноль → сила тяги = сила трения.'],
+['n','Тело движется с ускорением. Равнодействующая сила:',['Не равна нулю, F = ma','Равна нулю','Всегда равна силе тяжести','Всегда равна силе трения'],'Если есть ускорение, равнодействующая F = ma ≠ 0.'],
+['h','Упругая деформация — это',['Деформация, после которой форма и размеры восстанавливаются, когда сила перестаёт действовать','Деформация, которая не исчезает после прекращения действия силы','Изменение температуры тела','Изменение массы тела'],'Упругая — восстанавливается; пластическая — нет.'],
+['h','При пластической деформации:',['После прекращения действия силы форма тела не восстанавливается','Форма полностью восстанавливается','Выполняется закон Гука','Сила упругости никогда не возникает'],'Пластическая (неупругая) деформация не исчезает после снятия силы.'],
+['h','Не является видом деформации:',['Трение','Растяжение','Кручение','Изгиб'],'Виды: растяжение, сжатие, кручение, изгиб, сдвиг.'],
+['h','Закон Гука:',['F = −kΔx','F = ma','F = μN','P = mg'],'Сила упругости пропорциональна удлинению и направлена против него.'],
+['h','Единица жёсткости:',['Н/м','Н','Дж','кг/м'],'k = {F|Δx} → Н/м.'],
+['h','Единица силы упругости:',['Ньютон (Н)','Джоуль (Дж)','Н/м','Паскаль (Па)'],'Как и любая сила — ньютон. Утверждение про «джоуль» неверно.'],
+['h','Какая деформация подчиняется закону Гука?',['Упругая','Пластическая','Любая','Никакая'],'Закон Гука выполняется только для упругой деформации (до предела пропорциональности).'],
+['h','Причина возникновения силы упругости:',['Взаимодействие молекул тела','Притяжение Земли','Шероховатость поверхностей','Магнитное поле'],'При сближении молекулы отталкиваются, при удалении — притягиваются.'],
+['h','Пружины 200 Н/м и 300 Н/м соединены параллельно. Жёсткость системы:',['500 Н/м','120 Н/м','100 Н/м','250 Н/м'],'Параллельно: k = k₁ + k₂ = 500 Н/м.'],
+['h','Пружины 200 Н/м и 300 Н/м соединены последовательно. Жёсткость системы:',['120 Н/м','500 Н/м','100 Н/м','250 Н/м'],'k = {k₁k₂|k₁ + k₂} = {60000|500} = 120 Н/м.'],
+['h','Верное утверждение о параллельно соединённых пружинах:',['Они удлиняются одинаково','Силы, действующие на них, всегда одинаковы','Жёсткость системы уменьшается','Они совсем не удлиняются'],'У параллельных пружин удлинения одинаковы, а силы складываются.'],
+['h','Верное утверждение о двух последовательно соединённых пружинах:',['На каждую действует одинаковая сила','Силы, действующие на них, разные','Жёсткость системы k₁ + k₂','Удлинения всегда одинаковы'],'При последовательном соединении сила одинакова, удлинения складываются.'],
+['h','Пружина жёсткостью 100 Н/м растянулась на 5 см. Сила упругости:',['5 Н','500 Н','20 Н','0,05 Н'],'F = kΔx = 100·0,05 = 5 Н (переведи см в м!).'],
+['h','Относительная деформация:',['ε = {Δl|l₀}','ε = Δl·l₀','ε = l − l₀','ε = k·Δl'],'Отношение абсолютного удлинения к начальной длине.'],
+['w','Вес тела — это',['Сила, с которой тело из-за притяжения к Земле действует на опору или подвес','Сила, с которой Земля действует на тело','Масса тела','Объём тела'],'Вес приложен к опоре или подвесу, это сила упругости.'],
+['w','К чему приложен вес?',['К опоре или подвесу','К телу','К центру Земли','К воздуху'],'Сила тяжести — к телу, вес — к опоре или подвесу.'],
+['w','Когда лифт движется с ускорением a вверх, вес:',['P = m(g + a) — увеличивается','P = m(g − a) — уменьшается','P = mg — не меняется','P = 0'],'При ускорении вверх — перегрузка.'],
+['w','Когда лифт движется с ускорением a вниз, вес:',['P = m(g − a)','P = m(g + a)','P = mg','P = ma'],'При ускорении вниз вес уменьшается.'],
+['w','Невесомость —',['Состояние, когда вес тела равен нулю','Состояние, когда масса тела равна нулю','Состояние без силы тяжести','Состояние покоя тела'],'P = 0, например при a = g.'],
+['w','Лифт движется вверх с постоянной скоростью. Вес:',['P = mg, не меняется','Увеличивается','Уменьшается','Равна нулю'],'Ускорения нет (a = 0) → P = mg.'],
+['w','Вес тела массой 50 кг на Земле (g = 10 Н/кг) и на планете с g = 4 Н/кг:',['500 Н и 200 Н','50 кг и 20 кг','5 Н и 12,5 Н','500 Н и 500 Н'],'P = mg: 50·10 = 500 Н; 50·4 = 200 Н. Вес измеряется в ньютонах.'],
+['w','Масса и вес космонавта на орбите по сравнению с Землёй:',['Масса не меняется, вес уменьшается','Оба уменьшаются','Масса уменьшается, вес не меняется','Оба не меняются'],'Масса — постоянная величина, вес — меняющаяся.'],
+['w','На динамометре груз 0,1 кг. Лифт движется равномерно 1 м/с вверх, затем вниз. Показания:',['В обоих случаях 1 Н','Вверх 2 Н, вниз 0 Н','В обоих 0 Н','В обоих 2 Н'],'Равномерно → a = 0 → P = mg = 1 Н.'],
+['w','С каким наибольшим ускорением можно поднимать груз 400 кг канатом, выдерживающим 5000 Н?',['2,5 м/с²','12,5 м/с²','22,5 м/с²','5 м/с²'],'5000 = 400(10 + a) → a = 2,5 м/с².'],
+['w','Человек 70 кг стоит на весах в лифте. Лифт начал двигаться вниз с ускорением 0,5 м/с². Весы покажут:',['Меньше 70 кг','70 кг','Больше 70 кг','0'],'При ускорении вниз вес уменьшается.'],
+['w','Вес автомобиля в верхней точке выпуклого моста:',['P = m(g − {v²|R}) — уменьшается','P = m(g + {v²|R}) — увеличивается','P = mg','Всегда P = 0'],'На выпуклом вес уменьшается, на вогнутом увеличивается.'],
+['w','Перегрузка — это',['Увеличение веса из-за ускоренного движения опоры','Увеличение массы','Вес становится равным нулю','Уменьшение силы тяжести'],'Например, при взлёте ракеты или когда лифт ускоряется вверх.'],
+['f','Как направлена сила трения?',['Против направления движения','По направлению движения','Вертикально вверх','Всегда вниз'],'Трение направлено против движения и приложено к месту контакта.'],
+['f','Причины возникновения трения:',['Шероховатость поверхностей и взаимодействие молекул','Только сопротивление воздуха','Притяжение Земли','Магнитное действие'],'Две причины из презентации.'],
+['f','Не является видом трения:',['Трение упругости','Трение скольжения','Трение качения','Трение покоя'],'Виды: покоя, скольжения, качения.'],
+['f','Какая сила трения меньше при одинаковом весе?',['Качения','Скольжения','Одинаковы','Нельзя определить'],'Сила трения качения меньше силы трения скольжения.'],
+['f','Формула силы трения скольжения:',['F = μN','F = kΔx','F = ma','F = {mg|μ}'],'F = μN, на горизонтальной поверхности N = mg.'],
+['f','Что показывает динамометр, когда брусок равномерно тянут?',['Силу трения','Массу тела','Ускорение свободного падения','Ускорение тела'],'При равномерном движении сила упругости равна силе трения.'],
+['f','Способ уменьшить трение:',['Смазать подшипники','Посыпать дорогу песком','Сделать протектор шин шероховатым','Увеличить массу тела'],'Смазка уменьшает трение, остальное — увеличивает.'],
+['f','Способ увеличить трение:',['Посыпать скользкую дорогу песком','Смазать подшипники','Использовать подшипник','Заменить скольжение качением'],'Песок увеличивает шероховатость.'],
+['f','От чего НЕ зависит сила сопротивления среды?',['От цвета тела','От формы тела','От относительной скорости','От вязкости среды'],'Зависит от: формы и состояния поверхности, скорости, вязкости.'],
+['f','Сила сопротивления среды при большой скорости:',['F = k₂v²','F = k₁v','F = μN','Постоянна'],'При малой скорости F = k₁v, при большой F = k₂v².'],
+['f','Парашютист спускается с постоянной скоростью. Сила сопротивления воздуха:',['Равна силе тяжести','Больше силы тяжести','Равна нулю','Меньше силы тяжести'],'a = 0 → силы уравновешены.'],
+['f','μ = 0,2, брусок m = 5 кг скользит по горизонтальной поверхности. Сила трения:',['10 Н','1 Н','25 Н','50 Н'],'F = μmg = 0,2·5·10 = 10 Н.'],
+['f','Когда автомобиль движется с постоянной скоростью:',['Сила тяги = сила сопротивления','Сила тяги > сила сопротивления','Сила тяги = 0','Сила сопротивления = 0'],'Fт = Fсопр — по 1-му закону.']
+];
+makeQuiz('d',DQ,'dyn-best',{n:'Законы Ньютона',h:'Деформация',w:'Вес',f:'Трение'});
+
+/* ---------- generic generator ---------- */
+const makeGen=(p,list)=>{let cur,ok=0,all=0;
+ const next=()=>{cur=pick(list)();$(p+'gtag').textContent=cur.t;$(p+'gq').innerHTML=FR(cur.q);$(p+'gunit').textContent=cur.u;$(p+'ga').value='';$(p+'gres').style.display='none'};
+ const check=()=>{const v=parseFloat(String($(p+'ga').value).replace(',','.'));if(isNaN(v))return;const good=Math.abs(v-cur.a)<=Math.max(.011,Math.abs(cur.a)*.01);all++;if(good)ok++;
+  $(p+'gscore').textContent=`Верно: ${ok} / ${all}`;const r=$(p+'gres');r.style.display='block';r.innerHTML=`<b style="color:${good?'var(--ok)':'var(--bad)'}">${good?'Верно!':'Неверно. Ответ: '+fmt(cur.a)+' '+cur.u}</b><br>Решение: ${FR(cur.s)}`};
+ $(p+'gcheck').addEventListener('click',check);$(p+'gnext').addEventListener('click',next);$(p+'ga').addEventListener('keydown',e=>{if(e.key==='Enter')check()});next();};
+const DG=[
+()=>{const m=ri(2,50),a=pick([.5,1,1.5,2,3,4,5]);return{t:'2-й закон Ньютона',q:`Какая сила нужна, чтобы телу массой ${m} кг сообщить ускорение ${fmt(a)} м/с²?`,a:m*a,u:'Н',s:`F = ma = ${m}·${fmt(a)} = ${fmt(m*a)} Н`}},
+()=>{const m=pick([2,4,5,8,10,20,25,50]),a=pick([.5,1,2,2.5,4,5]),F=m*a;return{t:'2-й закон Ньютона',q:`На тело массой ${m} кг действует равнодействующая сила ${fmt(F)} Н. Найди ускорение тела.`,a:a,u:'м/с²',s:`a = {F|m} = {${fmt(F)}|${m}} = ${fmt(a)} м/с²`}},
+()=>{const k=pick([100,200,250,400,500]),x=pick([2,4,5,10,20]);return{t:'Закон Гука',q:`Пружина жёсткостью ${k} Н/м растянулась на ${x} см. Найди силу упругости.`,a:k*x/100,u:'Н',s:`Δx = ${x} см = ${fmt(x/100)} м. F = kΔx = ${k}·${fmt(x/100)} = ${fmt(k*x/100)} Н`}},
+()=>{const m=pick([.1,.2,.5,1,2]),k=pick([50,100,200,400,500]);const x=m*10/k*100;return{t:'Закон Гука',q:`К пружине жёсткостью ${k} Н/м подвесили груз массой ${fmt(m)} кг. На сколько сантиметров растянется пружина?`,a:x,u:'см',s:`F = mg = ${fmt(m*10)} Н. Δx = {F|k} = {${fmt(m*10)}|${k}} = ${fmt(x/100)} м = ${fmt(x)} см`}},
+()=>{const k1=pick([100,200,300,400,600]);let k2;do{k2=pick([100,200,300,400,600])}while(k2===k1);const par=Math.random()<.5,k=par?k1+k2:k1*k2/(k1+k2);return{t:'Соединение пружин',q:`Пружины жёсткостью ${k1} Н/м и ${k2} Н/м соединили ${par?'параллельно':'последовательно'}. Найди жёсткость системы.`,a:k,u:'Н/м',s:par?`k = k₁ + k₂ = ${k1} + ${k2} = ${k} Н/м`:`k = {k₁k₂|k₁ + k₂} = {${k1}·${k2}|${k1+k2}} = ${fmt(k)} Н/м`}},
+()=>{const m=pick([50,60,70,80,90]),a=pick([1,2,2.5,4,5]),up=Math.random()<.5,P=up?m*(10+a):m*(10-a);return{t:'Вес в лифте',q:`Человек массой ${m} кг стоит в лифте. Лифт движется с ускорением ${fmt(a)} м/с², направленным ${up?'вверх':'вниз'}. Найди вес человека.`,a:P,u:'Н',s:up?`P = m(g + a) = ${m}·(10 + ${fmt(a)}) = ${fmt(P)} Н`:`P = m(g − a) = ${m}·(10 − ${fmt(a)}) = ${fmt(P)} Н`}},
+()=>{const cv=Math.random()<.5,m=pick([1000,1500,2000]),v=pick([10,20]),R=v===10?pick([20,25,40,50,100]):pick([50,80,100,160]),c=v*v/R,P=cv?m*(10-c):m*(10+c);return{t:'Вес на мосту',q:`Автомобиль массой ${m} кг проходит ${cv?'верхнюю точку выпуклого':'нижнюю точку вогнутого'} моста радиусом ${R} м со скоростью ${v} м/с. Найди вес автомобиля на мосту.`,a:P,u:'Н',s:`P = m(g ${cv?'−':'+'} {v²|R}) = ${m}·(10 ${cv?'−':'+'} {${v*v}|${R}}) = ${m}·${fmt(cv?10-c:10+c)} = ${fmt(P)} Н`}},
+()=>{const mu=pick([.1,.2,.25,.3,.4,.5]),m=pick([2,4,5,10,20,50]);return{t:'Сила трения',q:`Брусок массой ${m} кг скользит по горизонтальной поверхности, коэффициент трения ${fmt(mu)}. Найди силу трения.`,a:mu*m*10,u:'Н',s:`F = μmg = ${fmt(mu)}·${m}·10 = ${fmt(mu*m*10)} Н`}},
+()=>{const mu=pick([.1,.2,.25,.3,.4,.5]),m=pick([2,4,5,10,20]),F=mu*m*10;return{t:'Коэффициент трения',q:`Чтобы равномерно тащить ящик массой ${m} кг по горизонтальной поверхности, нужна сила ${fmt(F)} Н. Найди коэффициент трения.`,a:mu,u:'',s:`Равномерно → F = μmg → μ = {F|mg} = {${fmt(F)}|${m*10}} = ${fmt(mu)}`}},
+()=>{const m=pick([1000,1200,1500,2000]),a=pick([.5,1,1.5,2]),mu=pick([.02,.05,.1]),F=m*a+mu*m*10;return{t:'Сила тяги',q:`Автомобиль массой ${m} кг трогается с места с ускорением ${fmt(a)} м/с². Коэффициент сопротивления ${fmt(mu)}. Найди силу тяги.`,a:F,u:'Н',s:`F = ma + μmg = ${m}·${fmt(a)} + ${fmt(mu)}·${m}·10 = ${fmt(m*a)} + ${fmt(mu*m*10)} = ${fmt(F)} Н`}},
+()=>{const m=pick([60,70,80,90,100]);return{t:'Сопротивление среды',q:`Парашютист общей массой ${m} кг спускается с постоянной скоростью. Чему равна сила сопротивления воздуха?`,a:m*10,u:'Н',s:`Скорость постоянна → равнодействующая ноль → F<sub>сопр</sub> = mg = ${m}·10 = ${m*10} Н`}}
+];
+makeGen('d',DG);
+
+/* ---------- generic SOR ---------- */
+const makeSor=(p,mk,key)=>{let T=[],timer=0,left=0,done=false;
+ const tick=()=>{left--;const m=Math.max(0,left);$(p+'sorTime').textContent=String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');if(left<=0){clearInterval(timer);$(p+'sorTime').textContent='Время вышло';grade()}};
+ const start=()=>{T=mk();done=false;clearInterval(timer);left=25*60;const total=T.reduce((a,t)=>a+t.pts,0);
+  $(p+'sorForm').innerHTML=T.map(t=>{let b='';const n=p+'s'+t.i;
+   if(t.type==='mc')b=t.opts.map(o=>`<label class="ch"><input type="radio" name="${n}" value="${esc(o)}">${FR(o)}</label>`).join('');
+   if(t.type==='match')b=t.rows.map((r,j)=>`<div class="mt"><b>${r}</b><select id="${n}-${j}" aria-label="${r}"><option value="">— выбери —</option>${shuffle(t.ch.map((c,k)=>[c,k])).map(([c,k])=>`<option value="${k}">${c}</option>`).join('')}</select></div>`).join('');
+   if(t.type==='tf')b=t.items.map((it,j)=>`<div class="tf"><span>${FR(it[0])}</span><label><input type="radio" name="${n}-${j}" value="1">В</label><label><input type="radio" name="${n}-${j}" value="0">Н</label></div>`).join('');
+   if(t.type==='num')b=`<div class="row"><input type="number" step="any" inputmode="decimal" id="${n}" aria-label="Ответ"><b>${t.u}</b></div>`;
+   if(t.type==='open')b=`<textarea id="${n}" placeholder="Напиши ответ здесь"></textarea>`;
+   return `<div class="task" id="${p}tk${t.i}"><div class="thead"><b>${t.i+1}-е задание</b><span>${t.pts} балл</span></div><p>${FR(t.q)}</p>${b}<div class="tres" id="${p}tr${t.i}"></div></div>`}).join('')+
+   `<div class="row" style="margin-top:14px"><button class="btn" type="submit" id="${p}sorSubmit">Сдать</button><button class="btn ghost" type="button" id="${p}sorNew">Новый вариант</button></div><div id="${p}sorSum" class="task" hidden></div>`;
+  $(p+'sorForm').hidden=false;$(p+'sorIntro').hidden=true;$(p+'sorBar').hidden=false;$(p+'sorScore').textContent='Всего: '+total+' балл';$(p+'sorTime').textContent='25:00';
+  $(p+'sorNew').addEventListener('click',()=>{start();window.scrollTo(0,0)});timer=setInterval(tick,1000)};
+ const total=()=>{let got=0,max=0;T.forEach(t=>{max+=t.pts;got+=t.got||0});const pct=Math.round(got/max*100),lvl=pct>=85?'Высокий уровень':pct>=50?'Средний уровень':'Низкий уровень';
+  const pb=parseFloat(store.get(key)||'-1');if(got>pb)store.set(key,String(got));const bn=Math.max(got,pb);
+  $(p+'sorScore').textContent=`Результат: ${fmt(got)} / ${max} балл (${pct}%)`;const sm=$(p+'sorSum');sm.hidden=false;
+  sm.innerHTML=`<div class="thead"><b>Результат: ${fmt(got)} / ${max} балл (${pct}%)</b><span>${lvl} · лучший: ${fmt(bn)} / ${max}</span></div><p>${pct>=85?'Отлично! Ты готов к СОР.':pct>=50?'Неплохо. Посмотри решения ошибочных заданий и повтори конспект.':'Перечитай конспект, потренируйся на тренажёрах и пройди новый вариант.'} Баллы за открытый вопрос поставь сам, отметив дескрипторы.</p>`};
+ const grade=()=>{if(done)return;done=true;clearInterval(timer);const used=25*60-Math.max(0,left);
+  T.forEach(t=>{const n=p+'s'+t.i;let got=0,extra='';
+   if(t.type==='mc'){const c=document.querySelector(`input[name="${n}"]:checked`);got=c&&c.value===t.ok?t.pts:0;extra='Правильный ответ: '+FR(t.ok)+'. '}
+   if(t.type==='match'){const k=t.rows.filter((r,j)=>$(n+'-'+j).value===String(j)).length;got=k===3?2:k===2?1:0}
+   if(t.type==='tf'){const k=t.items.filter((it,j)=>{const c=document.querySelector(`input[name="${n}-${j}"]:checked`);return c&&(c.value==='1')===it[1]}).length;got=k*.5;extra='Верно: '+t.items.map(it=>it[1]?'В':'Н').join(', ')+'. '}
+   if(t.type==='num'){const v=parseFloat(String($(n).value).replace(',','.'));got=!isNaN(v)&&Math.abs(v-t.a)<=Math.max(.011,Math.abs(t.a)*.01)?t.pts:0;extra='Ответ: '+fmt(t.a)+' '+t.u+'. '}
+   t.got=got;const el=$(p+'tk'+t.i);el.classList.add(t.type==='open'?'part':got===t.pts?'good':got>0?'part':'bad');
+   el.querySelectorAll('input,select,textarea').forEach(x=>x.disabled=true);
+   $(p+'tr'+t.i).innerHTML=t.type==='open'?`<div class="expl">${FR(t.s)}</div><div class="desc"><p style="margin:10px 0 4px"><b>Дескрипторы (оцени сам):</b></p>${t.desc.map(d=>`<label><input type="checkbox" data-t="${t.i}">${d} — 1 балл</label>`).join('')}</div>`:
+    `<div class="expl"><b style="color:${got===t.pts?'var(--ok)':got>0?'#b88a00':'var(--bad)'}">${fmt(got)} / ${t.pts} балл.</b> ${extra}<br>Решение: ${FR(t.s)}</div>`});
+  $(p+'sorForm').querySelectorAll('.desc input').forEach(c=>c.addEventListener('change',()=>{const t=T[+c.dataset.t];t.got=$(p+'sorForm').querySelectorAll(`.desc input[data-t="${t.i}"]:checked`).length;total()}));
+  $(p+'sorSubmit').disabled=true;total();if(left>0)$(p+'sorTime').textContent=Math.floor(used/60)+' мин '+used%60+' с затрачено';$(p+'sorSum').scrollIntoView({block:'center'})};
+ $(p+'sorStart').addEventListener('click',start);$(p+'sorForm').addEventListener('submit',e=>{e.preventDefault();grade()});
+ const b=store.get(key);if(b){const q=document.createElement('p');q.className='lead';q.textContent='Твой лучший результат: '+b.replace('.',',')+' / 24 балла';$(p+'sorIntro').appendChild(q)}
+ return ()=>T;
+};
+const mkDSor=()=>{
+ const m6=ri(2,40),a6=pick([.5,1,2,2.5,4]);
+ const k7=pick([100,200,250,400,500]),x7=pick([2,4,5,10,20]);
+ const k1=pick([100,200,300,600]);let k2;do{k2=pick([100,200,300,600])}while(k2===k1);const par=Math.random()<.5,k8=par?k1+k2:k1*k2/(k1+k2);
+ const m9=pick([50,60,70,80]),a9=pick([1,2,2.5,4,5]),up=Math.random()<.5,P9=up?m9*(10+a9):m9*(10-a9);
+ const m10=pick([1000,1500,2000]),a10=pick([.5,1,2]),mu10=pick([.02,.05,.1]),F10=m10*a10+mu10*m10*10;
+ const m11=pick([1000,1500,2000]),v11=10,R11=pick([20,25,40,50,100]),P11=m11*(10-v11*v11/R11);
+ const tf=shuffle([['Единица силы упругости — джоуль.',false],['Закону Гука подчиняется упругая деформация.',true],['Равнодействующая сил, действующих на тело, движущееся с постоянной скоростью, равна нулю.',true],['Равнодействующая сил, действующих на тело, движущееся с ускорением, равна нулю.',false],['Параллельно соединённые пружины удлиняются одинаково.',true],['Силы, действующие на две последовательно соединённые пружины, разные.',false],['При одинаковом весе сила трения качения меньше силы трения скольжения.',true],['На орбите масса космонавта уменьшается.',false]]).slice(0,4);
+ return [
+ {pts:1,type:'mc',q:'Инерция — это',ok:'явление сохранения скорости тела, когда на него не действуют другие тела',opts:['явление сохранения скорости тела, когда на него не действуют другие тела','свойство тела деформироваться','явление притяжения тела к Земле','увеличение веса тела'],s:'Инерция — явление сохранения скорости тела, когда на него не действуют другие тела.'},
+ {pts:1,type:'mc',q:'Запись 3-го закона Ньютона:',ok:'F⃗₁ = −F⃗₂',opts:['F⃗₁ = −F⃗₂','a⃗ = {F⃗|m}','F = −kΔx','F = μN'],s:'Сила действия и сила противодействия равны по модулю и противоположны по направлению.'},
+ {pts:2,type:'match',q:'Сопоставь закон (силу) с его формулой.',rows:['2-й закон Ньютона','Закон Гука','Сила трения'],ch:['a = F/m','F = kΔx','F = μN'],s:'2-й закон — a = F/m; закон Гука — F = kΔx; трение — F = μN. (3 верно — 2 балла, 2 верно — 1 балл)'},
+ {pts:2,type:'tf',q:'Утверждения верны (В) или неверны (Н)? (каждое 0,5 балла)',items:tf,s:'Сила упругости — в ньютонах; при ускоренном движении равнодействующая ≠ 0; на последовательные пружины действует одинаковая сила; масса не меняется.'},
+ {pts:1,type:'mc',q:'Лифт начал движение вверх с ускорением. Вес человека в нём:',ok:'увеличивается (перегрузка)',opts:['увеличивается (перегрузка)','уменьшается','не меняется','становится равным нулю'],s:'P = m(g + a) > mg.'},
+ {pts:2,type:'num',q:`Найди равнодействующую силу, которая сообщает телу массой ${m6} кг ускорение ${fmt(a6)} м/с².`,a:m6*a6,u:'Н',s:`F = ma = ${m6}·${fmt(a6)} = ${fmt(m6*a6)} Н`},
+ {pts:2,type:'num',q:`Пружина жёсткостью ${k7} Н/м растянулась на ${x7} см. Чему равна сила упругости?`,a:k7*x7/100,u:'Н',s:`Δx = ${fmt(x7/100)} м; F = kΔx = ${k7}·${fmt(x7/100)} = ${fmt(k7*x7/100)} Н`},
+ {pts:2,type:'num',q:`Пружины жёсткостью ${k1} Н/м и ${k2} Н/м соединили ${par?'параллельно':'последовательно'}. Найди жёсткость системы.`,a:k8,u:'Н/м',s:par?`k = k₁ + k₂ = ${k8} Н/м`:`k = {k₁k₂|k₁ + k₂} = {${k1}·${k2}|${k1+k2}} = ${fmt(k8)} Н/м`},
+ {pts:3,type:'num',q:`Человек массой ${m9} кг стоит в лифте. Лифт движется с ускорением ${fmt(a9)} м/с², направленным ${up?'вверх':'вниз'}. Найди вес человека.`,a:P9,u:'Н',s:up?`Ускорение вверх: P = m(g + a) = ${m9}·(10 + ${fmt(a9)}) = ${fmt(P9)} Н`:`Ускорение вниз: P = m(g − a) = ${m9}·(10 − ${fmt(a9)}) = ${fmt(P9)} Н`},
+ {pts:3,type:'num',q:`Автомобиль массой ${m10} кг трогается с места с ускорением ${fmt(a10)} м/с². Коэффициент сопротивления ${fmt(mu10)}. Найди силу тяги двигателя.`,a:F10,u:'Н',s:`2-й закон: F − μmg = ma → F = ma + μmg = ${fmt(m10*a10)} + ${fmt(mu10*m10*10)} = ${fmt(F10)} Н`},
+ {pts:3,type:'num',q:`Автомобиль массой ${m11} кг проходит верхнюю точку выпуклого моста радиусом ${R11} м со скоростью ${v11} м/с. Найди вес автомобиля на мосту.`,a:P11,u:'Н',s:`P = m(g − {v²|R}) = ${m11}·(10 − {100|${R11}}) = ${fmt(P11)} Н`},
+ {pts:2,type:'open',q:'Почему через некоторое время после раскрытия парашюта парашютист спускается с постоянной скоростью? Объясни через силы.',desc:['Говорит, что сила сопротивления воздуха растёт с ростом скорости','Объясняет, что когда сила сопротивления сравнивается с силой тяжести, равнодействующая равна нулю и скорость постоянна (1-й закон)'],s:'Образец ответа: сила сопротивления среды зависит от скорости (F = k₂v²) и растёт с её ростом. Когда сила сопротивления становится равной силе тяжести, равнодействующая равна нулю, ускорения нет, поэтому по 1-му закону Ньютона парашютист спускается с постоянной скоростью.'}
+ ].map((t,i)=>({...t,i,opts:t.opts?shuffle(t.opts):t.opts}));
+};
+makeSor('d',mkDSor,'dyn-sor-best');
+
+/* ---------- dynamics cards ---------- */
+const DC=[['Инерция','Явление сохранения скорости тела, когда на него не действуют другие тела.'],['Инертность','Свойство тела по-разному изменять скорость при взаимодействии. Мера — масса.'],['Масса','Величина, характеризующая инертность, кг. Не зависит от скорости, аддитивна.'],['1-й закон Ньютона','Если силы не действуют или уравновешены — покой или равномерное прямолинейное движение.'],['2-й закон Ньютона','a = {F|m}: ускорение прямо пропорционально силе и обратно пропорционально массе.'],['3-й закон Ньютона','F⃗₁ = −F⃗₂: действие и противодействие равны и противоположны.'],['1 ньютон','Сила, которая за 1 с изменяет скорость тела массой 1 кг на 1 м/с.'],['Упругая деформация','После снятия силы форма и размеры восстанавливаются.'],['Пластическая деформация','После снятия силы форма не восстанавливается.'],['Закон Гука','F = −kΔx, только для упругой деформации.'],['Жёсткость k','Н/м; зависит от формы, размеров, материала; сила при удлинении на 1 м.'],['Соединение пружин','Параллельно: k = k₁ + k₂. Последовательно: {1|k} = {1|k₁} + {1|k₂}.'],['Вес','Сила, с которой тело из-за притяжения к Земле действует на опору или подвес; P = mg.'],['Перегрузка','При ускорении вверх: P = m(g + a).'],['Невесомость','Состояние, когда вес равен нулю; при a = g P = m(g − a) = 0.'],['Сила трения','Возникает при соприкосновении, направлена против движения; F = μN.'],['Виды трения','Покоя, скольжения, качения. Качения < скольжения.'],['Сила сопротивления среды','Зависит от формы, скорости, вязкости; F = k₁v, F = k₂v².']];
+$('dcardGrid').innerHTML=DC.map(c=>`<button class="card" aria-expanded="false"><b>${esc(c[0])}</b><span class="back">${FR(c[1])}</span><span class="hint">Нажми, чтобы увидеть определение</span></button>`).join('');
+const dcards=[...$('dcardGrid').querySelectorAll('.card')];
+dcards.forEach(c=>c.addEventListener('click',()=>{c.classList.toggle('open');c.setAttribute('aria-expanded',c.classList.contains('open'))}));
+$('dcOpen').addEventListener('click',()=>dcards.forEach(c=>{c.classList.add('open');c.setAttribute('aria-expanded','true')}));
+$('dcClose').addEventListener('click',()=>dcards.forEach(c=>{c.classList.remove('open');c.setAttribute('aria-expanded','false')}));
+}
+const drawAll=()=>{drawSc();drawWr();drawTh()};window.drawAll=drawAll;drawWr();drawTh();
+}
+</script>
+<script>document.getElementById("langBtn").addEventListener("click",function(){this.href=this.getAttribute("href").split("#")[0]+location.hash})</script>
+</body>
+</html>
